@@ -6,6 +6,8 @@
  */
 #include <stdio.h>
 #include <stdarg.h>
+#include <errno.h>
+#include <time.h>
 #include <unistd.h>
 #include <pthread.h>
 #include "utils.h"
@@ -28,9 +30,23 @@ double gecen_sure(void)
            (simdi.tv_nsec - baslangic.tv_nsec) / 1e9;
 }
 
+/*
+ * ms milisaniye bekler.
+ * Yönergedeki sleep() saniye hassasiyetinde çalıştığı için milisaniyelik
+ * beklemelerde POSIX nanosleep kullanılıyor (usleep artık eskimiş kabul ediliyor).
+ * Bekleme bir sinyalle (örn. Ctrl+C) yarıda kesilirse nanosleep -1 döner ve
+ * errno = EINTR olur; bu durumda kalan süre kadar tekrar beklenir.
+ */
 void ms_bekle(int ms)
 {
-    usleep(ms * 1000);
+    struct timespec istek, kalan;
+
+    if (ms <= 0)
+        return;
+    istek.tv_sec = ms / 1000;
+    istek.tv_nsec = (long)(ms % 1000) * 1000000L;
+    while (nanosleep(&istek, &kalan) == -1 && errno == EINTR)
+        istek = kalan;
 }
 
 void zaman_ekle(struct timespec *ts, int ms)

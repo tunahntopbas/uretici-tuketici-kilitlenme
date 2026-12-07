@@ -10,6 +10,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <errno.h>
 #include "sistem.h"
 #include "deadlock.h"
 #include "common/utils.h"
@@ -25,9 +26,17 @@ void tampon_olustur(Tampon *t, const char *ad, int boyut, int no)
         perror("malloc");
         exit(1);
     }
-    pthread_mutex_init(&t->kilit, NULL);
-    sem_init(&t->bos_yer, 0, boyut);
-    sem_init(&t->dolu_yer, 0, 0);
+    /* pthread_mutex_init hata kodunu doğrudan döner; sem_init ise -1 döner ve
+       hatayı errno'ya yazar. Kilit veya semafor oluşamazsa program devam edemez. */
+    int hata = pthread_mutex_init(&t->kilit, NULL);
+    if (hata != 0) {
+        fprintf(stderr, "HATA: %s tamponunun kilidi olusturulamadi: %s\n", ad, strerror(hata));
+        exit(1);
+    }
+    if (sem_init(&t->bos_yer, 0, boyut) != 0 || sem_init(&t->dolu_yer, 0, 0) != 0) {
+        fprintf(stderr, "HATA: %s tamponunun semaforlari olusturulamadi: %s\n", ad, strerror(errno));
+        exit(1);
+    }
 }
 
 void tampon_yok_et(Tampon *t)

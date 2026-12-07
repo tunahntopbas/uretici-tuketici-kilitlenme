@@ -13,7 +13,7 @@ void zaman_baslat(void);
 /* Program başından beri geçen süre (saniye, ondalıklı) */
 double gecen_sure(void);
 
-/* ms milisaniye bekler. sleep() saniye cinsinden çalıştığı için usleep kullanıldı */
+/* ms milisaniye bekler. sleep() saniye cinsinden çalıştığı için nanosleep kullanıldı */
 void ms_bekle(int ms);
 
 /* Şu anki zamana ms ekleyip ts'ye yazar (sem_timedwait / mutex_timedlock için) */

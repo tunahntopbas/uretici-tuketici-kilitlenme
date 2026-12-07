@@ -192,19 +192,20 @@ static int dongu_bul(const int sonraki[], int n, int dongu[])
     return 0;
 }
 
-/* i iş parçacığının tuttuğu kilitleri "A,B" gibi yazar */
+/* i iş parçacığının tuttuğu kilitleri "A,B" gibi yazar.
+   snprintf hiçbir zaman buf'ın dışına taşmaz ve her zaman '\0' ile bitirir;
+   strncat ile yapılan eski sürüm derleyicide kesilme uyarısı veriyordu. */
 static void tutulanlari_yaz(int i, char *buf, int boyut)
 {
+    int n = 0;   /* buf'a şimdiye kadar yazılan karakter sayısı */
+
     buf[0] = '\0';
-    for (int r = 0; r < tampon_sayisi; r++) {
-        if (sahip[r] == i) {
-            if (buf[0] != '\0')
-                strncat(buf, ",", boyut - strlen(buf) - 1);
-            strncat(buf, tamponlar[r].ad, boyut - strlen(buf) - 1);
-        }
+    for (int r = 0; r < tampon_sayisi && n < boyut; r++) {
+        if (sahip[r] == i)
+            n += snprintf(buf + n, boyut - n, "%s%s", n > 0 ? "," : "", tamponlar[r].ad);
     }
-    if (buf[0] == '\0')
-        strncpy(buf, "-", boyut);
+    if (n == 0)
+        snprintf(buf, boyut, "-");   /* hiç kilit tutmuyor */
 }
 
 static void kilitlenme_kontrol(void)

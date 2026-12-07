@@ -38,6 +38,15 @@ static void ctrl_c(int sinyal)
     calisiyor = 0;
 }
 
+/* Hata durumunda: başlatılmış ilk "adet" iş parçacığını durdurup bitmelerini bekler.
+   Tüm bekleme döngüleri calisiyor bayrağını kontrol ettiği için en geç ~100 ms'de biterler. */
+static void baslatilanlari_durdur(int adet)
+{
+    calisiyor = 0;
+    for (int k = 0; k < adet; k++)
+        pthread_join(isler[k].tid, NULL);
+}
+
 static void kullanim(const char *program)
 {
     printf("Kullanim: %s <yapilandirma_dosyasi> [-v] [-l log_dosyasi]\n", program);
@@ -170,13 +179,23 @@ int main(int argc, char *argv[])
     /* İş parçacıklarını başlat */
     for (int i = 0; i < is_sayisi; i++) {
         void *(*fonksiyon)(void *) = (isler[i].tur == URETICI) ? uretici_calis : tuketici_calis;
-        if (pthread_create(&isler[i].tid, NULL, fonksiyon, &isler[i]) != 0) {
-            perror("pthread_create");
+        /* pthread_create errno kullanmaz, hata kodunu doğrudan döner (perror yanlış mesaj verir) */
+        int hata = pthread_create(&isler[i].tid, NULL, fonksiyon, &isler[i]);
+        if (hata != 0) {
+            fprintf(stderr, "HATA: %s is parcacigi olusturulamadi: %s\n", isler[i].ad, strerror(hata));
+            baslatilanlari_durdur(i);
+            log_kapat();
             return 1;
         }
     }
     pthread_t izleyici;
-    pthread_create(&izleyici, NULL, kilitlenme_izleyici, NULL);
+    int hata = pthread_create(&izleyici, NULL, kilitlenme_izleyici, NULL);
+    if (hata != 0) {
+        fprintf(stderr, "HATA: kilitlenme izleyicisi olusturulamadi: %s\n", strerror(hata));
+        baslatilanlari_durdur(is_sayisi);
+        log_kapat();
+        return 1;
+    }
 
 
     /* Ana iş parçacığı sadece süreyi bekler (Ctrl+C ile erken bitirilebilir) */
