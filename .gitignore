@@ -1,0 +1,5 @@
+*.o
+uretici_tuketici
+calisma.log
+ciktilar/*.log
+uretici_tuketici_debug
