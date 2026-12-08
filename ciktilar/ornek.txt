@@ -1,0 +1,48 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 20 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 22
+Tampon B       : boyut 12
+P1    uretici           -> A       her 2 ms
+P2    uretici           -> A       her 3 ms
+P3    uretici           -> B       her 2 ms
+C1    tuketici          A ->       her 2 ms
+C2    tuketici          B ->       her 3 ms
+C3    tuketici+uretici  B -> A     her 2 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/ornek.log
+[    5.005] DURUM: A 22/22 (eklenen 2385, alinan 2363, kilit bekleyen 0) | B 0/12 (eklenen 2379, alinan 2379, kilit bekleyen 0) | bekleyen is parcacigi=2, kilitlenme=0
+[   10.010] DURUM: A 22/22 (eklenen 4740, alinan 4718, kilit bekleyen 0) | B 0/12 (eklenen 4750, alinan 4750, kilit bekleyen 0) | bekleyen is parcacigi=3, kilitlenme=0
+[   15.014] DURUM: A 22/22 (eklenen 7091, alinan 7069, kilit bekleyen 0) | B 1/12 (eklenen 7113, alinan 7112, kilit bekleyen 0) | bekleyen is parcacigi=1, kilitlenme=0
+[   20.002] Sure doldu, is parcaciklari durduruluyor...
+[   20.019] DURUM: A 22/22 (eklenen 9439, alinan 9417, kilit bekleyen 0) | B 1/12 (eklenen 9477, alinan 9476, kilit bekleyen 0) | bekleyen is parcacigi=2, kilitlenme=0
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 20.10 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      3815      0          12.02      59.8     4.93             0
+  P2    uretici      2349      0          12.68      63.1     5.43             0
+  P3    uretici      9477      0          0.00       0.0      0.05             0
+  C1    tuketici     0         9417       0.00       0.0      1.49             0
+  C2    tuketici     0         6200       0.71       3.5      0.57             0
+  C3    donusturucu  3275      3276       13.14      65.4     4.13             0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     22     9439      9417       22     46.57                  0
+  B     12     9477      9476       1      2.19                   0
+
+Kaynak cekismesi (kilit istekleri):
+  Kilit   Istek     Beklemeli   Oran
+  A       18856     2           %0.0
+  B       18953     51          %0.3
+
+Performans ozeti:
+  Verim (throughput)          : 939.9 tuketim/sn  (941.0 uretim/sn)
+  Ort. bloke suresi / is parc.: 6.43 sn  (calisma suresinin %32.0'i)
+  CPU kullanimi               : 1.16 sn CPU, %5.8 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

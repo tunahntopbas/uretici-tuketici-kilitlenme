@@ -1,0 +1,3000 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 5
+P1    uretici           -> A       her 50 ms
+P2    uretici           -> A       her 50 ms
+P3    uretici           -> A       her 50 ms
+P4    uretici           -> A       her 50 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+C3    tuketici          A ->       her 10 ms
+C4    tuketici          A ->       her 10 ms
+C5    tuketici          A ->       her 10 ms
+C6    tuketici          A ->       her 10 ms
+C7    tuketici          A ->       her 10 ms
+C8    tuketici          A ->       her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney4.log
+[    0.001] C1, A tamponu BOS, bekliyor
+[    0.001] C2, A tamponu BOS, bekliyor
+[    0.001] C3, A tamponu BOS, bekliyor
+[    0.001] C4, A tamponu BOS, bekliyor
+[    0.001] C5, A tamponu BOS, bekliyor
+[    0.001] C6, A tamponu BOS, bekliyor
+[    0.001] C7, A tamponu BOS, bekliyor
+[    0.001] C8, A tamponu BOS, bekliyor
+[    0.001] C9, A tamponu BOS, bekliyor
+[    0.001] C10, A tamponu BOS, bekliyor
+[    0.051] P1, A kilidini aldi
+[    0.051] P1, 851 uretti -> A (1/5)
+[    0.051] P1, A kilidini birakti
+[    0.051] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    0.051] P3, A kilidini aldi
+[    0.051] P3, 628 uretti -> A (2/5)
+[    0.051] P3, A kilidini birakti
+[    0.051] C1, A kilidini bekliyor (kilit sahibi: -)
+[    0.051] C1, A kilidini aldi
+[    0.051] C1, A tamponundan 851 tuketti (1/5)
+[    0.051] C1, A kilidini birakti
+[    0.051] P4, A kilidini bekliyor (kilit sahibi: C1)
+[    0.051] P4, A kilidini aldi
+[    0.051] P4, 404 uretti -> A (2/5)
+[    0.051] P4, A kilidini birakti
+[    0.051] P2, A kilidini bekliyor (kilit sahibi: -)
+[    0.051] C3, A kilidini bekliyor (kilit sahibi: C2)
+[    0.051] C2, A kilidini aldi
+[    0.051] C2, A tamponundan 628 tuketti (1/5)
+[    0.051] C2, A kilidini birakti
+[    0.051] C3, A kilidini aldi
+[    0.051] C3, A tamponundan 404 tuketti (0/5)
+[    0.051] C3, A kilidini birakti
+[    0.051] P2, A kilidini aldi
+[    0.051] P2, 300 uretti -> A (1/5)
+[    0.051] P2, A kilidini birakti
+[    0.051] C4, A kilidini aldi
+[    0.051] C4, A tamponundan 300 tuketti (0/5)
+[    0.051] C4, A kilidini birakti
+[    0.061] C1, A tamponu BOS, bekliyor
+[    0.061] C2, A tamponu BOS, bekliyor
+[    0.061] C4, A tamponu BOS, bekliyor
+[    0.061] C3, A tamponu BOS, bekliyor
+[    0.101] P1, A kilidini aldi
+[    0.101] P1, 45 uretti -> A (1/5)
+[    0.101] P1, A kilidini birakti
+[    0.101] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    0.101] P3, A kilidini aldi
+[    0.101] P3, 536 uretti -> A (2/5)
+[    0.101] P3, A kilidini birakti
+[    0.101] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    0.101] P4, A kilidini aldi
+[    0.101] P4, 85 uretti -> A (3/5)
+[    0.101] P4, A kilidini birakti
+[    0.101] C6, A kilidini aldi
+[    0.101] C6, A tamponundan 45 tuketti (2/5)
+[    0.101] C6, A kilidini birakti
+[    0.101] C7, A kilidini aldi
+[    0.101] C7, A tamponundan 536 tuketti (1/5)
+[    0.101] C7, A kilidini birakti
+[    0.101] C8, A kilidini aldi
+[    0.101] C8, A tamponundan 85 tuketti (0/5)
+[    0.101] C8, A kilidini birakti
+[    0.101] P2, A kilidini aldi
+[    0.101] P2, 715 uretti -> A (1/5)
+[    0.101] P2, A kilidini birakti
+[    0.101] C10, A kilidini aldi
+[    0.101] C10, A tamponundan 715 tuketti (0/5)
+[    0.101] C10, A kilidini birakti
+[    0.111] C6, A tamponu BOS, bekliyor
+[    0.111] C8, A tamponu BOS, bekliyor
+[    0.111] C7, A tamponu BOS, bekliyor
+[    0.111] C10, A tamponu BOS, bekliyor
+[    0.151] P1, A kilidini aldi
+[    0.151] P1, 698 uretti -> A (1/5)
+[    0.151] P1, A kilidini birakti
+[    0.151] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    0.151] P3, A kilidini aldi
+[    0.151] P3, 49 uretti -> A (2/5)
+[    0.151] P3, A kilidini birakti
+[    0.151] P4, A kilidini bekliyor (kilit sahibi: P1)
+[    0.151] P4, A kilidini aldi
+[    0.151] P4, 401 uretti -> A (3/5)
+[    0.151] C2, A kilidini bekliyor (kilit sahibi: P4)
+[    0.151] C1, A kilidini bekliyor (kilit sahibi: P4)
+[    0.151] P4, A kilidini birakti
+[    0.151] P2, A kilidini aldi
+[    0.151] P2, 50 uretti -> A (4/5)
+[    0.151] P2, A kilidini birakti
+[    0.151] C2, A kilidini aldi
+[    0.151] C3, A kilidini bekliyor (kilit sahibi: C2)
+[    0.151] C4, A kilidini bekliyor (kilit sahibi: C2)
+[    0.151] C2, A tamponundan 698 tuketti (3/5)
+[    0.151] C2, A kilidini birakti
+[    0.151] C1, A kilidini aldi
+[    0.151] C1, A tamponundan 49 tuketti (2/5)
+[    0.151] C1, A kilidini birakti
+[    0.151] C3, A kilidini aldi
+[    0.151] C3, A tamponundan 401 tuketti (1/5)
+[    0.151] C3, A kilidini birakti
+[    0.151] C4, A kilidini aldi
+[    0.151] C4, A tamponundan 50 tuketti (0/5)
+[    0.151] C4, A kilidini birakti
+[    0.161] C2, A tamponu BOS, bekliyor
+[    0.162] C3, A tamponu BOS, bekliyor
+[    0.162] C1, A tamponu BOS, bekliyor
+[    0.162] C4, A tamponu BOS, bekliyor
+[    0.201] P1, A kilidini aldi
+[    0.201] P1, 292 uretti -> A (1/5)
+[    0.201] P1, A kilidini birakti
+[    0.201] P3, A kilidini aldi
+[    0.201] P3, 948 uretti -> A (2/5)
+[    0.201] P3, A kilidini birakti
+[    0.201] C8, A kilidini aldi
+[    0.201] C8, A tamponundan 292 tuketti (1/5)
+[    0.201] C8, A kilidini birakti
+[    0.201] C6, A kilidini aldi
+[    0.201] C6, A tamponundan 948 tuketti (0/5)
+[    0.201] C6, A kilidini birakti
+[    0.201] P4, A kilidini aldi
+[    0.201] P4, 723 uretti -> A (1/5)
+[    0.201] P4, A kilidini birakti
+[    0.201] P2, A kilidini aldi
+[    0.201] P2, 420 uretti -> A (2/5)
+[    0.201] P2, A kilidini birakti
+[    0.201] C10, A kilidini aldi
+[    0.201] C10, A tamponundan 723 tuketti (1/5)
+[    0.201] C7, A kilidini bekliyor (kilit sahibi: C10)
+[    0.201] C10, A kilidini birakti
+[    0.201] C7, A kilidini aldi
+[    0.201] C7, A tamponundan 420 tuketti (0/5)
+[    0.201] C7, A kilidini birakti
+[    0.211] C8, A tamponu BOS, bekliyor
+[    0.211] C6, A tamponu BOS, bekliyor
+[    0.212] C10, A tamponu BOS, bekliyor
+[    0.212] C7, A tamponu BOS, bekliyor
+[    0.251] P1, A kilidini aldi
+[    0.251] P1, 418 uretti -> A (1/5)
+[    0.251] P1, A kilidini birakti
+[    0.251] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    0.251] P3, A kilidini aldi
+[    0.251] P3, 296 uretti -> A (2/5)
+[    0.251] P3, A kilidini birakti
+[    0.251] C3, A kilidini aldi
+[    0.251] C3, A tamponundan 418 tuketti (1/5)
+[    0.251] C3, A kilidini birakti
+[    0.252] P2, A kilidini aldi
+[    0.252] P2, 581 uretti -> A (2/5)
+[    0.252] P2, A kilidini birakti
+[    0.252] P4, A kilidini aldi
+[    0.252] P4, 811 uretti -> A (3/5)
+[    0.252] P4, A kilidini birakti
+[    0.252] C2, A kilidini aldi
+[    0.252] C2, A tamponundan 296 tuketti (2/5)
+[    0.252] C2, A kilidini birakti
+[    0.252] C4, A kilidini aldi
+[    0.252] C4, A tamponundan 581 tuketti (1/5)
+[    0.252] C4, A kilidini birakti
+[    0.252] C1, A kilidini aldi
+[    0.252] C1, A tamponundan 811 tuketti (0/5)
+[    0.252] C1, A kilidini birakti
+[    0.262] C3, A tamponu BOS, bekliyor
+[    0.262] C4, A tamponu BOS, bekliyor
+[    0.262] C2, A tamponu BOS, bekliyor
+[    0.262] C1, A tamponu BOS, bekliyor
+[    0.302] P1, A kilidini aldi
+[    0.302] P1, 118 uretti -> A (1/5)
+[    0.302] P1, A kilidini birakti
+[    0.302] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    0.302] P3, A kilidini aldi
+[    0.302] P3, 925 uretti -> A (2/5)
+[    0.302] P3, A kilidini birakti
+[    0.302] C6, A kilidini aldi
+[    0.302] C6, A tamponundan 118 tuketti (1/5)
+[    0.302] C6, A kilidini birakti
+[    0.302] P2, A kilidini aldi
+[    0.302] P2, 398 uretti -> A (2/5)
+[    0.302] P2, A kilidini birakti
+[    0.302] C8, A kilidini bekliyor (kilit sahibi: P2)
+[    0.302] C8, A kilidini aldi
+[    0.302] C8, A tamponundan 925 tuketti (1/5)
+[    0.302] C8, A kilidini birakti
+[    0.302] P4, A kilidini aldi
+[    0.302] P4, 805 uretti -> A (2/5)
+[    0.302] P4, A kilidini birakti
+[    0.302] C10, A kilidini aldi
+[    0.302] C10, A tamponundan 398 tuketti (1/5)
+[    0.302] C10, A kilidini birakti
+[    0.302] C7, A kilidini aldi
+[    0.302] C7, A tamponundan 805 tuketti (0/5)
+[    0.302] C7, A kilidini birakti
+[    0.312] C6, A tamponu BOS, bekliyor
+[    0.312] C10, A tamponu BOS, bekliyor
+[    0.312] C8, A tamponu BOS, bekliyor
+[    0.312] C7, A tamponu BOS, bekliyor
+[    0.352] P1, A kilidini aldi
+[    0.352] P1, 509 uretti -> A (1/5)
+[    0.352] P1, A kilidini birakti
+[    0.352] P3, A kilidini aldi
+[    0.352] P3, 715 uretti -> A (2/5)
+[    0.352] P3, A kilidini birakti
+[    0.352] P4, A kilidini aldi
+[    0.352] P4, 165 uretti -> A (3/5)
+[    0.352] P4, A kilidini birakti
+[    0.352] C4, A kilidini aldi
+[    0.352] C4, A tamponundan 509 tuketti (2/5)
+[    0.352] C4, A kilidini birakti
+[    0.352] C2, A kilidini aldi
+[    0.352] C2, A tamponundan 715 tuketti (1/5)
+[    0.352] C2, A kilidini birakti
+[    0.352] C3, A kilidini bekliyor (kilit sahibi: -)
+[    0.352] P2, A kilidini aldi
+[    0.352] P2, 888 uretti -> A (2/5)
+[    0.352] P2, A kilidini birakti
+[    0.352] C3, A kilidini aldi
+[    0.352] C3, A tamponundan 165 tuketti (1/5)
+[    0.352] C3, A kilidini birakti
+[    0.352] C1, A kilidini aldi
+[    0.352] C1, A tamponundan 888 tuketti (0/5)
+[    0.352] C1, A kilidini birakti
+[    0.362] C4, A tamponu BOS, bekliyor
+[    0.362] C2, A tamponu BOS, bekliyor
+[    0.362] C3, A tamponu BOS, bekliyor
+[    0.362] C1, A tamponu BOS, bekliyor
+[    0.402] P1, A kilidini aldi
+[    0.402] P1, 497 uretti -> A (1/5)
+[    0.402] P1, A kilidini birakti
+[    0.402] P3, A kilidini aldi
+[    0.402] P3, 65 uretti -> A (2/5)
+[    0.402] P3, A kilidini birakti
+[    0.402] C10, A kilidini aldi
+[    0.402] C10, A tamponundan 497 tuketti (1/5)
+[    0.402] C10, A kilidini birakti
+[    0.402] C6, A kilidini aldi
+[    0.402] C6, A tamponundan 65 tuketti (0/5)
+[    0.402] C6, A kilidini birakti
+[    0.402] P4, A kilidini aldi
+[    0.402] P4, 724 uretti -> A (1/5)
+[    0.402] P4, A kilidini birakti
+[    0.402] P2, A kilidini aldi
+[    0.402] P2, 181 uretti -> A (2/5)
+[    0.402] P2, A kilidini birakti
+[    0.402] C8, A kilidini aldi
+[    0.402] C8, A tamponundan 724 tuketti (1/5)
+[    0.402] C7, A kilidini bekliyor (kilit sahibi: C8)
+[    0.402] C8, A kilidini birakti
+[    0.402] C7, A kilidini aldi
+[    0.402] C7, A tamponundan 181 tuketti (0/5)
+[    0.402] C7, A kilidini birakti
+[    0.412] C10, A tamponu BOS, bekliyor
+[    0.412] C8, A tamponu BOS, bekliyor
+[    0.412] C6, A tamponu BOS, bekliyor
+[    0.412] C7, A tamponu BOS, bekliyor
+[    0.452] P1, A kilidini aldi
+[    0.452] P1, 604 uretti -> A (1/5)
+[    0.452] P1, A kilidini birakti
+[    0.452] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    0.452] P3, A kilidini aldi
+[    0.452] P3, 993 uretti -> A (2/5)
+[    0.452] P3, A kilidini birakti
+[    0.452] C2, A kilidini aldi
+[    0.452] C2, A tamponundan 604 tuketti (1/5)
+[    0.452] C2, A kilidini birakti
+[    0.452] P4, A kilidini aldi
+[    0.452] P4, 223 uretti -> A (2/5)
+[    0.452] P4, A kilidini birakti
+[    0.452] P2, A kilidini aldi
+[    0.452] P2, 362 uretti -> A (3/5)
+[    0.452] P2, A kilidini birakti
+[    0.452] C4, A kilidini bekliyor (kilit sahibi: P4)
+[    0.452] C4, A kilidini aldi
+[    0.452] C4, A tamponundan 993 tuketti (2/5)
+[    0.452] C4, A kilidini birakti
+[    0.452] C1, A kilidini aldi
+[    0.452] C1, A tamponundan 223 tuketti (1/5)
+[    0.452] C1, A kilidini birakti
+[    0.452] C3, A kilidini aldi
+[    0.452] C3, A tamponundan 362 tuketti (0/5)
+[    0.452] C3, A kilidini birakti
+[    0.462] C2, A tamponu BOS, bekliyor
+[    0.462] C4, A tamponu BOS, bekliyor
+[    0.462] C1, A tamponu BOS, bekliyor
+[    0.462] C3, A tamponu BOS, bekliyor
+[    0.502] P1, A kilidini aldi
+[    0.502] P1, 792 uretti -> A (1/5)
+[    0.502] P1, A kilidini birakti
+[    0.502] P3, A kilidini aldi
+[    0.502] P3, 622 uretti -> A (2/5)
+[    0.502] P3, A kilidini birakti
+[    0.502] C8, A kilidini aldi
+[    0.502] C8, A tamponundan 792 tuketti (1/5)
+[    0.502] C8, A kilidini birakti
+[    0.502] P2, A kilidini aldi
+[    0.502] P2, 883 uretti -> A (2/5)
+[    0.502] P2, A kilidini birakti
+[    0.502] P4, A kilidini aldi
+[    0.502] C10, A kilidini bekliyor (kilit sahibi: P4)
+[    0.502] P4, 585 uretti -> A (3/5)
+[    0.502] P4, A kilidini birakti
+[    0.502] C6, A kilidini bekliyor (kilit sahibi: P4)
+[    0.502] C6, A kilidini aldi
+[    0.502] C6, A tamponundan 622 tuketti (2/5)
+[    0.502] C6, A kilidini birakti
+[    0.502] C10, A kilidini aldi
+[    0.502] C10, A tamponundan 883 tuketti (1/5)
+[    0.502] C10, A kilidini birakti
+[    0.502] C7, A kilidini aldi
+[    0.502] C7, A tamponundan 585 tuketti (0/5)
+[    0.502] C7, A kilidini birakti
+[    0.512] C8, A tamponu BOS, bekliyor
+[    0.512] C6, A tamponu BOS, bekliyor
+[    0.513] C7, A tamponu BOS, bekliyor
+[    0.513] C10, A tamponu BOS, bekliyor
+[    0.552] P3, A kilidini aldi
+[    0.552] P3, 734 uretti -> A (1/5)
+[    0.552] P3, A kilidini birakti
+[    0.552] P1, A kilidini bekliyor (kilit sahibi: P3)
+[    0.552] P1, A kilidini aldi
+[    0.552] P1, 838 uretti -> A (2/5)
+[    0.552] P1, A kilidini birakti
+[    0.552] P2, A kilidini bekliyor (kilit sahibi: P3)
+[    0.552] P2, A kilidini aldi
+[    0.552] P2, 310 uretti -> A (3/5)
+[    0.552] P2, A kilidini birakti
+[    0.552] C2, A kilidini aldi
+[    0.553] C2, A tamponundan 734 tuketti (2/5)
+[    0.553] C2, A kilidini birakti
+[    0.552] C4, A kilidini bekliyor (kilit sahibi: C2)
+[    0.553] C4, A kilidini aldi
+[    0.553] C4, A tamponundan 838 tuketti (1/5)
+[    0.553] C4, A kilidini birakti
+[    0.553] P4, A kilidini aldi
+[    0.553] P4, 407 uretti -> A (2/5)
+[    0.553] P4, A kilidini birakti
+[    0.552] C1, A kilidini bekliyor (kilit sahibi: C2)
+[    0.553] C1, A kilidini aldi
+[    0.553] C1, A tamponundan 310 tuketti (1/5)
+[    0.553] C1, A kilidini birakti
+[    0.553] C3, A kilidini aldi
+[    0.553] C3, A tamponundan 407 tuketti (0/5)
+[    0.553] C3, A kilidini birakti
+[    0.563] C2, A tamponu BOS, bekliyor
+[    0.563] C4, A tamponu BOS, bekliyor
+[    0.563] C3, A tamponu BOS, bekliyor
+[    0.563] C1, A tamponu BOS, bekliyor
+[    0.603] P2, A kilidini aldi
+[    0.603] P2, 978 uretti -> A (1/5)
+[    0.603] P2, A kilidini birakti
+[    0.603] C8, A kilidini aldi
+[    0.603] C8, A tamponundan 978 tuketti (0/5)
+[    0.603] C8, A kilidini birakti
+[    0.603] P1, A kilidini aldi
+[    0.603] P1, 59 uretti -> A (1/5)
+[    0.603] P1, A kilidini birakti
+[    0.603] C6, A kilidini aldi
+[    0.603] C6, A tamponundan 59 tuketti (0/5)
+[    0.603] C6, A kilidini birakti
+[    0.603] P4, A kilidini aldi
+[    0.603] P4, 665 uretti -> A (1/5)
+[    0.603] P4, A kilidini birakti
+[    0.603] P3, A kilidini aldi
+[    0.603] P3, 98 uretti -> A (2/5)
+[    0.603] P3, A kilidini birakti
+[    0.603] C7, A kilidini bekliyor (kilit sahibi: P3)
+[    0.603] C7, A kilidini aldi
+[    0.603] C7, A tamponundan 665 tuketti (1/5)
+[    0.603] C7, A kilidini birakti
+[    0.603] C10, A kilidini aldi
+[    0.603] C10, A tamponundan 98 tuketti (0/5)
+[    0.603] C10, A kilidini birakti
+[    0.613] C8, A tamponu BOS, bekliyor
+[    0.613] C6, A tamponu BOS, bekliyor
+[    0.613] C7, A tamponu BOS, bekliyor
+[    0.613] C10, A tamponu BOS, bekliyor
+[    0.653] P2, A kilidini aldi
+[    0.653] P2, 266 uretti -> A (1/5)
+[    0.653] P2, A kilidini birakti
+[    0.653] C2, A kilidini aldi
+[    0.653] C2, A tamponundan 266 tuketti (0/5)
+[    0.653] C2, A kilidini birakti
+[    0.653] P1, A kilidini aldi
+[    0.653] P1, 823 uretti -> A (1/5)
+[    0.653] P1, A kilidini birakti
+[    0.653] P4, A kilidini aldi
+[    0.653] P4, 678 uretti -> A (2/5)
+[    0.653] P4, A kilidini birakti
+[    0.653] C3, A kilidini aldi
+[    0.653] C3, A tamponundan 823 tuketti (1/5)
+[    0.653] C3, A kilidini birakti
+[    0.653] P3, A kilidini aldi
+[    0.653] P3, 684 uretti -> A (2/5)
+[    0.653] C4, A kilidini bekliyor (kilit sahibi: P3)
+[    0.653] P3, A kilidini birakti
+[    0.653] C4, A kilidini aldi
+[    0.653] C4, A tamponundan 678 tuketti (1/5)
+[    0.653] C4, A kilidini birakti
+[    0.653] C1, A kilidini aldi
+[    0.653] C1, A tamponundan 684 tuketti (0/5)
+[    0.653] C1, A kilidini birakti
+[    0.663] C2, A tamponu BOS, bekliyor
+[    0.663] C3, A tamponu BOS, bekliyor
+[    0.663] C1, A tamponu BOS, bekliyor
+[    0.663] C4, A tamponu BOS, bekliyor
+[    0.703] P2, A kilidini aldi
+[    0.703] P2, 226 uretti -> A (1/5)
+[    0.703] P2, A kilidini birakti
+[    0.703] C8, A kilidini aldi
+[    0.703] C8, A tamponundan 226 tuketti (0/5)
+[    0.703] C8, A kilidini birakti
+[    0.703] P1, A kilidini aldi
+[    0.703] P1, 233 uretti -> A (1/5)
+[    0.703] P1, A kilidini birakti
+[    0.703] P4, A kilidini aldi
+[    0.703] P4, 906 uretti -> A (2/5)
+[    0.703] P4, A kilidini birakti
+[    0.703] C6, A kilidini aldi
+[    0.703] C6, A tamponundan 233 tuketti (1/5)
+[    0.703] C6, A kilidini birakti
+[    0.703] C7, A kilidini aldi
+[    0.703] C7, A tamponundan 906 tuketti (0/5)
+[    0.703] C7, A kilidini birakti
+[    0.703] P3, A kilidini aldi
+[    0.703] P3, 314 uretti -> A (1/5)
+[    0.703] P3, A kilidini birakti
+[    0.703] C10, A kilidini aldi
+[    0.703] C10, A tamponundan 314 tuketti (0/5)
+[    0.703] C10, A kilidini birakti
+[    0.713] C8, A tamponu BOS, bekliyor
+[    0.713] C6, A tamponu BOS, bekliyor
+[    0.713] C7, A tamponu BOS, bekliyor
+[    0.713] C10, A tamponu BOS, bekliyor
+[    0.753] P2, A kilidini aldi
+[    0.753] P2, 96 uretti -> A (1/5)
+[    0.753] P2, A kilidini birakti
+[    0.753] C2, A kilidini aldi
+[    0.753] C2, A tamponundan 96 tuketti (0/5)
+[    0.753] C2, A kilidini birakti
+[    0.753] P1, A kilidini aldi
+[    0.753] P1, 309 uretti -> A (1/5)
+[    0.753] P1, A kilidini birakti
+[    0.753] P4, A kilidini aldi
+[    0.753] P4, 317 uretti -> A (2/5)
+[    0.753] P4, A kilidini birakti
+[    0.753] C3, A kilidini aldi
+[    0.753] C3, A tamponundan 309 tuketti (1/5)
+[    0.753] C3, A kilidini birakti
+[    0.753] C1, A kilidini aldi
+[    0.753] C1, A tamponundan 317 tuketti (0/5)
+[    0.753] C1, A kilidini birakti
+[    0.753] P3, A kilidini aldi
+[    0.753] P3, 882 uretti -> A (1/5)
+[    0.753] P3, A kilidini birakti
+[    0.753] C4, A kilidini aldi
+[    0.753] C4, A tamponundan 882 tuketti (0/5)
+[    0.753] C4, A kilidini birakti
+[    0.763] C2, A tamponu BOS, bekliyor
+[    0.763] C1, A tamponu BOS, bekliyor
+[    0.763] C3, A tamponu BOS, bekliyor
+[    0.763] C4, A tamponu BOS, bekliyor
+[    0.803] P2, A kilidini aldi
+[    0.803] P2, 124 uretti -> A (1/5)
+[    0.803] P2, A kilidini birakti
+[    0.803] C8, A kilidini aldi
+[    0.803] C8, A tamponundan 124 tuketti (0/5)
+[    0.803] C8, A kilidini birakti
+[    0.803] P3, A kilidini aldi
+[    0.803] P3, 938 uretti -> A (1/5)
+[    0.803] P3, A kilidini birakti
+[    0.803] P4, A kilidini aldi
+[    0.803] P4, 199 uretti -> A (2/5)
+[    0.803] P4, A kilidini birakti
+[    0.803] C6, A kilidini aldi
+[    0.803] C6, A tamponundan 938 tuketti (1/5)
+[    0.803] C7, A kilidini bekliyor (kilit sahibi: C6)
+[    0.803] P1, A kilidini bekliyor (kilit sahibi: -)
+[    0.803] C6, A kilidini birakti
+[    0.803] C7, A kilidini aldi
+[    0.803] C7, A tamponundan 199 tuketti (0/5)
+[    0.803] C7, A kilidini birakti
+[    0.803] P1, A kilidini aldi
+[    0.803] P1, 511 uretti -> A (1/5)
+[    0.803] P1, A kilidini birakti
+[    0.804] C10, A kilidini aldi
+[    0.804] C10, A tamponundan 511 tuketti (0/5)
+[    0.804] C10, A kilidini birakti
+[    0.813] C8, A tamponu BOS, bekliyor
+[    0.814] C6, A tamponu BOS, bekliyor
+[    0.814] C7, A tamponu BOS, bekliyor
+[    0.814] C10, A tamponu BOS, bekliyor
+[    0.853] P2, A kilidini aldi
+[    0.853] P2, 992 uretti -> A (1/5)
+[    0.853] P2, A kilidini birakti
+[    0.854] C2, A kilidini aldi
+[    0.854] P3, A kilidini bekliyor (kilit sahibi: C2)
+[    0.854] P4, A kilidini bekliyor (kilit sahibi: C2)
+[    0.854] C2, A tamponundan 992 tuketti (0/5)
+[    0.854] C2, A kilidini birakti
+[    0.854] P4, A kilidini aldi
+[    0.854] P4, 42 uretti -> A (1/5)
+[    0.854] P4, A kilidini birakti
+[    0.854] P3, A kilidini aldi
+[    0.854] P3, 305 uretti -> A (2/5)
+[    0.854] P3, A kilidini birakti
+[    0.854] C1, A kilidini aldi
+[    0.854] C1, A tamponundan 42 tuketti (1/5)
+[    0.854] C1, A kilidini birakti
+[    0.854] C3, A kilidini aldi
+[    0.854] C3, A tamponundan 305 tuketti (0/5)
+[    0.854] C3, A kilidini birakti
+[    0.854] P1, A kilidini aldi
+[    0.854] P1, 902 uretti -> A (1/5)
+[    0.854] P1, A kilidini birakti
+[    0.854] C4, A kilidini aldi
+[    0.854] C4, A tamponundan 902 tuketti (0/5)
+[    0.854] C4, A kilidini birakti
+[    0.864] C2, A tamponu BOS, bekliyor
+[    0.864] C1, A tamponu BOS, bekliyor
+[    0.864] C4, A tamponu BOS, bekliyor
+[    0.864] C3, A tamponu BOS, bekliyor
+[    0.904] P2, A kilidini aldi
+[    0.904] P2, 187 uretti -> A (1/5)
+[    0.904] P2, A kilidini birakti
+[    0.904] C8, A kilidini aldi
+[    0.904] C8, A tamponundan 187 tuketti (0/5)
+[    0.904] C8, A kilidini birakti
+[    0.904] P4, A kilidini bekliyor (kilit sahibi: C8)
+[    0.904] P4, A kilidini aldi
+[    0.904] P4, 18 uretti -> A (1/5)
+[    0.904] P4, A kilidini birakti
+[    0.904] P3, A kilidini aldi
+[    0.904] P3, 203 uretti -> A (2/5)
+[    0.904] P3, A kilidini birakti
+[    0.904] C6, A kilidini bekliyor (kilit sahibi: P3)
+[    0.904] C6, A kilidini aldi
+[    0.904] C6, A tamponundan 18 tuketti (1/5)
+[    0.904] C6, A kilidini birakti
+[    0.904] P1, A kilidini aldi
+[    0.904] P1, 948 uretti -> A (2/5)
+[    0.904] P1, A kilidini birakti
+[    0.904] C7, A kilidini aldi
+[    0.904] C7, A tamponundan 203 tuketti (1/5)
+[    0.904] C7, A kilidini birakti
+[    0.904] C10, A kilidini aldi
+[    0.904] C10, A tamponundan 948 tuketti (0/5)
+[    0.904] C10, A kilidini birakti
+[    0.914] C8, A tamponu BOS, bekliyor
+[    0.914] C6, A tamponu BOS, bekliyor
+[    0.914] C10, A tamponu BOS, bekliyor
+[    0.914] C7, A tamponu BOS, bekliyor
+[    0.954] P2, A kilidini aldi
+[    0.954] P2, 326 uretti -> A (1/5)
+[    0.954] P2, A kilidini birakti
+[    0.954] P4, A kilidini aldi
+[    0.954] P4, 880 uretti -> A (2/5)
+[    0.954] P4, A kilidini birakti
+[    0.954] C2, A kilidini aldi
+[    0.954] C2, A tamponundan 326 tuketti (1/5)
+[    0.954] C2, A kilidini birakti
+[    0.954] P3, A kilidini aldi
+[    0.954] P3, 663 uretti -> A (2/5)
+[    0.954] P3, A kilidini birakti
+[    0.954] C1, A kilidini aldi
+[    0.954] C1, A tamponundan 880 tuketti (1/5)
+[    0.954] C1, A kilidini birakti
+[    0.954] C4, A kilidini aldi
+[    0.954] C4, A tamponundan 663 tuketti (0/5)
+[    0.954] C4, A kilidini birakti
+[    0.954] P1, A kilidini aldi
+[    0.954] P1, 85 uretti -> A (1/5)
+[    0.954] P1, A kilidini birakti
+[    0.954] C3, A kilidini aldi
+[    0.954] C3, A tamponundan 85 tuketti (0/5)
+[    0.954] C3, A kilidini birakti
+[    0.964] C2, A tamponu BOS, bekliyor
+[    0.964] C1, A tamponu BOS, bekliyor
+[    0.964] C3, A tamponu BOS, bekliyor
+[    0.964] C4, A tamponu BOS, bekliyor
+[    1.004] P4, A kilidini aldi
+[    1.004] P4, 74 uretti -> A (1/5)
+[    1.004] P4, A kilidini birakti
+[    1.004] P2, A kilidini bekliyor (kilit sahibi: P4)
+[    1.004] P2, A kilidini aldi
+[    1.004] P2, 837 uretti -> A (2/5)
+[    1.004] P2, A kilidini birakti
+[    1.004] C8, A kilidini aldi
+[    1.004] C8, A tamponundan 74 tuketti (1/5)
+[    1.004] C8, A kilidini birakti
+[    1.004] P3, A kilidini aldi
+[    1.004] P3, 668 uretti -> A (2/5)
+[    1.004] P3, A kilidini birakti
+[    1.004] C10, A kilidini aldi
+[    1.004] C10, A tamponundan 837 tuketti (1/5)
+[    1.004] C10, A kilidini birakti
+[    1.004] C6, A kilidini aldi
+[    1.004] C6, A tamponundan 668 tuketti (0/5)
+[    1.004] C6, A kilidini birakti
+[    1.004] P1, A kilidini aldi
+[    1.004] P1, 31 uretti -> A (1/5)
+[    1.004] P1, A kilidini birakti
+[    1.004] C7, A kilidini aldi
+[    1.004] C7, A tamponundan 31 tuketti (0/5)
+[    1.004] C7, A kilidini birakti
+[    1.014] C8, A tamponu BOS, bekliyor
+[    1.014] C10, A tamponu BOS, bekliyor
+[    1.014] C6, A tamponu BOS, bekliyor
+[    1.014] C7, A tamponu BOS, bekliyor
+[    1.054] P4, A kilidini aldi
+[    1.054] P3, A kilidini bekliyor (kilit sahibi: P4)
+[    1.054] P4, 658 uretti -> A (1/5)
+[    1.054] P2, A kilidini bekliyor (kilit sahibi: P4)
+[    1.054] P4, A kilidini birakti
+[    1.054] P3, A kilidini aldi
+[    1.054] P3, 602 uretti -> A (2/5)
+[    1.054] P3, A kilidini birakti
+[    1.054] C1, A kilidini aldi
+[    1.054] C1, A tamponundan 658 tuketti (1/5)
+[    1.054] C1, A kilidini birakti
+[    1.054] C2, A kilidini aldi
+[    1.054] C2, A tamponundan 602 tuketti (0/5)
+[    1.054] C2, A kilidini birakti
+[    1.054] P1, A kilidini bekliyor (kilit sahibi: -)
+[    1.054] P1, A kilidini aldi
+[    1.054] P1, 297 uretti -> A (1/5)
+[    1.054] P1, A kilidini birakti
+[    1.054] C3, A kilidini aldi
+[    1.054] C3, A tamponundan 297 tuketti (0/5)
+[    1.054] C3, A kilidini birakti
+[    1.055] P2, A kilidini aldi
+[    1.055] P2, 450 uretti -> A (1/5)
+[    1.055] P2, A kilidini birakti
+[    1.055] C4, A kilidini aldi
+[    1.055] C4, A tamponundan 450 tuketti (0/5)
+[    1.055] C4, A kilidini birakti
+[    1.064] C1, A tamponu BOS, bekliyor
+[    1.065] C4, A tamponu BOS, bekliyor
+[    1.066] C3, A tamponu BOS, bekliyor
+[    1.066] C2, A tamponu BOS, bekliyor
+[    1.104] P3, A kilidini aldi
+[    1.104] P3, 260 uretti -> A (1/5)
+[    1.104] P3, A kilidini birakti
+[    1.104] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    1.104] P4, A kilidini aldi
+[    1.104] P4, 12 uretti -> A (2/5)
+[    1.104] P4, A kilidini birakti
+[    1.104] C10, A kilidini aldi
+[    1.104] C10, A tamponundan 260 tuketti (1/5)
+[    1.104] C10, A kilidini birakti
+[    1.104] C8, A kilidini aldi
+[    1.104] C8, A tamponundan 12 tuketti (0/5)
+[    1.104] C8, A kilidini birakti
+[    1.104] P1, A kilidini aldi
+[    1.104] P1, 558 uretti -> A (1/5)
+[    1.104] P1, A kilidini birakti
+[    1.105] C6, A kilidini aldi
+[    1.105] C6, A tamponundan 558 tuketti (0/5)
+[    1.105] C6, A kilidini birakti
+[    1.105] P2, A kilidini aldi
+[    1.105] P2, 333 uretti -> A (1/5)
+[    1.105] P2, A kilidini birakti
+[    1.105] C7, A kilidini aldi
+[    1.105] C7, A tamponundan 333 tuketti (0/5)
+[    1.105] C7, A kilidini birakti
+[    1.115] C8, A tamponu BOS, bekliyor
+[    1.115] C10, A tamponu BOS, bekliyor
+[    1.115] C6, A tamponu BOS, bekliyor
+[    1.115] C7, A tamponu BOS, bekliyor
+[    1.155] P3, A kilidini aldi
+[    1.155] P3, 420 uretti -> A (1/5)
+[    1.155] P3, A kilidini birakti
+[    1.155] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    1.155] P4, A kilidini aldi
+[    1.155] P4, 807 uretti -> A (2/5)
+[    1.155] P4, A kilidini birakti
+[    1.155] P1, A kilidini aldi
+[    1.155] P1, 117 uretti -> A (3/5)
+[    1.155] P1, A kilidini birakti
+[    1.155] C4, A kilidini bekliyor (kilit sahibi: P1)
+[    1.155] C4, A kilidini aldi
+[    1.155] C4, A tamponundan 420 tuketti (2/5)
+[    1.155] C4, A kilidini birakti
+[    1.155] C1, A kilidini aldi
+[    1.155] C1, A tamponundan 807 tuketti (1/5)
+[    1.155] C1, A kilidini birakti
+[    1.155] C3, A kilidini aldi
+[    1.155] C3, A tamponundan 117 tuketti (0/5)
+[    1.155] C3, A kilidini birakti
+[    1.155] P2, A kilidini aldi
+[    1.155] P2, 80 uretti -> A (1/5)
+[    1.155] P2, A kilidini birakti
+[    1.155] C2, A kilidini aldi
+[    1.155] C2, A tamponundan 80 tuketti (0/5)
+[    1.155] C2, A kilidini birakti
+[    1.165] C4, A tamponu BOS, bekliyor
+[    1.165] C1, A tamponu BOS, bekliyor
+[    1.165] C2, A tamponu BOS, bekliyor
+[    1.165] C3, A tamponu BOS, bekliyor
+[    1.205] P3, A kilidini aldi
+[    1.205] P3, 306 uretti -> A (1/5)
+[    1.205] P3, A kilidini birakti
+[    1.205] P4, A kilidini aldi
+[    1.205] P4, 933 uretti -> A (2/5)
+[    1.205] P4, A kilidini birakti
+[    1.205] C8, A kilidini aldi
+[    1.205] C8, A tamponundan 306 tuketti (1/5)
+[    1.205] C8, A kilidini birakti
+[    1.205] P1, A kilidini aldi
+[    1.205] P1, 4 uretti -> A (2/5)
+[    1.205] P1, A kilidini birakti
+[    1.205] C10, A kilidini aldi
+[    1.205] P2, A kilidini bekliyor (kilit sahibi: C10)
+[    1.205] C10, A tamponundan 933 tuketti (1/5)
+[    1.205] C10, A kilidini birakti
+[    1.205] C6, A kilidini bekliyor (kilit sahibi: C10)
+[    1.205] C6, A kilidini aldi
+[    1.205] C6, A tamponundan 4 tuketti (0/5)
+[    1.205] C6, A kilidini birakti
+[    1.205] P2, A kilidini aldi
+[    1.205] P2, 607 uretti -> A (1/5)
+[    1.205] P2, A kilidini birakti
+[    1.205] C7, A kilidini aldi
+[    1.205] C7, A tamponundan 607 tuketti (0/5)
+[    1.205] C7, A kilidini birakti
+[    1.215] C8, A tamponu BOS, bekliyor
+[    1.215] C6, A tamponu BOS, bekliyor
+[    1.215] C10, A tamponu BOS, bekliyor
+[    1.215] C7, A tamponu BOS, bekliyor
+[    1.255] P3, A kilidini aldi
+[    1.255] P1, A kilidini bekliyor (kilit sahibi: P3)
+[    1.255] P3, 804 uretti -> A (1/5)
+[    1.255] P3, A kilidini birakti
+[    1.255] P1, A kilidini aldi
+[    1.255] P1, 43 uretti -> A (2/5)
+[    1.255] P1, A kilidini birakti
+[    1.255] C1, A kilidini aldi
+[    1.255] C1, A tamponundan 804 tuketti (1/5)
+[    1.255] C1, A kilidini birakti
+[    1.255] P2, A kilidini aldi
+[    1.255] P2, 412 uretti -> A (2/5)
+[    1.255] P2, A kilidini birakti
+[    1.255] C4, A kilidini aldi
+[    1.255] C4, A tamponundan 43 tuketti (1/5)
+[    1.255] C4, A kilidini birakti
+[    1.255] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    1.255] P4, A kilidini aldi
+[    1.255] P4, 549 uretti -> A (2/5)
+[    1.255] P4, A kilidini birakti
+[    1.255] C2, A kilidini aldi
+[    1.255] C2, A tamponundan 412 tuketti (1/5)
+[    1.255] C2, A kilidini birakti
+[    1.255] C3, A kilidini aldi
+[    1.255] C3, A tamponundan 549 tuketti (0/5)
+[    1.255] C3, A kilidini birakti
+[    1.265] C1, A tamponu BOS, bekliyor
+[    1.265] C4, A tamponu BOS, bekliyor
+[    1.265] C3, A tamponu BOS, bekliyor
+[    1.265] C2, A tamponu BOS, bekliyor
+[    1.305] P1, A kilidini aldi
+[    1.305] P1, 88 uretti -> A (1/5)
+[    1.305] P1, A kilidini birakti
+[    1.305] P3, A kilidini aldi
+[    1.305] P3, 195 uretti -> A (2/5)
+[    1.305] P3, A kilidini birakti
+[    1.305] P2, A kilidini aldi
+[    1.305] P4, A kilidini bekliyor (kilit sahibi: P2)
+[    1.305] P2, 165 uretti -> A (3/5)
+[    1.305] P2, A kilidini birakti
+[    1.305] C8, A kilidini aldi
+[    1.305] C10, A kilidini bekliyor (kilit sahibi: C8)
+[    1.305] C6, A kilidini bekliyor (kilit sahibi: P2)
+[    1.305] C8, A tamponundan 88 tuketti (2/5)
+[    1.305] C8, A kilidini birakti
+[    1.305] P4, A kilidini aldi
+[    1.305] P4, 873 uretti -> A (3/5)
+[    1.305] P4, A kilidini birakti
+[    1.305] C10, A kilidini aldi
+[    1.305] C10, A tamponundan 195 tuketti (2/5)
+[    1.305] C10, A kilidini birakti
+[    1.305] C7, A kilidini aldi
+[    1.305] C7, A tamponundan 165 tuketti (1/5)
+[    1.305] C7, A kilidini birakti
+[    1.305] C6, A kilidini aldi
+[    1.305] C6, A tamponundan 873 tuketti (0/5)
+[    1.305] C6, A kilidini birakti
+[    1.315] C8, A tamponu BOS, bekliyor
+[    1.315] C7, A tamponu BOS, bekliyor
+[    1.316] C6, A tamponu BOS, bekliyor
+[    1.316] C10, A tamponu BOS, bekliyor
+[    1.355] P3, A kilidini aldi
+[    1.355] P3, 75 uretti -> A (1/5)
+[    1.355] P3, A kilidini birakti
+[    1.355] P1, A kilidini bekliyor (kilit sahibi: P3)
+[    1.355] P1, A kilidini aldi
+[    1.355] P1, 846 uretti -> A (2/5)
+[    1.355] P1, A kilidini birakti
+[    1.355] P2, A kilidini aldi
+[    1.355] P2, 924 uretti -> A (3/5)
+[    1.355] P2, A kilidini birakti
+[    1.355] C3, A kilidini aldi
+[    1.355] C3, A tamponundan 75 tuketti (2/5)
+[    1.355] C3, A kilidini birakti
+[    1.355] P4, A kilidini aldi
+[    1.355] P4, 649 uretti -> A (3/5)
+[    1.355] P4, A kilidini birakti
+[    1.356] C1, A kilidini aldi
+[    1.356] C1, A tamponundan 846 tuketti (2/5)
+[    1.356] C1, A kilidini birakti
+[    1.356] C2, A kilidini aldi
+[    1.356] C2, A tamponundan 924 tuketti (1/5)
+[    1.356] C2, A kilidini birakti
+[    1.356] C4, A kilidini aldi
+[    1.356] C4, A tamponundan 649 tuketti (0/5)
+[    1.356] C4, A kilidini birakti
+[    1.366] C3, A tamponu BOS, bekliyor
+[    1.366] C2, A tamponu BOS, bekliyor
+[    1.366] C4, A tamponu BOS, bekliyor
+[    1.366] C1, A tamponu BOS, bekliyor
+[    1.406] P2, A kilidini aldi
+[    1.406] P2, 253 uretti -> A (1/5)
+[    1.406] P2, A kilidini birakti
+[    1.406] P1, A kilidini aldi
+[    1.406] P1, 378 uretti -> A (2/5)
+[    1.406] P1, A kilidini birakti
+[    1.406] C7, A kilidini aldi
+[    1.406] C7, A tamponundan 253 tuketti (1/5)
+[    1.406] C7, A kilidini birakti
+[    1.406] P4, A kilidini aldi
+[    1.406] C8, A kilidini bekliyor (kilit sahibi: P4)
+[    1.406] P4, 499 uretti -> A (2/5)
+[    1.406] P4, A kilidini birakti
+[    1.406] P3, A kilidini bekliyor (kilit sahibi: P4)
+[    1.406] P3, A kilidini aldi
+[    1.406] P3, 352 uretti -> A (3/5)
+[    1.406] P3, A kilidini birakti
+[    1.406] C8, A kilidini aldi
+[    1.406] C8, A tamponundan 378 tuketti (2/5)
+[    1.406] C8, A kilidini birakti
+[    1.406] C10, A kilidini bekliyor (kilit sahibi: C8)
+[    1.406] C10, A kilidini aldi
+[    1.406] C10, A tamponundan 499 tuketti (1/5)
+[    1.406] C10, A kilidini birakti
+[    1.406] C6, A kilidini bekliyor (kilit sahibi: C8)
+[    1.406] C6, A kilidini aldi
+[    1.406] C6, A tamponundan 352 tuketti (0/5)
+[    1.406] C6, A kilidini birakti
+[    1.416] C7, A tamponu BOS, bekliyor
+[    1.416] C8, A tamponu BOS, bekliyor
+[    1.416] C6, A tamponu BOS, bekliyor
+[    1.416] C10, A tamponu BOS, bekliyor
+[    1.456] P2, A kilidini aldi
+[    1.456] P2, 611 uretti -> A (1/5)
+[    1.456] P2, A kilidini birakti
+[    1.456] P4, A kilidini aldi
+[    1.456] P4, 775 uretti -> A (2/5)
+[    1.456] P4, A kilidini birakti
+[    1.456] C2, A kilidini aldi
+[    1.456] C2, A tamponundan 611 tuketti (1/5)
+[    1.456] C2, A kilidini birakti
+[    1.456] P3, A kilidini aldi
+[    1.456] P3, 905 uretti -> A (2/5)
+[    1.456] P3, A kilidini birakti
+[    1.456] P1, A kilidini aldi
+[    1.456] P1, 294 uretti -> A (3/5)
+[    1.456] P1, A kilidini birakti
+[    1.456] C4, A kilidini aldi
+[    1.456] C4, A tamponundan 775 tuketti (2/5)
+[    1.456] C4, A kilidini birakti
+[    1.456] C1, A kilidini aldi
+[    1.456] C1, A tamponundan 905 tuketti (1/5)
+[    1.456] C1, A kilidini birakti
+[    1.456] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    1.456] C3, A kilidini aldi
+[    1.456] C3, A tamponundan 294 tuketti (0/5)
+[    1.456] C3, A kilidini birakti
+[    1.466] C2, A tamponu BOS, bekliyor
+[    1.466] C4, A tamponu BOS, bekliyor
+[    1.466] C3, A tamponu BOS, bekliyor
+[    1.466] C1, A tamponu BOS, bekliyor
+[    1.506] P2, A kilidini aldi
+[    1.506] P2, 959 uretti -> A (1/5)
+[    1.506] P2, A kilidini birakti
+[    1.506] C7, A kilidini aldi
+[    1.506] C7, A tamponundan 959 tuketti (0/5)
+[    1.506] C7, A kilidini birakti
+[    1.506] P4, A kilidini aldi
+[    1.506] P4, 749 uretti -> A (1/5)
+[    1.506] P4, A kilidini birakti
+[    1.506] C8, A kilidini aldi
+[    1.506] C8, A tamponundan 749 tuketti (0/5)
+[    1.506] C8, A kilidini birakti
+[    1.506] P1, A kilidini bekliyor (kilit sahibi: C8)
+[    1.506] P1, A kilidini aldi
+[    1.506] P1, 464 uretti -> A (1/5)
+[    1.506] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    1.506] P1, A kilidini birakti
+[    1.506] P3, A kilidini aldi
+[    1.506] P3, 254 uretti -> A (2/5)
+[    1.506] C6, A kilidini bekliyor (kilit sahibi: P3)
+[    1.506] P3, A kilidini birakti
+[    1.506] C6, A kilidini aldi
+[    1.506] C6, A tamponundan 464 tuketti (1/5)
+[    1.506] C6, A kilidini birakti
+[    1.506] C10, A kilidini aldi
+[    1.506] C10, A tamponundan 254 tuketti (0/5)
+[    1.506] C10, A kilidini birakti
+[    1.516] C7, A tamponu BOS, bekliyor
+[    1.516] C8, A tamponu BOS, bekliyor
+[    1.516] C6, A tamponu BOS, bekliyor
+[    1.516] C10, A tamponu BOS, bekliyor
+[    1.556] P2, A kilidini aldi
+[    1.556] P2, 948 uretti -> A (1/5)
+[    1.556] P2, A kilidini birakti
+[    1.556] P4, A kilidini aldi
+[    1.556] P4, 741 uretti -> A (2/5)
+[    1.556] P4, A kilidini birakti
+[    1.556] P1, A kilidini aldi
+[    1.556] P1, 675 uretti -> A (3/5)
+[    1.556] P1, A kilidini birakti
+[    1.556] C2, A kilidini bekliyor (kilit sahibi: P1)
+[    1.556] C2, A kilidini aldi
+[    1.556] C2, A tamponundan 948 tuketti (2/5)
+[    1.556] C2, A kilidini birakti
+[    1.556] C4, A kilidini aldi
+[    1.556] C4, A tamponundan 741 tuketti (1/5)
+[    1.556] C4, A kilidini birakti
+[    1.556] P3, A kilidini aldi
+[    1.556] P3, 669 uretti -> A (2/5)
+[    1.556] P3, A kilidini birakti
+[    1.556] C3, A kilidini aldi
+[    1.556] C3, A tamponundan 675 tuketti (1/5)
+[    1.556] C3, A kilidini birakti
+[    1.556] C1, A kilidini aldi
+[    1.556] C1, A tamponundan 669 tuketti (0/5)
+[    1.556] C1, A kilidini birakti
+[    1.566] C2, A tamponu BOS, bekliyor
+[    1.566] C4, A tamponu BOS, bekliyor
+[    1.567] C1, A tamponu BOS, bekliyor
+[    1.567] C3, A tamponu BOS, bekliyor
+[    1.606] P2, A kilidini aldi
+[    1.606] P2, 659 uretti -> A (1/5)
+[    1.606] P2, A kilidini birakti
+[    1.606] P1, A kilidini bekliyor (kilit sahibi: -)
+[    1.607] P1, A kilidini aldi
+[    1.607] P1, 623 uretti -> A (2/5)
+[    1.607] P1, A kilidini birakti
+[    1.606] P4, A kilidini bekliyor (kilit sahibi: P2)
+[    1.607] P3, A kilidini bekliyor (kilit sahibi: C7)
+[    1.607] C7, A kilidini aldi
+[    1.607] C7, A tamponundan 659 tuketti (1/5)
+[    1.607] C7, A kilidini birakti
+[    1.607] C8, A kilidini bekliyor (kilit sahibi: C7)
+[    1.607] C8, A kilidini aldi
+[    1.607] C8, A tamponundan 623 tuketti (0/5)
+[    1.607] C8, A kilidini birakti
+[    1.607] P3, A kilidini aldi
+[    1.607] P3, 119 uretti -> A (1/5)
+[    1.607] P3, A kilidini birakti
+[    1.607] P4, A kilidini aldi
+[    1.607] P4, 955 uretti -> A (2/5)
+[    1.607] P4, A kilidini birakti
+[    1.607] C6, A kilidini aldi
+[    1.607] C6, A tamponundan 119 tuketti (1/5)
+[    1.607] C6, A kilidini birakti
+[    1.607] C10, A kilidini aldi
+[    1.607] C10, A tamponundan 955 tuketti (0/5)
+[    1.607] C10, A kilidini birakti
+[    1.617] C8, A tamponu BOS, bekliyor
+[    1.617] C6, A tamponu BOS, bekliyor
+[    1.617] C10, A tamponu BOS, bekliyor
+[    1.617] C7, A tamponu BOS, bekliyor
+[    1.657] P2, A kilidini aldi
+[    1.657] P2, 52 uretti -> A (1/5)
+[    1.657] P2, A kilidini birakti
+[    1.657] P1, A kilidini aldi
+[    1.657] P1, 262 uretti -> A (2/5)
+[    1.657] P1, A kilidini birakti
+[    1.657] P3, A kilidini aldi
+[    1.657] P3, 290 uretti -> A (3/5)
+[    1.657] P3, A kilidini birakti
+[    1.657] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    1.657] P4, A kilidini aldi
+[    1.657] P4, 728 uretti -> A (4/5)
+[    1.657] P4, A kilidini birakti
+[    1.657] C2, A kilidini aldi
+[    1.657] C2, A tamponundan 52 tuketti (3/5)
+[    1.657] C2, A kilidini birakti
+[    1.657] C4, A kilidini aldi
+[    1.657] C4, A tamponundan 262 tuketti (2/5)
+[    1.657] C4, A kilidini birakti
+[    1.657] C1, A kilidini aldi
+[    1.657] C1, A tamponundan 290 tuketti (1/5)
+[    1.657] C1, A kilidini birakti
+[    1.657] C3, A kilidini aldi
+[    1.657] C3, A tamponundan 728 tuketti (0/5)
+[    1.657] C3, A kilidini birakti
+[    1.667] C4, A tamponu BOS, bekliyor
+[    1.667] C1, A tamponu BOS, bekliyor
+[    1.667] C2, A tamponu BOS, bekliyor
+[    1.667] C3, A tamponu BOS, bekliyor
+[    1.707] P2, A kilidini aldi
+[    1.707] P2, 358 uretti -> A (1/5)
+[    1.707] P2, A kilidini birakti
+[    1.707] P1, A kilidini aldi
+[    1.707] P1, 855 uretti -> A (2/5)
+[    1.707] P1, A kilidini birakti
+[    1.707] P3, A kilidini aldi
+[    1.707] P3, 638 uretti -> A (3/5)
+[    1.707] P3, A kilidini birakti
+[    1.707] C6, A kilidini bekliyor (kilit sahibi: P3)
+[    1.707] P4, A kilidini aldi
+[    1.707] P4, 918 uretti -> A (4/5)
+[    1.707] P4, A kilidini birakti
+[    1.707] C8, A kilidini aldi
+[    1.707] C8, A tamponundan 358 tuketti (3/5)
+[    1.707] C7, A kilidini bekliyor (kilit sahibi: C8)
+[    1.707] C8, A kilidini birakti
+[    1.707] C10, A kilidini bekliyor (kilit sahibi: C8)
+[    1.707] C10, A kilidini aldi
+[    1.707] C10, A tamponundan 855 tuketti (2/5)
+[    1.707] C10, A kilidini birakti
+[    1.707] C6, A kilidini aldi
+[    1.707] C6, A tamponundan 638 tuketti (1/5)
+[    1.707] C6, A kilidini birakti
+[    1.707] C7, A kilidini aldi
+[    1.707] C7, A tamponundan 918 tuketti (0/5)
+[    1.707] C7, A kilidini birakti
+[    1.717] C7, A tamponu BOS, bekliyor
+[    1.717] C8, A tamponu BOS, bekliyor
+[    1.717] C10, A tamponu BOS, bekliyor
+[    1.717] C6, A tamponu BOS, bekliyor
+[    1.757] P2, A kilidini aldi
+[    1.757] P2, 673 uretti -> A (1/5)
+[    1.757] P1, A kilidini bekliyor (kilit sahibi: P2)
+[    1.757] P2, A kilidini birakti
+[    1.757] P3, A kilidini aldi
+[    1.757] P3, 246 uretti -> A (2/5)
+[    1.757] P3, A kilidini birakti
+[    1.757] P1, A kilidini aldi
+[    1.757] P1, 652 uretti -> A (3/5)
+[    1.757] P1, A kilidini birakti
+[    1.757] C2, A kilidini aldi
+[    1.757] C2, A tamponundan 673 tuketti (2/5)
+[    1.757] C2, A kilidini birakti
+[    1.757] C1, A kilidini aldi
+[    1.757] C1, A tamponundan 246 tuketti (1/5)
+[    1.757] C1, A kilidini birakti
+[    1.758] P4, A kilidini aldi
+[    1.758] P4, 266 uretti -> A (2/5)
+[    1.758] P4, A kilidini birakti
+[    1.758] C4, A kilidini aldi
+[    1.758] C4, A tamponundan 652 tuketti (1/5)
+[    1.758] C4, A kilidini birakti
+[    1.758] C3, A kilidini aldi
+[    1.758] C3, A tamponundan 266 tuketti (0/5)
+[    1.758] C3, A kilidini birakti
+[    1.767] C1, A tamponu BOS, bekliyor
+[    1.767] C2, A tamponu BOS, bekliyor
+[    1.768] C3, A tamponu BOS, bekliyor
+[    1.769] C4, A tamponu BOS, bekliyor
+[    1.807] P2, A kilidini aldi
+[    1.807] P2, 46 uretti -> A (1/5)
+[    1.807] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    1.807] P2, A kilidini birakti
+[    1.807] P1, A kilidini aldi
+[    1.807] P1, 859 uretti -> A (2/5)
+[    1.807] P1, A kilidini birakti
+[    1.807] P3, A kilidini aldi
+[    1.807] P3, 681 uretti -> A (3/5)
+[    1.807] P3, A kilidini birakti
+[    1.807] C10, A kilidini aldi
+[    1.807] C10, A tamponundan 46 tuketti (2/5)
+[    1.807] C10, A kilidini birakti
+[    1.807] C7, A kilidini aldi
+[    1.807] C7, A tamponundan 859 tuketti (1/5)
+[    1.807] C7, A kilidini birakti
+[    1.807] C8, A kilidini bekliyor (kilit sahibi: C10)
+[    1.807] C8, A kilidini aldi
+[    1.807] C8, A tamponundan 681 tuketti (0/5)
+[    1.807] C8, A kilidini birakti
+[    1.809] P4, A kilidini aldi
+[    1.809] P4, 869 uretti -> A (1/5)
+[    1.809] P4, A kilidini birakti
+[    1.809] C6, A kilidini aldi
+[    1.809] C6, A tamponundan 869 tuketti (0/5)
+[    1.809] C6, A kilidini birakti
+[    1.817] C10, A tamponu BOS, bekliyor
+[    1.817] C7, A tamponu BOS, bekliyor
+[    1.818] C8, A tamponu BOS, bekliyor
+[    1.819] C6, A tamponu BOS, bekliyor
+[    1.857] P2, A kilidini bekliyor (kilit sahibi: P1)
+[    1.857] P1, A kilidini aldi
+[    1.858] P1, 759 uretti -> A (1/5)
+[    1.858] P1, A kilidini birakti
+[    1.857] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    1.858] P3, A kilidini aldi
+[    1.858] P3, 316 uretti -> A (2/5)
+[    1.858] P3, A kilidini birakti
+[    1.858] P2, A kilidini aldi
+[    1.858] P2, 314 uretti -> A (3/5)
+[    1.858] P2, A kilidini birakti
+[    1.858] C3, A kilidini aldi
+[    1.858] C3, A tamponundan 759 tuketti (2/5)
+[    1.858] C3, A kilidini birakti
+[    1.858] C2, A kilidini aldi
+[    1.858] C2, A tamponundan 316 tuketti (1/5)
+[    1.858] C2, A kilidini birakti
+[    1.858] C1, A kilidini aldi
+[    1.858] C1, A tamponundan 314 tuketti (0/5)
+[    1.858] C1, A kilidini birakti
+[    1.859] P4, A kilidini aldi
+[    1.859] P4, 719 uretti -> A (1/5)
+[    1.859] P4, A kilidini birakti
+[    1.859] C4, A kilidini aldi
+[    1.859] C4, A tamponundan 719 tuketti (0/5)
+[    1.859] C4, A kilidini birakti
+[    1.868] C2, A tamponu BOS, bekliyor
+[    1.868] C1, A tamponu BOS, bekliyor
+[    1.868] C3, A tamponu BOS, bekliyor
+[    1.869] C4, A tamponu BOS, bekliyor
+[    1.908] P1, A kilidini aldi
+[    1.908] P1, 217 uretti -> A (1/5)
+[    1.908] P1, A kilidini birakti
+[    1.908] P2, A kilidini bekliyor (kilit sahibi: P1)
+[    1.908] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    1.908] C10, A kilidini aldi
+[    1.908] C10, A tamponundan 217 tuketti (0/5)
+[    1.908] C10, A kilidini birakti
+[    1.908] P2, A kilidini aldi
+[    1.908] P2, 27 uretti -> A (1/5)
+[    1.908] P2, A kilidini birakti
+[    1.908] P3, A kilidini aldi
+[    1.908] P3, 661 uretti -> A (2/5)
+[    1.908] P3, A kilidini birakti
+[    1.908] C7, A kilidini aldi
+[    1.908] C7, A tamponundan 27 tuketti (1/5)
+[    1.908] C7, A kilidini birakti
+[    1.908] C8, A kilidini aldi
+[    1.908] C8, A tamponundan 661 tuketti (0/5)
+[    1.908] C8, A kilidini birakti
+[    1.909] P4, A kilidini aldi
+[    1.909] P4, 495 uretti -> A (1/5)
+[    1.909] P4, A kilidini birakti
+[    1.909] C6, A kilidini aldi
+[    1.909] C6, A tamponundan 495 tuketti (0/5)
+[    1.909] C6, A kilidini birakti
+[    1.918] C8, A tamponu BOS, bekliyor
+[    1.918] C10, A tamponu BOS, bekliyor
+[    1.918] C7, A tamponu BOS, bekliyor
+[    1.919] C6, A tamponu BOS, bekliyor
+[    1.958] P1, A kilidini aldi
+[    1.958] P1, 185 uretti -> A (1/5)
+[    1.958] P1, A kilidini birakti
+[    1.958] P2, A kilidini aldi
+[    1.958] P2, 480 uretti -> A (2/5)
+[    1.958] P2, A kilidini birakti
+[    1.958] P3, A kilidini aldi
+[    1.958] P3, 200 uretti -> A (3/5)
+[    1.958] P3, A kilidini birakti
+[    1.958] C2, A kilidini aldi
+[    1.958] C2, A tamponundan 185 tuketti (2/5)
+[    1.958] C1, A kilidini bekliyor (kilit sahibi: C2)
+[    1.958] C3, A kilidini bekliyor (kilit sahibi: -)
+[    1.958] C2, A kilidini birakti
+[    1.958] C1, A kilidini aldi
+[    1.958] C1, A tamponundan 480 tuketti (1/5)
+[    1.958] C1, A kilidini birakti
+[    1.958] C3, A kilidini aldi
+[    1.958] C3, A tamponundan 200 tuketti (0/5)
+[    1.958] C3, A kilidini birakti
+[    1.959] P4, A kilidini aldi
+[    1.959] P4, 247 uretti -> A (1/5)
+[    1.959] P4, A kilidini birakti
+[    1.959] C4, A kilidini aldi
+[    1.959] C4, A tamponundan 247 tuketti (0/5)
+[    1.959] C4, A kilidini birakti
+[    1.968] C1, A tamponu BOS, bekliyor
+[    1.968] C3, A tamponu BOS, bekliyor
+[    1.968] C2, A tamponu BOS, bekliyor
+[    1.969] C4, A tamponu BOS, bekliyor
+[    2.004] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 2.0 sn) C9(A tampon bos, 2.0 sn)
+[    2.008] P1, A kilidini aldi
+[    2.008] P1, 493 uretti -> A (1/5)
+[    2.008] P1, A kilidini birakti
+[    2.008] C8, A kilidini aldi
+[    2.008] C8, A tamponundan 493 tuketti (0/5)
+[    2.008] C8, A kilidini birakti
+[    2.008] P2, A kilidini aldi
+[    2.008] P2, 482 uretti -> A (1/5)
+[    2.008] P2, A kilidini birakti
+[    2.008] C10, A kilidini aldi
+[    2.008] C10, A tamponundan 482 tuketti (0/5)
+[    2.008] C10, A kilidini birakti
+[    2.008] P3, A kilidini aldi
+[    2.008] P3, 224 uretti -> A (1/5)
+[    2.008] P3, A kilidini birakti
+[    2.008] C7, A kilidini aldi
+[    2.008] C7, A tamponundan 224 tuketti (0/5)
+[    2.008] C7, A kilidini birakti
+[    2.009] P4, A kilidini aldi
+[    2.009] P4, 38 uretti -> A (1/5)
+[    2.009] P4, A kilidini birakti
+[    2.009] C6, A kilidini aldi
+[    2.009] C6, A tamponundan 38 tuketti (0/5)
+[    2.009] C6, A kilidini birakti
+[    2.018] C8, A tamponu BOS, bekliyor
+[    2.018] C7, A tamponu BOS, bekliyor
+[    2.018] C10, A tamponu BOS, bekliyor
+[    2.019] C6, A tamponu BOS, bekliyor
+[    2.058] P1, A kilidini aldi
+[    2.058] P1, 167 uretti -> A (1/5)
+[    2.058] P1, A kilidini birakti
+[    2.058] P2, A kilidini aldi
+[    2.058] P2, 976 uretti -> A (2/5)
+[    2.058] P2, A kilidini birakti
+[    2.058] C1, A kilidini aldi
+[    2.058] C1, A tamponundan 167 tuketti (1/5)
+[    2.058] C1, A kilidini birakti
+[    2.058] C3, A kilidini aldi
+[    2.058] C3, A tamponundan 976 tuketti (0/5)
+[    2.058] C3, A kilidini birakti
+[    2.058] P3, A kilidini aldi
+[    2.058] P3, 257 uretti -> A (1/5)
+[    2.058] P3, A kilidini birakti
+[    2.059] C2, A kilidini aldi
+[    2.059] C2, A tamponundan 257 tuketti (0/5)
+[    2.059] C2, A kilidini birakti
+[    2.059] P4, A kilidini aldi
+[    2.059] P4, 714 uretti -> A (1/5)
+[    2.059] P4, A kilidini birakti
+[    2.059] C4, A kilidini aldi
+[    2.059] C4, A tamponundan 714 tuketti (0/5)
+[    2.059] C4, A kilidini birakti
+[    2.068] C1, A tamponu BOS, bekliyor
+[    2.069] C3, A tamponu BOS, bekliyor
+[    2.069] C2, A tamponu BOS, bekliyor
+[    2.069] C4, A tamponu BOS, bekliyor
+[    2.108] P1, A kilidini aldi
+[    2.108] P1, 167 uretti -> A (1/5)
+[    2.108] P1, A kilidini birakti
+[    2.108] C8, A kilidini aldi
+[    2.108] P2, A kilidini bekliyor (kilit sahibi: C8)
+[    2.108] C8, A tamponundan 167 tuketti (0/5)
+[    2.108] C8, A kilidini birakti
+[    2.109] P2, A kilidini aldi
+[    2.109] P2, 759 uretti -> A (1/5)
+[    2.109] P2, A kilidini birakti
+[    2.109] C7, A kilidini aldi
+[    2.109] C7, A tamponundan 759 tuketti (0/5)
+[    2.109] C7, A kilidini birakti
+[    2.109] P3, A kilidini aldi
+[    2.109] P3, 751 uretti -> A (1/5)
+[    2.109] P3, A kilidini birakti
+[    2.109] C10, A kilidini aldi
+[    2.109] C10, A tamponundan 751 tuketti (0/5)
+[    2.109] C10, A kilidini birakti
+[    2.109] P4, A kilidini aldi
+[    2.109] P4, 695 uretti -> A (1/5)
+[    2.109] P4, A kilidini birakti
+[    2.109] C6, A kilidini aldi
+[    2.109] C6, A tamponundan 695 tuketti (0/5)
+[    2.109] C6, A kilidini birakti
+[    2.119] C7, A tamponu BOS, bekliyor
+[    2.119] C8, A tamponu BOS, bekliyor
+[    2.119] C10, A tamponu BOS, bekliyor
+[    2.119] C6, A tamponu BOS, bekliyor
+[    2.158] P1, A kilidini aldi
+[    2.159] P1, 390 uretti -> A (1/5)
+[    2.159] P1, A kilidini birakti
+[    2.159] C1, A kilidini aldi
+[    2.159] C1, A tamponundan 390 tuketti (0/5)
+[    2.159] C1, A kilidini birakti
+[    2.159] P2, A kilidini aldi
+[    2.159] P2, 63 uretti -> A (1/5)
+[    2.159] P2, A kilidini birakti
+[    2.159] C3, A kilidini aldi
+[    2.159] C3, A tamponundan 63 tuketti (0/5)
+[    2.159] C3, A kilidini birakti
+[    2.159] P3, A kilidini aldi
+[    2.159] P3, 408 uretti -> A (1/5)
+[    2.159] P3, A kilidini birakti
+[    2.159] C2, A kilidini aldi
+[    2.159] C2, A tamponundan 408 tuketti (0/5)
+[    2.159] C2, A kilidini birakti
+[    2.159] P4, A kilidini aldi
+[    2.159] P4, 753 uretti -> A (1/5)
+[    2.159] P4, A kilidini birakti
+[    2.159] C4, A kilidini aldi
+[    2.159] C4, A tamponundan 753 tuketti (0/5)
+[    2.159] C4, A kilidini birakti
+[    2.169] C1, A tamponu BOS, bekliyor
+[    2.169] C3, A tamponu BOS, bekliyor
+[    2.169] C2, A tamponu BOS, bekliyor
+[    2.169] C4, A tamponu BOS, bekliyor
+[    2.209] P1, A kilidini aldi
+[    2.209] P1, 457 uretti -> A (1/5)
+[    2.209] P1, A kilidini birakti
+[    2.209] C7, A kilidini aldi
+[    2.209] C7, A tamponundan 457 tuketti (0/5)
+[    2.209] C7, A kilidini birakti
+[    2.209] P2, A kilidini aldi
+[    2.209] P2, 240 uretti -> A (1/5)
+[    2.209] P2, A kilidini birakti
+[    2.209] C8, A kilidini aldi
+[    2.209] C8, A tamponundan 240 tuketti (0/5)
+[    2.209] C8, A kilidini birakti
+[    2.209] P3, A kilidini aldi
+[    2.209] P3, 598 uretti -> A (1/5)
+[    2.209] P3, A kilidini birakti
+[    2.209] C10, A kilidini aldi
+[    2.209] C10, A tamponundan 598 tuketti (0/5)
+[    2.209] C10, A kilidini birakti
+[    2.209] P4, A kilidini aldi
+[    2.209] P4, 5 uretti -> A (1/5)
+[    2.209] P4, A kilidini birakti
+[    2.209] C6, A kilidini aldi
+[    2.209] C6, A tamponundan 5 tuketti (0/5)
+[    2.209] C6, A kilidini birakti
+[    2.219] C7, A tamponu BOS, bekliyor
+[    2.219] C8, A tamponu BOS, bekliyor
+[    2.219] C10, A tamponu BOS, bekliyor
+[    2.219] C6, A tamponu BOS, bekliyor
+[    2.259] P1, A kilidini aldi
+[    2.259] P1, 923 uretti -> A (1/5)
+[    2.259] P1, A kilidini birakti
+[    2.259] C1, A kilidini aldi
+[    2.259] C1, A tamponundan 923 tuketti (0/5)
+[    2.259] C1, A kilidini birakti
+[    2.259] P3, A kilidini aldi
+[    2.259] P3, 11 uretti -> A (1/5)
+[    2.259] P3, A kilidini birakti
+[    2.259] P2, A kilidini aldi
+[    2.259] P2, 131 uretti -> A (2/5)
+[    2.259] P2, A kilidini birakti
+[    2.259] C2, A kilidini aldi
+[    2.259] C2, A tamponundan 11 tuketti (1/5)
+[    2.259] C3, A kilidini bekliyor (kilit sahibi: C2)
+[    2.259] C2, A kilidini birakti
+[    2.259] C3, A kilidini aldi
+[    2.259] C3, A tamponundan 131 tuketti (0/5)
+[    2.259] C3, A kilidini birakti
+[    2.260] P4, A kilidini aldi
+[    2.260] P4, 868 uretti -> A (1/5)
+[    2.260] P4, A kilidini birakti
+[    2.260] C4, A kilidini aldi
+[    2.260] C4, A tamponundan 868 tuketti (0/5)
+[    2.260] C4, A kilidini birakti
+[    2.269] C1, A tamponu BOS, bekliyor
+[    2.269] C2, A tamponu BOS, bekliyor
+[    2.269] C3, A tamponu BOS, bekliyor
+[    2.270] C4, A tamponu BOS, bekliyor
+[    2.309] P1, A kilidini aldi
+[    2.309] P1, 973 uretti -> A (1/5)
+[    2.309] P1, A kilidini birakti
+[    2.309] C7, A kilidini aldi
+[    2.309] C7, A tamponundan 973 tuketti (0/5)
+[    2.309] C7, A kilidini birakti
+[    2.309] P3, A kilidini aldi
+[    2.309] P3, 731 uretti -> A (1/5)
+[    2.309] P3, A kilidini birakti
+[    2.309] C8, A kilidini aldi
+[    2.309] C8, A tamponundan 731 tuketti (0/5)
+[    2.309] C8, A kilidini birakti
+[    2.309] P2, A kilidini aldi
+[    2.309] P2, 16 uretti -> A (1/5)
+[    2.309] P2, A kilidini birakti
+[    2.309] C10, A kilidini aldi
+[    2.309] C10, A tamponundan 16 tuketti (0/5)
+[    2.309] C10, A kilidini birakti
+[    2.310] P4, A kilidini aldi
+[    2.310] P4, 222 uretti -> A (1/5)
+[    2.310] P4, A kilidini birakti
+[    2.310] C6, A kilidini aldi
+[    2.310] C6, A tamponundan 222 tuketti (0/5)
+[    2.310] C6, A kilidini birakti
+[    2.319] C7, A tamponu BOS, bekliyor
+[    2.319] C8, A tamponu BOS, bekliyor
+[    2.320] C10, A tamponu BOS, bekliyor
+[    2.320] C6, A tamponu BOS, bekliyor
+[    2.359] P1, A kilidini aldi
+[    2.359] P1, 314 uretti -> A (1/5)
+[    2.359] P1, A kilidini birakti
+[    2.359] P3, A kilidini aldi
+[    2.359] P3, 619 uretti -> A (2/5)
+[    2.359] P3, A kilidini birakti
+[    2.359] C1, A kilidini aldi
+[    2.359] C1, A tamponundan 314 tuketti (1/5)
+[    2.359] C1, A kilidini birakti
+[    2.360] C2, A kilidini aldi
+[    2.360] P2, A kilidini bekliyor (kilit sahibi: C2)
+[    2.360] C2, A tamponundan 619 tuketti (0/5)
+[    2.360] C2, A kilidini birakti
+[    2.360] P2, A kilidini aldi
+[    2.360] P2, 967 uretti -> A (1/5)
+[    2.360] P2, A kilidini birakti
+[    2.360] C3, A kilidini aldi
+[    2.360] C3, A tamponundan 967 tuketti (0/5)
+[    2.360] C3, A kilidini birakti
+[    2.360] P4, A kilidini aldi
+[    2.360] P4, 271 uretti -> A (1/5)
+[    2.360] P4, A kilidini birakti
+[    2.360] C4, A kilidini aldi
+[    2.360] C4, A tamponundan 271 tuketti (0/5)
+[    2.360] C4, A kilidini birakti
+[    2.369] C1, A tamponu BOS, bekliyor
+[    2.370] C2, A tamponu BOS, bekliyor
+[    2.370] C3, A tamponu BOS, bekliyor
+[    2.370] C4, A tamponu BOS, bekliyor
+[    2.409] P1, A kilidini aldi
+[    2.409] P1, 332 uretti -> A (1/5)
+[    2.409] P1, A kilidini birakti
+[    2.409] P3, A kilidini aldi
+[    2.409] P3, 515 uretti -> A (2/5)
+[    2.409] P3, A kilidini birakti
+[    2.409] C7, A kilidini aldi
+[    2.409] C7, A tamponundan 332 tuketti (1/5)
+[    2.409] C7, A kilidini birakti
+[    2.410] P2, A kilidini aldi
+[    2.410] P2, 123 uretti -> A (2/5)
+[    2.410] P2, A kilidini birakti
+[    2.410] C10, A kilidini aldi
+[    2.410] C10, A tamponundan 515 tuketti (1/5)
+[    2.410] C10, A kilidini birakti
+[    2.410] P4, A kilidini aldi
+[    2.410] P4, 307 uretti -> A (2/5)
+[    2.410] P4, A kilidini birakti
+[    2.410] C8, A kilidini bekliyor (kilit sahibi: P4)
+[    2.410] C8, A kilidini aldi
+[    2.410] C8, A tamponundan 123 tuketti (1/5)
+[    2.410] C8, A kilidini birakti
+[    2.410] C6, A kilidini aldi
+[    2.410] C6, A tamponundan 307 tuketti (0/5)
+[    2.410] C6, A kilidini birakti
+[    2.420] C7, A tamponu BOS, bekliyor
+[    2.420] C10, A tamponu BOS, bekliyor
+[    2.421] C8, A tamponu BOS, bekliyor
+[    2.421] C6, A tamponu BOS, bekliyor
+[    2.460] P1, A kilidini aldi
+[    2.460] P1, 90 uretti -> A (1/5)
+[    2.460] P1, A kilidini birakti
+[    2.460] P3, A kilidini aldi
+[    2.460] P3, 936 uretti -> A (2/5)
+[    2.460] P3, A kilidini birakti
+[    2.460] C2, A kilidini aldi
+[    2.460] C2, A tamponundan 90 tuketti (1/5)
+[    2.460] C2, A kilidini birakti
+[    2.460] C1, A kilidini aldi
+[    2.460] C1, A tamponundan 936 tuketti (0/5)
+[    2.460] C1, A kilidini birakti
+[    2.460] P2, A kilidini aldi
+[    2.460] P2, 189 uretti -> A (1/5)
+[    2.460] P2, A kilidini birakti
+[    2.460] C3, A kilidini aldi
+[    2.460] C3, A tamponundan 189 tuketti (0/5)
+[    2.460] C3, A kilidini birakti
+[    2.461] P4, A kilidini aldi
+[    2.461] P4, 587 uretti -> A (1/5)
+[    2.461] P4, A kilidini birakti
+[    2.461] C4, A kilidini aldi
+[    2.461] C4, A tamponundan 587 tuketti (0/5)
+[    2.461] C4, A kilidini birakti
+[    2.470] C2, A tamponu BOS, bekliyor
+[    2.470] C1, A tamponu BOS, bekliyor
+[    2.470] C3, A tamponu BOS, bekliyor
+[    2.471] C4, A tamponu BOS, bekliyor
+[    2.510] P1, A kilidini aldi
+[    2.510] P1, 283 uretti -> A (1/5)
+[    2.510] P1, A kilidini birakti
+[    2.510] C7, A kilidini aldi
+[    2.510] P3, A kilidini bekliyor (kilit sahibi: C7)
+[    2.510] C7, A tamponundan 283 tuketti (0/5)
+[    2.510] C7, A kilidini birakti
+[    2.510] P3, A kilidini aldi
+[    2.510] P3, 286 uretti -> A (1/5)
+[    2.510] P3, A kilidini birakti
+[    2.510] C10, A kilidini aldi
+[    2.510] C10, A tamponundan 286 tuketti (0/5)
+[    2.510] C10, A kilidini birakti
+[    2.510] P2, A kilidini aldi
+[    2.510] P2, 397 uretti -> A (1/5)
+[    2.510] P2, A kilidini birakti
+[    2.510] C8, A kilidini aldi
+[    2.510] C8, A tamponundan 397 tuketti (0/5)
+[    2.510] C8, A kilidini birakti
+[    2.511] P4, A kilidini aldi
+[    2.511] P4, 400 uretti -> A (1/5)
+[    2.511] P4, A kilidini birakti
+[    2.511] C6, A kilidini aldi
+[    2.511] C6, A tamponundan 400 tuketti (0/5)
+[    2.511] C6, A kilidini birakti
+[    2.520] C7, A tamponu BOS, bekliyor
+[    2.520] C10, A tamponu BOS, bekliyor
+[    2.520] C8, A tamponu BOS, bekliyor
+[    2.521] C6, A tamponu BOS, bekliyor
+[    2.560] P1, A kilidini aldi
+[    2.560] P1, 984 uretti -> A (1/5)
+[    2.560] P1, A kilidini birakti
+[    2.560] P2, A kilidini aldi
+[    2.560] P2, 991 uretti -> A (2/5)
+[    2.560] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    2.560] P2, A kilidini birakti
+[    2.560] P3, A kilidini aldi
+[    2.560] P3, 422 uretti -> A (3/5)
+[    2.560] P3, A kilidini birakti
+[    2.560] C3, A kilidini aldi
+[    2.560] C3, A tamponundan 984 tuketti (2/5)
+[    2.560] C3, A kilidini birakti
+[    2.560] C2, A kilidini aldi
+[    2.560] C2, A tamponundan 991 tuketti (1/5)
+[    2.560] C2, A kilidini birakti
+[    2.560] C1, A kilidini aldi
+[    2.560] C1, A tamponundan 422 tuketti (0/5)
+[    2.560] C1, A kilidini birakti
+[    2.561] P4, A kilidini aldi
+[    2.561] P4, 406 uretti -> A (1/5)
+[    2.561] P4, A kilidini birakti
+[    2.561] C4, A kilidini aldi
+[    2.561] C4, A tamponundan 406 tuketti (0/5)
+[    2.561] C4, A kilidini birakti
+[    2.570] C3, A tamponu BOS, bekliyor
+[    2.571] C2, A tamponu BOS, bekliyor
+[    2.571] C1, A tamponu BOS, bekliyor
+[    2.571] C4, A tamponu BOS, bekliyor
+[    2.610] P1, A kilidini aldi
+[    2.610] P1, 380 uretti -> A (1/5)
+[    2.610] P1, A kilidini birakti
+[    2.610] C7, A kilidini aldi
+[    2.610] C7, A tamponundan 380 tuketti (0/5)
+[    2.610] C7, A kilidini birakti
+[    2.610] P3, A kilidini aldi
+[    2.610] P3, 265 uretti -> A (1/5)
+[    2.610] P3, A kilidini birakti
+[    2.610] P2, A kilidini aldi
+[    2.610] P2, 310 uretti -> A (2/5)
+[    2.610] P2, A kilidini birakti
+[    2.610] C8, A kilidini aldi
+[    2.610] C8, A tamponundan 265 tuketti (1/5)
+[    2.610] C8, A kilidini birakti
+[    2.610] C10, A kilidini aldi
+[    2.610] C10, A tamponundan 310 tuketti (0/5)
+[    2.610] C10, A kilidini birakti
+[    2.611] P4, A kilidini aldi
+[    2.611] P4, 772 uretti -> A (1/5)
+[    2.611] P4, A kilidini birakti
+[    2.611] C6, A kilidini aldi
+[    2.611] C6, A tamponundan 772 tuketti (0/5)
+[    2.611] C6, A kilidini birakti
+[    2.620] C7, A tamponu BOS, bekliyor
+[    2.621] C8, A tamponu BOS, bekliyor
+[    2.621] C10, A tamponu BOS, bekliyor
+[    2.621] C6, A tamponu BOS, bekliyor
+[    2.660] P1, A kilidini aldi
+[    2.660] P1, 435 uretti -> A (1/5)
+[    2.660] P1, A kilidini birakti
+[    2.661] P3, A kilidini aldi
+[    2.661] P3, 825 uretti -> A (2/5)
+[    2.661] P3, A kilidini birakti
+[    2.661] P2, A kilidini aldi
+[    2.661] P2, 706 uretti -> A (3/5)
+[    2.661] P2, A kilidini birakti
+[    2.661] C2, A kilidini aldi
+[    2.661] C2, A tamponundan 435 tuketti (2/5)
+[    2.661] C2, A kilidini birakti
+[    2.661] C1, A kilidini aldi
+[    2.661] C1, A tamponundan 825 tuketti (1/5)
+[    2.661] C1, A kilidini birakti
+[    2.661] P4, A kilidini aldi
+[    2.661] P4, 119 uretti -> A (2/5)
+[    2.661] P4, A kilidini birakti
+[    2.661] C4, A kilidini aldi
+[    2.661] C4, A tamponundan 706 tuketti (1/5)
+[    2.661] C4, A kilidini birakti
+[    2.662] C3, A kilidini aldi
+[    2.662] C3, A tamponundan 119 tuketti (0/5)
+[    2.662] C3, A kilidini birakti
+[    2.671] C1, A tamponu BOS, bekliyor
+[    2.671] C2, A tamponu BOS, bekliyor
+[    2.671] C4, A tamponu BOS, bekliyor
+[    2.672] C3, A tamponu BOS, bekliyor
+[    2.711] P1, A kilidini aldi
+[    2.711] P1, 173 uretti -> A (1/5)
+[    2.711] P1, A kilidini birakti
+[    2.711] C7, A kilidini aldi
+[    2.711] C7, A tamponundan 173 tuketti (0/5)
+[    2.711] P3, A kilidini bekliyor (kilit sahibi: C7)
+[    2.711] C7, A kilidini birakti
+[    2.711] P3, A kilidini aldi
+[    2.711] P3, 213 uretti -> A (1/5)
+[    2.711] P3, A kilidini birakti
+[    2.711] P2, A kilidini aldi
+[    2.711] P2, 881 uretti -> A (2/5)
+[    2.711] P2, A kilidini birakti
+[    2.711] C8, A kilidini bekliyor (kilit sahibi: P2)
+[    2.711] C8, A kilidini aldi
+[    2.711] C8, A tamponundan 213 tuketti (1/5)
+[    2.711] C8, A kilidini birakti
+[    2.711] C10, A kilidini aldi
+[    2.711] C10, A tamponundan 881 tuketti (0/5)
+[    2.711] C10, A kilidini birakti
+[    2.711] P4, A kilidini aldi
+[    2.711] P4, 496 uretti -> A (1/5)
+[    2.711] P4, A kilidini birakti
+[    2.711] C6, A kilidini aldi
+[    2.711] C6, A tamponundan 496 tuketti (0/5)
+[    2.711] C6, A kilidini birakti
+[    2.721] C7, A tamponu BOS, bekliyor
+[    2.721] C8, A tamponu BOS, bekliyor
+[    2.721] C10, A tamponu BOS, bekliyor
+[    2.721] C6, A tamponu BOS, bekliyor
+[    2.761] P1, A kilidini aldi
+[    2.761] P1, 121 uretti -> A (1/5)
+[    2.761] P1, A kilidini birakti
+[    2.761] P3, A kilidini aldi
+[    2.761] P3, 632 uretti -> A (2/5)
+[    2.761] P2, A kilidini bekliyor (kilit sahibi: P3)
+[    2.761] P3, A kilidini birakti
+[    2.761] P2, A kilidini aldi
+[    2.761] P2, 853 uretti -> A (3/5)
+[    2.761] P2, A kilidini birakti
+[    2.761] C1, A kilidini aldi
+[    2.761] C1, A tamponundan 121 tuketti (2/5)
+[    2.761] C1, A kilidini birakti
+[    2.761] C2, A kilidini aldi
+[    2.761] C2, A tamponundan 632 tuketti (1/5)
+[    2.761] C2, A kilidini birakti
+[    2.761] C4, A kilidini aldi
+[    2.761] C4, A tamponundan 853 tuketti (0/5)
+[    2.761] C4, A kilidini birakti
+[    2.761] P4, A kilidini aldi
+[    2.761] P4, 364 uretti -> A (1/5)
+[    2.761] P4, A kilidini birakti
+[    2.761] C3, A kilidini aldi
+[    2.761] C3, A tamponundan 364 tuketti (0/5)
+[    2.761] C3, A kilidini birakti
+[    2.771] C1, A tamponu BOS, bekliyor
+[    2.771] C2, A tamponu BOS, bekliyor
+[    2.771] C4, A tamponu BOS, bekliyor
+[    2.771] C3, A tamponu BOS, bekliyor
+[    2.811] P1, A kilidini aldi
+[    2.811] P1, 496 uretti -> A (1/5)
+[    2.811] P1, A kilidini birakti
+[    2.811] P2, A kilidini aldi
+[    2.811] P2, 800 uretti -> A (2/5)
+[    2.811] P2, A kilidini birakti
+[    2.811] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    2.811] P3, A kilidini aldi
+[    2.811] P3, 56 uretti -> A (3/5)
+[    2.811] P3, A kilidini birakti
+[    2.811] C7, A kilidini aldi
+[    2.811] C10, A kilidini bekliyor (kilit sahibi: C7)
+[    2.811] C7, A tamponundan 496 tuketti (2/5)
+[    2.811] C7, A kilidini birakti
+[    2.811] C8, A kilidini bekliyor (kilit sahibi: C7)
+[    2.811] C8, A kilidini aldi
+[    2.811] C8, A tamponundan 800 tuketti (1/5)
+[    2.811] C8, A kilidini birakti
+[    2.811] C10, A kilidini aldi
+[    2.811] C10, A tamponundan 56 tuketti (0/5)
+[    2.811] C10, A kilidini birakti
+[    2.811] P4, A kilidini aldi
+[    2.811] P4, 432 uretti -> A (1/5)
+[    2.811] P4, A kilidini birakti
+[    2.811] C6, A kilidini aldi
+[    2.811] C6, A tamponundan 432 tuketti (0/5)
+[    2.811] C6, A kilidini birakti
+[    2.821] C7, A tamponu BOS, bekliyor
+[    2.821] C10, A tamponu BOS, bekliyor
+[    2.821] C8, A tamponu BOS, bekliyor
+[    2.821] C6, A tamponu BOS, bekliyor
+[    2.861] P1, A kilidini aldi
+[    2.861] P1, 704 uretti -> A (1/5)
+[    2.861] P1, A kilidini birakti
+[    2.861] P2, A kilidini aldi
+[    2.861] P2, 492 uretti -> A (2/5)
+[    2.861] P2, A kilidini birakti
+[    2.861] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    2.861] P3, A kilidini aldi
+[    2.861] P3, 304 uretti -> A (3/5)
+[    2.861] P3, A kilidini birakti
+[    2.861] C2, A kilidini aldi
+[    2.861] C2, A tamponundan 704 tuketti (2/5)
+[    2.861] C2, A kilidini birakti
+[    2.861] C4, A kilidini aldi
+[    2.861] C4, A tamponundan 492 tuketti (1/5)
+[    2.861] C4, A kilidini birakti
+[    2.861] P4, A kilidini aldi
+[    2.861] P4, 715 uretti -> A (2/5)
+[    2.861] P4, A kilidini birakti
+[    2.861] C1, A kilidini aldi
+[    2.861] C1, A tamponundan 304 tuketti (1/5)
+[    2.861] C1, A kilidini birakti
+[    2.861] C3, A kilidini aldi
+[    2.861] C3, A tamponundan 715 tuketti (0/5)
+[    2.861] C3, A kilidini birakti
+[    2.872] C2, A tamponu BOS, bekliyor
+[    2.872] C4, A tamponu BOS, bekliyor
+[    2.873] C1, A tamponu BOS, bekliyor
+[    2.873] C3, A tamponu BOS, bekliyor
+[    2.912] P3, A kilidini aldi
+[    2.912] P3, 527 uretti -> A (1/5)
+[    2.912] P3, A kilidini birakti
+[    2.912] P2, A kilidini bekliyor (kilit sahibi: P3)
+[    2.912] P2, A kilidini aldi
+[    2.912] P2, 160 uretti -> A (2/5)
+[    2.912] P2, A kilidini birakti
+[    2.912] C10, A kilidini aldi
+[    2.912] C10, A tamponundan 527 tuketti (1/5)
+[    2.912] C10, A kilidini birakti
+[    2.912] P1, A kilidini aldi
+[    2.912] P4, A kilidini bekliyor (kilit sahibi: P1)
+[    2.912] C7, A kilidini bekliyor (kilit sahibi: P1)
+[    2.912] P1, 546 uretti -> A (2/5)
+[    2.912] P1, A kilidini birakti
+[    2.912] P4, A kilidini aldi
+[    2.912] P4, 566 uretti -> A (3/5)
+[    2.912] P4, A kilidini birakti
+[    2.912] C7, A kilidini aldi
+[    2.912] C7, A tamponundan 160 tuketti (2/5)
+[    2.912] C7, A kilidini birakti
+[    2.912] C8, A kilidini aldi
+[    2.912] C8, A tamponundan 546 tuketti (1/5)
+[    2.912] C8, A kilidini birakti
+[    2.912] C6, A kilidini aldi
+[    2.912] C6, A tamponundan 566 tuketti (0/5)
+[    2.912] C6, A kilidini birakti
+[    2.922] C10, A tamponu BOS, bekliyor
+[    2.922] C7, A tamponu BOS, bekliyor
+[    2.922] C8, A tamponu BOS, bekliyor
+[    2.922] C6, A tamponu BOS, bekliyor
+[    2.962] P3, A kilidini aldi
+[    2.962] P3, 152 uretti -> A (1/5)
+[    2.962] P3, A kilidini birakti
+[    2.962] P2, A kilidini aldi
+[    2.962] P2, 412 uretti -> A (2/5)
+[    2.962] P2, A kilidini birakti
+[    2.962] C4, A kilidini aldi
+[    2.962] C4, A tamponundan 152 tuketti (1/5)
+[    2.962] C4, A kilidini birakti
+[    2.962] P4, A kilidini aldi
+[    2.962] P4, 469 uretti -> A (2/5)
+[    2.962] P4, A kilidini birakti
+[    2.962] C2, A kilidini aldi
+[    2.962] C2, A tamponundan 412 tuketti (1/5)
+[    2.962] C2, A kilidini birakti
+[    2.962] C1, A kilidini aldi
+[    2.962] C1, A tamponundan 469 tuketti (0/5)
+[    2.962] C1, A kilidini birakti
+[    2.962] P1, A kilidini aldi
+[    2.962] P1, 96 uretti -> A (1/5)
+[    2.962] P1, A kilidini birakti
+[    2.962] C3, A kilidini aldi
+[    2.962] C3, A tamponundan 96 tuketti (0/5)
+[    2.962] C3, A kilidini birakti
+[    2.972] C4, A tamponu BOS, bekliyor
+[    2.972] C1, A tamponu BOS, bekliyor
+[    2.972] C2, A tamponu BOS, bekliyor
+[    2.972] C3, A tamponu BOS, bekliyor
+[    3.005] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 3.0 sn) C9(A tampon bos, 3.0 sn)
+[    3.012] P2, A kilidini aldi
+[    3.012] P2, 195 uretti -> A (1/5)
+[    3.012] P2, A kilidini birakti
+[    3.012] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    3.012] P3, A kilidini aldi
+[    3.012] P3, 561 uretti -> A (2/5)
+[    3.012] P3, A kilidini birakti
+[    3.012] C10, A kilidini aldi
+[    3.012] C10, A tamponundan 195 tuketti (1/5)
+[    3.012] C10, A kilidini birakti
+[    3.012] C7, A kilidini aldi
+[    3.012] C7, A tamponundan 561 tuketti (0/5)
+[    3.012] C7, A kilidini birakti
+[    3.012] P4, A kilidini aldi
+[    3.012] P4, 528 uretti -> A (1/5)
+[    3.012] P4, A kilidini birakti
+[    3.012] P1, A kilidini aldi
+[    3.012] P1, 228 uretti -> A (2/5)
+[    3.012] P1, A kilidini birakti
+[    3.012] C8, A kilidini aldi
+[    3.012] C8, A tamponundan 528 tuketti (1/5)
+[    3.012] C8, A kilidini birakti
+[    3.012] C6, A kilidini aldi
+[    3.012] C6, A tamponundan 228 tuketti (0/5)
+[    3.012] C6, A kilidini birakti
+[    3.022] C10, A tamponu BOS, bekliyor
+[    3.022] C7, A tamponu BOS, bekliyor
+[    3.022] C6, A tamponu BOS, bekliyor
+[    3.023] C8, A tamponu BOS, bekliyor
+[    3.062] P2, A kilidini aldi
+[    3.062] P2, 301 uretti -> A (1/5)
+[    3.062] P2, A kilidini birakti
+[    3.062] P3, A kilidini aldi
+[    3.062] P3, 540 uretti -> A (2/5)
+[    3.062] P3, A kilidini birakti
+[    3.062] C1, A kilidini aldi
+[    3.062] C1, A tamponundan 301 tuketti (1/5)
+[    3.062] C1, A kilidini birakti
+[    3.062] C4, A kilidini aldi
+[    3.062] C4, A tamponundan 540 tuketti (0/5)
+[    3.062] C4, A kilidini birakti
+[    3.062] P4, A kilidini aldi
+[    3.062] P4, 378 uretti -> A (1/5)
+[    3.062] P4, A kilidini birakti
+[    3.062] P1, A kilidini aldi
+[    3.062] P1, 15 uretti -> A (2/5)
+[    3.062] P1, A kilidini birakti
+[    3.062] C2, A kilidini aldi
+[    3.062] C2, A tamponundan 378 tuketti (1/5)
+[    3.062] C2, A kilidini birakti
+[    3.062] C3, A kilidini aldi
+[    3.062] C3, A tamponundan 15 tuketti (0/5)
+[    3.062] C3, A kilidini birakti
+[    3.072] C1, A tamponu BOS, bekliyor
+[    3.073] C4, A tamponu BOS, bekliyor
+[    3.073] C2, A tamponu BOS, bekliyor
+[    3.073] C3, A tamponu BOS, bekliyor
+[    3.112] P2, A kilidini aldi
+[    3.112] P2, 965 uretti -> A (1/5)
+[    3.112] P2, A kilidini birakti
+[    3.112] P3, A kilidini aldi
+[    3.112] P3, 980 uretti -> A (2/5)
+[    3.112] P3, A kilidini birakti
+[    3.112] C7, A kilidini aldi
+[    3.112] C7, A tamponundan 965 tuketti (1/5)
+[    3.112] C7, A kilidini birakti
+[    3.112] C10, A kilidini bekliyor (kilit sahibi: C7)
+[    3.112] C10, A kilidini aldi
+[    3.112] C10, A tamponundan 980 tuketti (0/5)
+[    3.112] C10, A kilidini birakti
+[    3.113] P4, A kilidini aldi
+[    3.113] P4, 348 uretti -> A (1/5)
+[    3.113] P4, A kilidini birakti
+[    3.113] P1, A kilidini aldi
+[    3.113] P1, 21 uretti -> A (2/5)
+[    3.113] P1, A kilidini birakti
+[    3.113] C6, A kilidini aldi
+[    3.113] C6, A tamponundan 348 tuketti (1/5)
+[    3.113] C6, A kilidini birakti
+[    3.113] C8, A kilidini aldi
+[    3.113] C8, A tamponundan 21 tuketti (0/5)
+[    3.113] C8, A kilidini birakti
+[    3.123] C7, A tamponu BOS, bekliyor
+[    3.123] C10, A tamponu BOS, bekliyor
+[    3.123] C6, A tamponu BOS, bekliyor
+[    3.123] C8, A tamponu BOS, bekliyor
+[    3.163] P2, A kilidini aldi
+[    3.163] P2, 316 uretti -> A (1/5)
+[    3.163] P2, A kilidini birakti
+[    3.163] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    3.163] P3, A kilidini aldi
+[    3.163] P3, 822 uretti -> A (2/5)
+[    3.163] P3, A kilidini birakti
+[    3.163] P1, A kilidini aldi
+[    3.163] P1, 411 uretti -> A (3/5)
+[    3.163] P1, A kilidini birakti
+[    3.163] P4, A kilidini aldi
+[    3.163] C1, A kilidini bekliyor (kilit sahibi: P4)
+[    3.163] P4, 351 uretti -> A (4/5)
+[    3.163] P4, A kilidini birakti
+[    3.163] C2, A kilidini aldi
+[    3.163] C2, A tamponundan 316 tuketti (3/5)
+[    3.163] C2, A kilidini birakti
+[    3.163] C1, A kilidini aldi
+[    3.163] C1, A tamponundan 822 tuketti (2/5)
+[    3.163] C1, A kilidini birakti
+[    3.163] C3, A kilidini aldi
+[    3.163] C3, A tamponundan 411 tuketti (1/5)
+[    3.163] C3, A kilidini birakti
+[    3.163] C4, A kilidini aldi
+[    3.163] C4, A tamponundan 351 tuketti (0/5)
+[    3.163] C4, A kilidini birakti
+[    3.173] C1, A tamponu BOS, bekliyor
+[    3.173] C2, A tamponu BOS, bekliyor
+[    3.173] C4, A tamponu BOS, bekliyor
+[    3.173] C3, A tamponu BOS, bekliyor
+[    3.213] P3, A kilidini aldi
+[    3.213] P3, 124 uretti -> A (1/5)
+[    3.213] P3, A kilidini birakti
+[    3.213] P2, A kilidini aldi
+[    3.213] P2, 7 uretti -> A (2/5)
+[    3.213] P2, A kilidini birakti
+[    3.213] C10, A kilidini aldi
+[    3.213] C10, A tamponundan 124 tuketti (1/5)
+[    3.213] C10, A kilidini birakti
+[    3.213] C7, A kilidini aldi
+[    3.213] C7, A tamponundan 7 tuketti (0/5)
+[    3.213] C7, A kilidini birakti
+[    3.213] P4, A kilidini aldi
+[    3.213] P4, 217 uretti -> A (1/5)
+[    3.213] P4, A kilidini birakti
+[    3.213] C6, A kilidini aldi
+[    3.213] C6, A tamponundan 217 tuketti (0/5)
+[    3.213] C6, A kilidini birakti
+[    3.213] P1, A kilidini aldi
+[    3.213] P1, 889 uretti -> A (1/5)
+[    3.213] P1, A kilidini birakti
+[    3.213] C8, A kilidini aldi
+[    3.213] C8, A tamponundan 889 tuketti (0/5)
+[    3.213] C8, A kilidini birakti
+[    3.223] C7, A tamponu BOS, bekliyor
+[    3.223] C10, A tamponu BOS, bekliyor
+[    3.223] C6, A tamponu BOS, bekliyor
+[    3.223] C8, A tamponu BOS, bekliyor
+[    3.263] P2, A kilidini aldi
+[    3.263] P2, 681 uretti -> A (1/5)
+[    3.263] P2, A kilidini birakti
+[    3.263] P3, A kilidini bekliyor (kilit sahibi: P2)
+[    3.263] P3, A kilidini aldi
+[    3.263] P3, 637 uretti -> A (2/5)
+[    3.263] P3, A kilidini birakti
+[    3.263] P4, A kilidini aldi
+[    3.263] P4, 641 uretti -> A (3/5)
+[    3.263] P4, A kilidini birakti
+[    3.263] P1, A kilidini aldi
+[    3.263] P1, 796 uretti -> A (4/5)
+[    3.263] C4, A kilidini bekliyor (kilit sahibi: P1)
+[    3.263] P1, A kilidini birakti
+[    3.263] C1, A kilidini bekliyor (kilit sahibi: -)
+[    3.263] C1, A kilidini aldi
+[    3.263] C1, A tamponundan 681 tuketti (3/5)
+[    3.263] C1, A kilidini birakti
+[    3.263] C2, A kilidini bekliyor (kilit sahibi: -)
+[    3.263] C2, A kilidini aldi
+[    3.263] C2, A tamponundan 637 tuketti (2/5)
+[    3.263] C2, A kilidini birakti
+[    3.263] C4, A kilidini aldi
+[    3.263] C4, A tamponundan 641 tuketti (1/5)
+[    3.263] C4, A kilidini birakti
+[    3.263] C3, A kilidini aldi
+[    3.263] C3, A tamponundan 796 tuketti (0/5)
+[    3.263] C3, A kilidini birakti
+[    3.273] C1, A tamponu BOS, bekliyor
+[    3.273] C4, A tamponu BOS, bekliyor
+[    3.273] C2, A tamponu BOS, bekliyor
+[    3.273] C3, A tamponu BOS, bekliyor
+[    3.313] P2, A kilidini aldi
+[    3.313] P2, 608 uretti -> A (1/5)
+[    3.313] P2, A kilidini birakti
+[    3.313] P3, A kilidini aldi
+[    3.313] P3, 217 uretti -> A (2/5)
+[    3.313] P3, A kilidini birakti
+[    3.313] C7, A kilidini aldi
+[    3.313] C7, A tamponundan 608 tuketti (1/5)
+[    3.313] C7, A kilidini birakti
+[    3.313] P4, A kilidini aldi
+[    3.313] P4, 155 uretti -> A (2/5)
+[    3.313] P4, A kilidini birakti
+[    3.313] C10, A kilidini aldi
+[    3.313] C10, A tamponundan 217 tuketti (1/5)
+[    3.313] C10, A kilidini birakti
+[    3.313] C6, A kilidini aldi
+[    3.313] C6, A tamponundan 155 tuketti (0/5)
+[    3.313] C6, A kilidini birakti
+[    3.313] P1, A kilidini aldi
+[    3.313] P1, 222 uretti -> A (1/5)
+[    3.313] P1, A kilidini birakti
+[    3.313] C8, A kilidini aldi
+[    3.313] C8, A tamponundan 222 tuketti (0/5)
+[    3.313] C8, A kilidini birakti
+[    3.323] C7, A tamponu BOS, bekliyor
+[    3.323] C10, A tamponu BOS, bekliyor
+[    3.323] C6, A tamponu BOS, bekliyor
+[    3.323] C8, A tamponu BOS, bekliyor
+[    3.363] P2, A kilidini aldi
+[    3.363] P2, 950 uretti -> A (1/5)
+[    3.363] P2, A kilidini birakti
+[    3.363] P3, A kilidini aldi
+[    3.363] P3, 474 uretti -> A (2/5)
+[    3.363] P3, A kilidini birakti
+[    3.363] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    3.363] P4, A kilidini aldi
+[    3.363] P4, 575 uretti -> A (3/5)
+[    3.363] P4, A kilidini birakti
+[    3.363] C4, A kilidini aldi
+[    3.363] C2, A kilidini bekliyor (kilit sahibi: C4)
+[    3.363] C4, A tamponundan 950 tuketti (2/5)
+[    3.363] C4, A kilidini birakti
+[    3.363] C2, A kilidini aldi
+[    3.363] C2, A tamponundan 474 tuketti (1/5)
+[    3.363] C2, A kilidini birakti
+[    3.364] P1, A kilidini aldi
+[    3.364] P1, 825 uretti -> A (2/5)
+[    3.364] P1, A kilidini birakti
+[    3.364] C1, A kilidini aldi
+[    3.364] C1, A tamponundan 575 tuketti (1/5)
+[    3.364] C1, A kilidini birakti
+[    3.364] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    3.364] C3, A kilidini aldi
+[    3.364] C3, A tamponundan 825 tuketti (0/5)
+[    3.364] C3, A kilidini birakti
+[    3.374] C4, A tamponu BOS, bekliyor
+[    3.374] C2, A tamponu BOS, bekliyor
+[    3.374] C1, A tamponu BOS, bekliyor
+[    3.374] C3, A tamponu BOS, bekliyor
+[    3.413] P2, A kilidini aldi
+[    3.414] P2, 480 uretti -> A (1/5)
+[    3.414] P2, A kilidini birakti
+[    3.414] P3, A kilidini aldi
+[    3.414] P3, 545 uretti -> A (2/5)
+[    3.414] P3, A kilidini birakti
+[    3.414] P4, A kilidini aldi
+[    3.414] P4, 410 uretti -> A (3/5)
+[    3.414] P4, A kilidini birakti
+[    3.414] C6, A kilidini aldi
+[    3.414] C6, A tamponundan 480 tuketti (2/5)
+[    3.414] C6, A kilidini birakti
+[    3.414] C7, A kilidini aldi
+[    3.414] P1, A kilidini bekliyor (kilit sahibi: C7)
+[    3.414] C7, A tamponundan 545 tuketti (1/5)
+[    3.414] C7, A kilidini birakti
+[    3.414] P1, A kilidini aldi
+[    3.414] P1, 39 uretti -> A (2/5)
+[    3.414] P1, A kilidini birakti
+[    3.414] C10, A kilidini aldi
+[    3.414] C10, A tamponundan 410 tuketti (1/5)
+[    3.414] C10, A kilidini birakti
+[    3.414] C8, A kilidini aldi
+[    3.414] C8, A tamponundan 39 tuketti (0/5)
+[    3.414] C8, A kilidini birakti
+[    3.424] C6, A tamponu BOS, bekliyor
+[    3.424] C7, A tamponu BOS, bekliyor
+[    3.424] C8, A tamponu BOS, bekliyor
+[    3.424] C10, A tamponu BOS, bekliyor
+[    3.464] P2, A kilidini aldi
+[    3.464] P2, 128 uretti -> A (1/5)
+[    3.464] P2, A kilidini birakti
+[    3.464] P3, A kilidini aldi
+[    3.464] P3, 231 uretti -> A (2/5)
+[    3.464] P3, A kilidini birakti
+[    3.464] P4, A kilidini aldi
+[    3.464] P4, 831 uretti -> A (3/5)
+[    3.464] P4, A kilidini birakti
+[    3.464] C2, A kilidini aldi
+[    3.464] C2, A tamponundan 128 tuketti (2/5)
+[    3.464] C2, A kilidini birakti
+[    3.464] P1, A kilidini aldi
+[    3.464] P1, 528 uretti -> A (3/5)
+[    3.464] P1, A kilidini birakti
+[    3.464] C1, A kilidini aldi
+[    3.464] C1, A tamponundan 231 tuketti (2/5)
+[    3.464] C1, A kilidini birakti
+[    3.464] C4, A kilidini aldi
+[    3.464] C4, A tamponundan 831 tuketti (1/5)
+[    3.464] C4, A kilidini birakti
+[    3.464] C3, A kilidini aldi
+[    3.464] C3, A tamponundan 528 tuketti (0/5)
+[    3.464] C3, A kilidini birakti
+[    3.474] C2, A tamponu BOS, bekliyor
+[    3.474] C1, A tamponu BOS, bekliyor
+[    3.474] C4, A tamponu BOS, bekliyor
+[    3.474] C3, A tamponu BOS, bekliyor
+[    3.514] P3, A kilidini aldi
+[    3.514] P3, 656 uretti -> A (1/5)
+[    3.514] P3, A kilidini birakti
+[    3.514] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    3.514] P4, A kilidini aldi
+[    3.514] P4, 648 uretti -> A (2/5)
+[    3.514] P4, A kilidini birakti
+[    3.514] C7, A kilidini aldi
+[    3.514] C7, A tamponundan 656 tuketti (1/5)
+[    3.514] C7, A kilidini birakti
+[    3.514] P1, A kilidini aldi
+[    3.514] P1, 591 uretti -> A (2/5)
+[    3.514] P1, A kilidini birakti
+[    3.514] C6, A kilidini aldi
+[    3.514] C6, A tamponundan 648 tuketti (1/5)
+[    3.514] C6, A kilidini birakti
+[    3.514] P2, A kilidini aldi
+[    3.514] P2, 911 uretti -> A (2/5)
+[    3.514] P2, A kilidini birakti
+[    3.514] C8, A kilidini aldi
+[    3.514] C8, A tamponundan 591 tuketti (1/5)
+[    3.514] C8, A kilidini birakti
+[    3.514] C10, A kilidini aldi
+[    3.514] C10, A tamponundan 911 tuketti (0/5)
+[    3.514] C10, A kilidini birakti
+[    3.524] C7, A tamponu BOS, bekliyor
+[    3.524] C8, A tamponu BOS, bekliyor
+[    3.524] C10, A tamponu BOS, bekliyor
+[    3.524] C6, A tamponu BOS, bekliyor
+[    3.564] P3, A kilidini aldi
+[    3.564] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    3.564] P3, 854 uretti -> A (1/5)
+[    3.564] P3, A kilidini birakti
+[    3.564] C2, A kilidini aldi
+[    3.564] C2, A tamponundan 854 tuketti (0/5)
+[    3.564] C2, A kilidini birakti
+[    3.564] P4, A kilidini aldi
+[    3.564] P4, 625 uretti -> A (1/5)
+[    3.564] P4, A kilidini birakti
+[    3.564] P1, A kilidini aldi
+[    3.564] P1, 488 uretti -> A (2/5)
+[    3.564] C1, A kilidini bekliyor (kilit sahibi: P1)
+[    3.564] P1, A kilidini birakti
+[    3.564] C1, A kilidini aldi
+[    3.564] C1, A tamponundan 625 tuketti (1/5)
+[    3.564] C1, A kilidini birakti
+[    3.564] P2, A kilidini bekliyor (kilit sahibi: P1)
+[    3.564] P2, A kilidini aldi
+[    3.564] P2, 611 uretti -> A (2/5)
+[    3.564] P2, A kilidini birakti
+[    3.564] C4, A kilidini aldi
+[    3.564] C4, A tamponundan 488 tuketti (1/5)
+[    3.564] C4, A kilidini birakti
+[    3.564] C3, A kilidini aldi
+[    3.564] C3, A tamponundan 611 tuketti (0/5)
+[    3.564] C3, A kilidini birakti
+[    3.574] C2, A tamponu BOS, bekliyor
+[    3.574] C1, A tamponu BOS, bekliyor
+[    3.574] C4, A tamponu BOS, bekliyor
+[    3.574] C3, A tamponu BOS, bekliyor
+[    3.614] P3, A kilidini aldi
+[    3.614] P1, A kilidini bekliyor (kilit sahibi: P3)
+[    3.614] P3, 479 uretti -> A (1/5)
+[    3.614] P3, A kilidini birakti
+[    3.614] P4, A kilidini aldi
+[    3.614] P4, 941 uretti -> A (2/5)
+[    3.614] P4, A kilidini birakti
+[    3.614] P1, A kilidini aldi
+[    3.614] P1, 803 uretti -> A (3/5)
+[    3.614] P1, A kilidini birakti
+[    3.614] C8, A kilidini aldi
+[    3.614] C8, A tamponundan 479 tuketti (2/5)
+[    3.614] C8, A kilidini birakti
+[    3.614] P2, A kilidini bekliyor (kilit sahibi: P3)
+[    3.614] C7, A kilidini bekliyor (kilit sahibi: C8)
+[    3.614] C10, A kilidini aldi
+[    3.614] C10, A tamponundan 941 tuketti (1/5)
+[    3.614] C10, A kilidini birakti
+[    3.615] P2, A kilidini aldi
+[    3.615] P2, 41 uretti -> A (2/5)
+[    3.615] P2, A kilidini birakti
+[    3.615] C7, A kilidini aldi
+[    3.615] C7, A tamponundan 803 tuketti (1/5)
+[    3.615] C7, A kilidini birakti
+[    3.615] C6, A kilidini aldi
+[    3.615] C6, A tamponundan 41 tuketti (0/5)
+[    3.615] C6, A kilidini birakti
+[    3.624] C8, A tamponu BOS, bekliyor
+[    3.625] C10, A tamponu BOS, bekliyor
+[    3.625] C6, A tamponu BOS, bekliyor
+[    3.625] C7, A tamponu BOS, bekliyor
+[    3.665] P3, A kilidini aldi
+[    3.665] P3, 665 uretti -> A (1/5)
+[    3.665] P3, A kilidini birakti
+[    3.665] P4, A kilidini bekliyor (kilit sahibi: P3)
+[    3.665] P1, A kilidini aldi
+[    3.665] P1, 152 uretti -> A (2/5)
+[    3.665] P1, A kilidini birakti
+[    3.665] P4, A kilidini aldi
+[    3.665] P4, 982 uretti -> A (3/5)
+[    3.665] P4, A kilidini birakti
+[    3.665] C4, A kilidini aldi
+[    3.665] C4, A tamponundan 665 tuketti (2/5)
+[    3.665] C4, A kilidini birakti
+[    3.665] C1, A kilidini aldi
+[    3.665] C1, A tamponundan 152 tuketti (1/5)
+[    3.665] C1, A kilidini birakti
+[    3.665] P2, A kilidini aldi
+[    3.665] P2, 396 uretti -> A (2/5)
+[    3.665] C2, A kilidini bekliyor (kilit sahibi: P2)
+[    3.665] P2, A kilidini birakti
+[    3.665] C2, A kilidini aldi
+[    3.665] C2, A tamponundan 982 tuketti (1/5)
+[    3.665] C2, A kilidini birakti
+[    3.665] C3, A kilidini aldi
+[    3.665] C3, A tamponundan 396 tuketti (0/5)
+[    3.665] C3, A kilidini birakti
+[    3.675] C4, A tamponu BOS, bekliyor
+[    3.675] C1, A tamponu BOS, bekliyor
+[    3.675] C3, A tamponu BOS, bekliyor
+[    3.675] C2, A tamponu BOS, bekliyor
+[    3.715] P1, A kilidini aldi
+[    3.715] P1, 110 uretti -> A (1/5)
+[    3.715] P1, A kilidini birakti
+[    3.715] P3, A kilidini bekliyor (kilit sahibi: P1)
+[    3.715] P3, A kilidini aldi
+[    3.715] P3, 576 uretti -> A (2/5)
+[    3.715] P3, A kilidini birakti
+[    3.715] P4, A kilidini aldi
+[    3.715] P4, 797 uretti -> A (3/5)
+[    3.715] P4, A kilidini birakti
+[    3.715] C8, A kilidini aldi
+[    3.715] C8, A tamponundan 110 tuketti (2/5)
+[    3.715] C8, A kilidini birakti
+[    3.715] C6, A kilidini aldi
+[    3.715] C6, A tamponundan 576 tuketti (1/5)
+[    3.715] C6, A kilidini birakti
+[    3.715] C10, A kilidini aldi
+[    3.715] C10, A tamponundan 797 tuketti (0/5)
+[    3.715] C10, A kilidini birakti
+[    3.715] P2, A kilidini aldi
+[    3.715] P2, 355 uretti -> A (1/5)
+[    3.715] P2, A kilidini birakti
+[    3.715] C7, A kilidini aldi
+[    3.715] C7, A tamponundan 355 tuketti (0/5)
+[    3.715] C7, A kilidini birakti
+[    3.725] C8, A tamponu BOS, bekliyor
+[    3.725] C7, A tamponu BOS, bekliyor
+[    3.725] C10, A tamponu BOS, bekliyor
+[    3.726] C6, A tamponu BOS, bekliyor
+[    3.765] P1, A kilidini aldi
+[    3.765] P4, A kilidini bekliyor (kilit sahibi: P1)
+[    3.765] P2, A kilidini bekliyor (kilit sahibi: P1)
+[    3.765] P1, 251 uretti -> A (1/5)
+[    3.765] P1, A kilidini birakti
+[    3.765] P4, A kilidini aldi
+[    3.765] P4, 761 uretti -> A (2/5)
+[    3.765] P4, A kilidini birakti
+[    3.765] P2, A kilidini aldi
+[    3.765] P2, 311 uretti -> A (3/5)
+[    3.765] P2, A kilidini birakti
+[    3.765] C3, A kilidini aldi
+[    3.765] C3, A tamponundan 251 tuketti (2/5)
+[    3.765] C3, A kilidini birakti
+[    3.768] P3, A kilidini aldi
+[    3.768] C4, A kilidini bekliyor (kilit sahibi: P3)
+[    3.768] C1, A kilidini bekliyor (kilit sahibi: P3)
+[    3.768] P3, 700 uretti -> A (3/5)
+[    3.768] P3, A kilidini birakti
+[    3.768] C4, A kilidini aldi
+[    3.768] C4, A tamponundan 761 tuketti (2/5)
+[    3.768] C4, A kilidini birakti
+[    3.768] C2, A kilidini aldi
+[    3.768] C2, A tamponundan 311 tuketti (1/5)
+[    3.768] C2, A kilidini birakti
+[    3.768] C1, A kilidini aldi
+[    3.768] C1, A tamponundan 700 tuketti (0/5)
+[    3.768] C1, A kilidini birakti
+[    3.775] C3, A tamponu BOS, bekliyor
+[    3.778] C2, A tamponu BOS, bekliyor
+[    3.778] C4, A tamponu BOS, bekliyor
+[    3.778] C1, A tamponu BOS, bekliyor
+[    3.815] P4, A kilidini aldi
+[    3.815] P4, 902 uretti -> A (1/5)
+[    3.815] P4, A kilidini birakti
+[    3.815] P1, A kilidini bekliyor (kilit sahibi: P4)
+[    3.815] P1, A kilidini aldi
+[    3.815] P1, 808 uretti -> A (2/5)
+[    3.815] P1, A kilidini birakti
+[    3.815] C7, A kilidini aldi
+[    3.815] C7, A tamponundan 902 tuketti (1/5)
+[    3.815] C7, A kilidini birakti
+[    3.815] P2, A kilidini aldi
+[    3.815] P2, 847 uretti -> A (2/5)
+[    3.815] P2, A kilidini birakti
+[    3.815] C8, A kilidini bekliyor (kilit sahibi: P2)
+[    3.815] C8, A kilidini aldi
+[    3.815] C8, A tamponundan 808 tuketti (1/5)
+[    3.815] C8, A kilidini birakti
+[    3.815] C10, A kilidini aldi
+[    3.815] C10, A tamponundan 847 tuketti (0/5)
+[    3.815] C10, A kilidini birakti
+[    3.818] P3, A kilidini aldi
+[    3.818] P3, 838 uretti -> A (1/5)
+[    3.818] P3, A kilidini birakti
+[    3.818] C6, A kilidini aldi
+[    3.818] C6, A tamponundan 838 tuketti (0/5)
+[    3.818] C6, A kilidini birakti
+[    3.825] C7, A tamponu BOS, bekliyor
+[    3.826] C10, A tamponu BOS, bekliyor
+[    3.826] C8, A tamponu BOS, bekliyor
+[    3.828] C6, A tamponu BOS, bekliyor
+[    3.865] P4, A kilidini aldi
+[    3.865] P4, 862 uretti -> A (1/5)
+[    3.865] P4, A kilidini birakti
+[    3.865] P1, A kilidini aldi
+[    3.865] P1, 845 uretti -> A (2/5)
+[    3.865] P1, A kilidini birakti
+[    3.865] C3, A kilidini aldi
+[    3.865] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.865] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.865] C3, A tamponundan 862 tuketti (1/5)
+[    3.866] C3, A kilidini birakti
+[    3.866] C2, A kilidini aldi
+[    3.866] C2, A tamponundan 845 tuketti (0/5)
+[    3.866] C2, A kilidini birakti
+[    3.866] P2, A kilidini aldi
+[    3.866] P2, 24 uretti -> A (1/5)
+[    3.866] P2, A kilidini birakti
+[    3.866] C4, A kilidini aldi
+[    3.866] C4, A tamponundan 24 tuketti (0/5)
+[    3.866] C4, A kilidini birakti
+[    3.868] P3, A kilidini aldi
+[    3.868] P3, 779 uretti -> A (1/5)
+[    3.868] P3, A kilidini birakti
+[    3.868] C1, A kilidini aldi
+[    3.868] C1, A tamponundan 779 tuketti (0/5)
+[    3.868] C1, A kilidini birakti
+[    3.876] C3, A tamponu BOS, bekliyor
+[    3.876] C2, A tamponu BOS, bekliyor
+[    3.876] C4, A tamponu BOS, bekliyor
+[    3.878] C1, A tamponu BOS, bekliyor
+[    3.915] P4, A kilidini aldi
+[    3.915] P4, 369 uretti -> A (1/5)
+[    3.915] P4, A kilidini birakti
+[    3.916] C7, A kilidini aldi
+[    3.916] C7, A tamponundan 369 tuketti (0/5)
+[    3.916] C7, A kilidini birakti
+[    3.916] P1, A kilidini aldi
+[    3.916] P1, 310 uretti -> A (1/5)
+[    3.916] P1, A kilidini birakti
+[    3.916] C10, A kilidini aldi
+[    3.916] C10, A tamponundan 310 tuketti (0/5)
+[    3.916] C10, A kilidini birakti
+[    3.916] P2, A kilidini aldi
+[    3.916] P2, 263 uretti -> A (1/5)
+[    3.916] P2, A kilidini birakti
+[    3.916] C8, A kilidini aldi
+[    3.916] C8, A tamponundan 263 tuketti (0/5)
+[    3.916] C8, A kilidini birakti
+[    3.918] P3, A kilidini aldi
+[    3.918] P3, 768 uretti -> A (1/5)
+[    3.918] P3, A kilidini birakti
+[    3.918] C6, A kilidini aldi
+[    3.918] C6, A tamponundan 768 tuketti (0/5)
+[    3.918] C6, A kilidini birakti
+[    3.926] C7, A tamponu BOS, bekliyor
+[    3.926] C10, A tamponu BOS, bekliyor
+[    3.926] C8, A tamponu BOS, bekliyor
+[    3.928] C6, A tamponu BOS, bekliyor
+[    3.966] P4, A kilidini aldi
+[    3.966] P4, 179 uretti -> A (1/5)
+[    3.966] P4, A kilidini birakti
+[    3.966] C3, A kilidini bekliyor (kilit sahibi: P1)
+[    3.966] P1, A kilidini aldi
+[    3.966] P1, 758 uretti -> A (2/5)
+[    3.966] P1, A kilidini birakti
+[    3.966] C3, A kilidini aldi
+[    3.966] C3, A tamponundan 179 tuketti (1/5)
+[    3.966] C3, A kilidini birakti
+[    3.966] C2, A kilidini aldi
+[    3.966] C2, A tamponundan 758 tuketti (0/5)
+[    3.966] C2, A kilidini birakti
+[    3.966] P2, A kilidini aldi
+[    3.966] P2, 290 uretti -> A (1/5)
+[    3.966] P2, A kilidini birakti
+[    3.966] C4, A kilidini aldi
+[    3.966] C4, A tamponundan 290 tuketti (0/5)
+[    3.966] C4, A kilidini birakti
+[    3.968] P3, A kilidini aldi
+[    3.968] P3, 799 uretti -> A (1/5)
+[    3.968] P3, A kilidini birakti
+[    3.968] C1, A kilidini aldi
+[    3.968] C1, A tamponundan 799 tuketti (0/5)
+[    3.968] C1, A kilidini birakti
+[    3.976] C2, A tamponu BOS, bekliyor
+[    3.976] C3, A tamponu BOS, bekliyor
+[    3.976] C4, A tamponu BOS, bekliyor
+[    3.978] C1, A tamponu BOS, bekliyor
+[    4.007] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 4.0 sn) C9(A tampon bos, 4.0 sn)
+[    4.016] P4, A kilidini aldi
+[    4.016] P4, 54 uretti -> A (1/5)
+[    4.016] P4, A kilidini birakti
+[    4.016] C7, A kilidini aldi
+[    4.016] C7, A tamponundan 54 tuketti (0/5)
+[    4.016] C7, A kilidini birakti
+[    4.016] P1, A kilidini aldi
+[    4.016] P1, 718 uretti -> A (1/5)
+[    4.016] P1, A kilidini birakti
+[    4.016] C10, A kilidini aldi
+[    4.016] C10, A tamponundan 718 tuketti (0/5)
+[    4.016] C10, A kilidini birakti
+[    4.016] P2, A kilidini aldi
+[    4.016] P2, 190 uretti -> A (1/5)
+[    4.016] P2, A kilidini birakti
+[    4.016] C8, A kilidini aldi
+[    4.016] C8, A tamponundan 190 tuketti (0/5)
+[    4.016] C8, A kilidini birakti
+[    4.018] P3, A kilidini aldi
+[    4.018] P3, 334 uretti -> A (1/5)
+[    4.018] P3, A kilidini birakti
+[    4.018] C6, A kilidini aldi
+[    4.018] C6, A tamponundan 334 tuketti (0/5)
+[    4.018] C6, A kilidini birakti
+[    4.026] C7, A tamponu BOS, bekliyor
+[    4.026] C10, A tamponu BOS, bekliyor
+[    4.026] C8, A tamponu BOS, bekliyor
+[    4.028] C6, A tamponu BOS, bekliyor
+[    4.066] P4, A kilidini aldi
+[    4.066] P4, 879 uretti -> A (1/5)
+[    4.066] P4, A kilidini birakti
+[    4.066] C2, A kilidini aldi
+[    4.066] C2, A tamponundan 879 tuketti (0/5)
+[    4.066] C2, A kilidini birakti
+[    4.066] P2, A kilidini aldi
+[    4.066] P2, 963 uretti -> A (1/5)
+[    4.066] P2, A kilidini birakti
+[    4.066] C3, A kilidini aldi
+[    4.066] C3, A tamponundan 963 tuketti (0/5)
+[    4.066] C3, A kilidini birakti
+[    4.066] P1, A kilidini aldi
+[    4.066] P1, 822 uretti -> A (1/5)
+[    4.066] P1, A kilidini birakti
+[    4.066] C4, A kilidini aldi
+[    4.066] C4, A tamponundan 822 tuketti (0/5)
+[    4.066] C4, A kilidini birakti
+[    4.068] P3, A kilidini aldi
+[    4.068] P3, 833 uretti -> A (1/5)
+[    4.068] P3, A kilidini birakti
+[    4.069] C1, A kilidini aldi
+[    4.069] C1, A tamponundan 833 tuketti (0/5)
+[    4.069] C1, A kilidini birakti
+[    4.076] C2, A tamponu BOS, bekliyor
+[    4.076] C3, A tamponu BOS, bekliyor
+[    4.077] C4, A tamponu BOS, bekliyor
+[    4.079] C1, A tamponu BOS, bekliyor
+[    4.116] P4, A kilidini aldi
+[    4.116] P4, 591 uretti -> A (1/5)
+[    4.116] P4, A kilidini birakti
+[    4.116] C7, A kilidini aldi
+[    4.116] C7, A tamponundan 591 tuketti (0/5)
+[    4.116] C7, A kilidini birakti
+[    4.116] P2, A kilidini aldi
+[    4.116] P2, 104 uretti -> A (1/5)
+[    4.116] P2, A kilidini birakti
+[    4.116] C10, A kilidini aldi
+[    4.116] C10, A tamponundan 104 tuketti (0/5)
+[    4.116] C10, A kilidini birakti
+[    4.116] P1, A kilidini aldi
+[    4.116] P1, 124 uretti -> A (1/5)
+[    4.116] P1, A kilidini birakti
+[    4.117] C8, A kilidini aldi
+[    4.117] C8, A tamponundan 124 tuketti (0/5)
+[    4.117] C8, A kilidini birakti
+[    4.120] P3, A kilidini aldi
+[    4.120] P3, 59 uretti -> A (1/5)
+[    4.120] P3, A kilidini birakti
+[    4.120] C6, A kilidini aldi
+[    4.120] C6, A tamponundan 59 tuketti (0/5)
+[    4.120] C6, A kilidini birakti
+[    4.126] C7, A tamponu BOS, bekliyor
+[    4.127] C10, A tamponu BOS, bekliyor
+[    4.127] C8, A tamponu BOS, bekliyor
+[    4.130] C6, A tamponu BOS, bekliyor
+[    4.166] P4, A kilidini aldi
+[    4.166] P4, 403 uretti -> A (1/5)
+[    4.166] P4, A kilidini birakti
+[    4.167] P2, A kilidini aldi
+[    4.167] P2, 833 uretti -> A (2/5)
+[    4.167] P2, A kilidini birakti
+[    4.167] C3, A kilidini aldi
+[    4.167] C3, A tamponundan 403 tuketti (1/5)
+[    4.167] C3, A kilidini birakti
+[    4.167] P1, A kilidini aldi
+[    4.167] P1, 937 uretti -> A (2/5)
+[    4.167] P1, A kilidini birakti
+[    4.167] C2, A kilidini aldi
+[    4.167] C2, A tamponundan 833 tuketti (1/5)
+[    4.167] C2, A kilidini birakti
+[    4.167] C4, A kilidini bekliyor (kilit sahibi: C2)
+[    4.167] C4, A kilidini aldi
+[    4.167] C4, A tamponundan 937 tuketti (0/5)
+[    4.167] C4, A kilidini birakti
+[    4.170] P3, A kilidini aldi
+[    4.170] P3, 954 uretti -> A (1/5)
+[    4.170] P3, A kilidini birakti
+[    4.170] C1, A kilidini aldi
+[    4.170] C1, A tamponundan 954 tuketti (0/5)
+[    4.170] C1, A kilidini birakti
+[    4.177] C3, A tamponu BOS, bekliyor
+[    4.177] C4, A tamponu BOS, bekliyor
+[    4.177] C2, A tamponu BOS, bekliyor
+[    4.180] C1, A tamponu BOS, bekliyor
+[    4.217] P2, A kilidini aldi
+[    4.217] P2, 916 uretti -> A (1/5)
+[    4.217] P2, A kilidini birakti
+[    4.217] P4, A kilidini aldi
+[    4.217] P4, 622 uretti -> A (2/5)
+[    4.217] P4, A kilidini birakti
+[    4.217] P1, A kilidini aldi
+[    4.217] P1, 627 uretti -> A (3/5)
+[    4.217] P1, A kilidini birakti
+[    4.217] C10, A kilidini aldi
+[    4.217] C10, A tamponundan 916 tuketti (2/5)
+[    4.217] C10, A kilidini birakti
+[    4.217] C7, A kilidini aldi
+[    4.217] C7, A tamponundan 622 tuketti (1/5)
+[    4.217] C7, A kilidini birakti
+[    4.217] C8, A kilidini aldi
+[    4.217] C8, A tamponundan 627 tuketti (0/5)
+[    4.217] C8, A kilidini birakti
+[    4.220] P3, A kilidini aldi
+[    4.220] P3, 733 uretti -> A (1/5)
+[    4.220] P3, A kilidini birakti
+[    4.220] C6, A kilidini aldi
+[    4.220] C6, A tamponundan 733 tuketti (0/5)
+[    4.220] C6, A kilidini birakti
+[    4.227] C7, A tamponu BOS, bekliyor
+[    4.227] C10, A tamponu BOS, bekliyor
+[    4.227] C8, A tamponu BOS, bekliyor
+[    4.230] C6, A tamponu BOS, bekliyor
+[    4.267] P2, A kilidini aldi
+[    4.267] P2, 776 uretti -> A (1/5)
+[    4.267] P2, A kilidini birakti
+[    4.267] P1, A kilidini bekliyor (kilit sahibi: P2)
+[    4.267] P1, A kilidini aldi
+[    4.267] P1, 135 uretti -> A (2/5)
+[    4.267] P1, A kilidini birakti
+[    4.267] C3, A kilidini bekliyor (kilit sahibi: -)
+[    4.267] C3, A kilidini aldi
+[    4.267] C3, A tamponundan 776 tuketti (1/5)
+[    4.267] C3, A kilidini birakti
+[    4.267] C4, A kilidini aldi
+[    4.267] C4, A tamponundan 135 tuketti (0/5)
+[    4.267] C4, A kilidini birakti
+[    4.267] P4, A kilidini bekliyor (kilit sahibi: P2)
+[    4.267] P4, A kilidini aldi
+[    4.267] P4, 860 uretti -> A (1/5)
+[    4.267] P4, A kilidini birakti
+[    4.267] C2, A kilidini aldi
+[    4.267] C2, A tamponundan 860 tuketti (0/5)
+[    4.267] C2, A kilidini birakti
+[    4.270] P3, A kilidini aldi
+[    4.270] P3, 794 uretti -> A (1/5)
+[    4.270] P3, A kilidini birakti
+[    4.270] C1, A kilidini aldi
+[    4.270] C1, A tamponundan 794 tuketti (0/5)
+[    4.270] C1, A kilidini birakti
+[    4.277] C3, A tamponu BOS, bekliyor
+[    4.277] C4, A tamponu BOS, bekliyor
+[    4.277] C2, A tamponu BOS, bekliyor
+[    4.281] C1, A tamponu BOS, bekliyor
+[    4.317] P1, A kilidini aldi
+[    4.317] P1, 315 uretti -> A (1/5)
+[    4.317] P1, A kilidini birakti
+[    4.317] P2, A kilidini aldi
+[    4.317] P2, 447 uretti -> A (2/5)
+[    4.317] P2, A kilidini birakti
+[    4.317] C10, A kilidini aldi
+[    4.317] C10, A tamponundan 315 tuketti (1/5)
+[    4.317] C10, A kilidini birakti
+[    4.317] P4, A kilidini aldi
+[    4.317] P4, 735 uretti -> A (2/5)
+[    4.317] P4, A kilidini birakti
+[    4.317] C8, A kilidini aldi
+[    4.317] C8, A tamponundan 447 tuketti (1/5)
+[    4.317] C8, A kilidini birakti
+[    4.317] C7, A kilidini aldi
+[    4.317] C7, A tamponundan 735 tuketti (0/5)
+[    4.317] C7, A kilidini birakti
+[    4.320] P3, A kilidini aldi
+[    4.320] P3, 603 uretti -> A (1/5)
+[    4.320] P3, A kilidini birakti
+[    4.321] C6, A kilidini aldi
+[    4.321] C6, A tamponundan 603 tuketti (0/5)
+[    4.321] C6, A kilidini birakti
+[    4.327] C10, A tamponu BOS, bekliyor
+[    4.327] C8, A tamponu BOS, bekliyor
+[    4.328] C7, A tamponu BOS, bekliyor
+[    4.331] C6, A tamponu BOS, bekliyor
+[    4.367] P1, A kilidini aldi
+[    4.367] P1, 885 uretti -> A (1/5)
+[    4.367] P1, A kilidini birakti
+[    4.367] P4, A kilidini aldi
+[    4.367] P4, 924 uretti -> A (2/5)
+[    4.367] P2, A kilidini bekliyor (kilit sahibi: P4)
+[    4.367] P4, A kilidini birakti
+[    4.367] C3, A kilidini bekliyor (kilit sahibi: -)
+[    4.367] C3, A kilidini aldi
+[    4.367] C3, A tamponundan 885 tuketti (1/5)
+[    4.367] C3, A kilidini birakti
+[    4.368] P2, A kilidini aldi
+[    4.368] P2, 224 uretti -> A (2/5)
+[    4.368] P2, A kilidini birakti
+[    4.368] C4, A kilidini aldi
+[    4.368] C4, A tamponundan 924 tuketti (1/5)
+[    4.368] C2, A kilidini bekliyor (kilit sahibi: C4)
+[    4.368] C4, A kilidini birakti
+[    4.368] C2, A kilidini aldi
+[    4.368] C2, A tamponundan 224 tuketti (0/5)
+[    4.368] C2, A kilidini birakti
+[    4.371] P3, A kilidini aldi
+[    4.371] P3, 514 uretti -> A (1/5)
+[    4.371] P3, A kilidini birakti
+[    4.371] C1, A kilidini aldi
+[    4.371] C1, A tamponundan 514 tuketti (0/5)
+[    4.371] C1, A kilidini birakti
+[    4.378] C3, A tamponu BOS, bekliyor
+[    4.378] C2, A tamponu BOS, bekliyor
+[    4.378] C4, A tamponu BOS, bekliyor
+[    4.381] C1, A tamponu BOS, bekliyor
+[    4.417] P1, A kilidini aldi
+[    4.417] P1, 332 uretti -> A (1/5)
+[    4.417] P1, A kilidini birakti
+[    4.418] C10, A kilidini aldi
+[    4.418] C10, A tamponundan 332 tuketti (0/5)
+[    4.418] C10, A kilidini birakti
+[    4.418] P4, A kilidini aldi
+[    4.418] P4, 852 uretti -> A (1/5)
+[    4.418] P4, A kilidini birakti
+[    4.418] C8, A kilidini aldi
+[    4.418] C8, A tamponundan 852 tuketti (0/5)
+[    4.418] C8, A kilidini birakti
+[    4.418] P2, A kilidini aldi
+[    4.418] P2, 638 uretti -> A (1/5)
+[    4.418] P2, A kilidini birakti
+[    4.418] C7, A kilidini aldi
+[    4.418] C7, A tamponundan 638 tuketti (0/5)
+[    4.418] C7, A kilidini birakti
+[    4.421] P3, A kilidini aldi
+[    4.421] P3, 497 uretti -> A (1/5)
+[    4.421] P3, A kilidini birakti
+[    4.421] C6, A kilidini aldi
+[    4.421] C6, A tamponundan 497 tuketti (0/5)
+[    4.421] C6, A kilidini birakti
+[    4.428] C10, A tamponu BOS, bekliyor
+[    4.428] C7, A tamponu BOS, bekliyor
+[    4.428] C8, A tamponu BOS, bekliyor
+[    4.431] C6, A tamponu BOS, bekliyor
+[    4.468] P1, A kilidini aldi
+[    4.468] P1, 583 uretti -> A (1/5)
+[    4.468] P1, A kilidini birakti
+[    4.468] C3, A kilidini aldi
+[    4.468] C3, A tamponundan 583 tuketti (0/5)
+[    4.468] C3, A kilidini birakti
+[    4.468] P4, A kilidini aldi
+[    4.468] P4, 302 uretti -> A (1/5)
+[    4.468] P4, A kilidini birakti
+[    4.468] C2, A kilidini aldi
+[    4.468] C2, A tamponundan 302 tuketti (0/5)
+[    4.468] C2, A kilidini birakti
+[    4.468] P2, A kilidini aldi
+[    4.468] P2, 639 uretti -> A (1/5)
+[    4.468] P2, A kilidini birakti
+[    4.468] C4, A kilidini aldi
+[    4.468] C4, A tamponundan 639 tuketti (0/5)
+[    4.468] C4, A kilidini birakti
+[    4.471] P3, A kilidini aldi
+[    4.471] P3, 270 uretti -> A (1/5)
+[    4.471] P3, A kilidini birakti
+[    4.471] C1, A kilidini aldi
+[    4.471] C1, A tamponundan 270 tuketti (0/5)
+[    4.471] C1, A kilidini birakti
+[    4.478] C3, A tamponu BOS, bekliyor
+[    4.478] C2, A tamponu BOS, bekliyor
+[    4.478] C4, A tamponu BOS, bekliyor
+[    4.481] C1, A tamponu BOS, bekliyor
+[    4.518] P1, A kilidini aldi
+[    4.518] P1, 584 uretti -> A (1/5)
+[    4.518] P1, A kilidini birakti
+[    4.518] C10, A kilidini aldi
+[    4.518] C10, A tamponundan 584 tuketti (0/5)
+[    4.518] C10, A kilidini birakti
+[    4.518] P4, A kilidini bekliyor (kilit sahibi: C10)
+[    4.518] P4, A kilidini aldi
+[    4.518] P4, 655 uretti -> A (1/5)
+[    4.518] P4, A kilidini birakti
+[    4.518] C7, A kilidini aldi
+[    4.518] C7, A tamponundan 655 tuketti (0/5)
+[    4.518] C7, A kilidini birakti
+[    4.518] P2, A kilidini aldi
+[    4.518] P2, 215 uretti -> A (1/5)
+[    4.518] P2, A kilidini birakti
+[    4.518] C8, A kilidini aldi
+[    4.518] C8, A tamponundan 215 tuketti (0/5)
+[    4.518] C8, A kilidini birakti
+[    4.521] P3, A kilidini aldi
+[    4.521] P3, 447 uretti -> A (1/5)
+[    4.521] P3, A kilidini birakti
+[    4.521] C6, A kilidini aldi
+[    4.521] C6, A tamponundan 447 tuketti (0/5)
+[    4.521] C6, A kilidini birakti
+[    4.528] C10, A tamponu BOS, bekliyor
+[    4.528] C7, A tamponu BOS, bekliyor
+[    4.528] C8, A tamponu BOS, bekliyor
+[    4.531] C6, A tamponu BOS, bekliyor
+[    4.568] P1, A kilidini aldi
+[    4.568] P1, 306 uretti -> A (1/5)
+[    4.568] P1, A kilidini birakti
+[    4.568] C3, A kilidini aldi
+[    4.568] C3, A tamponundan 306 tuketti (0/5)
+[    4.568] C3, A kilidini birakti
+[    4.568] P4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.568] P4, A kilidini aldi
+[    4.568] P4, 314 uretti -> A (1/5)
+[    4.568] P4, A kilidini birakti
+[    4.568] P2, A kilidini aldi
+[    4.568] P2, 607 uretti -> A (2/5)
+[    4.568] P2, A kilidini birakti
+[    4.568] C4, A kilidini aldi
+[    4.568] C4, A tamponundan 314 tuketti (1/5)
+[    4.568] C4, A kilidini birakti
+[    4.568] C2, A kilidini aldi
+[    4.568] C2, A tamponundan 607 tuketti (0/5)
+[    4.568] C2, A kilidini birakti
+[    4.571] P3, A kilidini aldi
+[    4.571] P3, 460 uretti -> A (1/5)
+[    4.571] P3, A kilidini birakti
+[    4.571] C1, A kilidini aldi
+[    4.571] C1, A tamponundan 460 tuketti (0/5)
+[    4.571] C1, A kilidini birakti
+[    4.578] C3, A tamponu BOS, bekliyor
+[    4.578] C4, A tamponu BOS, bekliyor
+[    4.578] C2, A tamponu BOS, bekliyor
+[    4.581] C1, A tamponu BOS, bekliyor
+[    4.618] P1, A kilidini aldi
+[    4.618] P1, 922 uretti -> A (1/5)
+[    4.618] P1, A kilidini birakti
+[    4.618] C10, A kilidini aldi
+[    4.618] C10, A tamponundan 922 tuketti (0/5)
+[    4.618] C10, A kilidini birakti
+[    4.618] P4, A kilidini bekliyor (kilit sahibi: C10)
+[    4.618] P4, A kilidini aldi
+[    4.618] P4, 695 uretti -> A (1/5)
+[    4.618] P4, A kilidini birakti
+[    4.618] P2, A kilidini aldi
+[    4.618] P2, 30 uretti -> A (2/5)
+[    4.618] P2, A kilidini birakti
+[    4.618] C7, A kilidini aldi
+[    4.618] C7, A tamponundan 695 tuketti (1/5)
+[    4.618] C7, A kilidini birakti
+[    4.618] C8, A kilidini aldi
+[    4.618] C8, A tamponundan 30 tuketti (0/5)
+[    4.618] C8, A kilidini birakti
+[    4.621] P3, A kilidini aldi
+[    4.621] P3, 587 uretti -> A (1/5)
+[    4.621] P3, A kilidini birakti
+[    4.621] C6, A kilidini aldi
+[    4.621] C6, A tamponundan 587 tuketti (0/5)
+[    4.621] C6, A kilidini birakti
+[    4.628] C10, A tamponu BOS, bekliyor
+[    4.628] C8, A tamponu BOS, bekliyor
+[    4.629] C7, A tamponu BOS, bekliyor
+[    4.631] C6, A tamponu BOS, bekliyor
+[    4.668] P1, A kilidini aldi
+[    4.668] P1, 332 uretti -> A (1/5)
+[    4.668] P1, A kilidini birakti
+[    4.668] C3, A kilidini aldi
+[    4.668] C3, A tamponundan 332 tuketti (0/5)
+[    4.668] P4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.668] P2, A kilidini bekliyor (kilit sahibi: -)
+[    4.668] C3, A kilidini birakti
+[    4.668] P2, A kilidini aldi
+[    4.668] P2, 935 uretti -> A (1/5)
+[    4.668] P2, A kilidini birakti
+[    4.668] P4, A kilidini aldi
+[    4.669] P4, 366 uretti -> A (2/5)
+[    4.669] P4, A kilidini birakti
+[    4.669] C4, A kilidini aldi
+[    4.669] C4, A tamponundan 935 tuketti (1/5)
+[    4.669] C4, A kilidini birakti
+[    4.669] C2, A kilidini aldi
+[    4.669] C2, A tamponundan 366 tuketti (0/5)
+[    4.669] C2, A kilidini birakti
+[    4.671] P3, A kilidini aldi
+[    4.671] P3, 115 uretti -> A (1/5)
+[    4.671] P3, A kilidini birakti
+[    4.671] C1, A kilidini aldi
+[    4.671] C1, A tamponundan 115 tuketti (0/5)
+[    4.671] C1, A kilidini birakti
+[    4.679] C3, A tamponu BOS, bekliyor
+[    4.679] C2, A tamponu BOS, bekliyor
+[    4.679] C4, A tamponu BOS, bekliyor
+[    4.681] C1, A tamponu BOS, bekliyor
+[    4.719] P2, A kilidini aldi
+[    4.719] P4, A kilidini bekliyor (kilit sahibi: P2)
+[    4.719] P1, A kilidini bekliyor (kilit sahibi: P2)
+[    4.721] P2, 511 uretti -> A (1/5)
+[    4.721] P2, A kilidini birakti
+[    4.721] P4, A kilidini aldi
+[    4.721] P4, 462 uretti -> A (2/5)
+[    4.721] P4, A kilidini birakti
+[    4.721] C10, A kilidini aldi
+[    4.721] C10, A tamponundan 511 tuketti (1/5)
+[    4.721] C10, A kilidini birakti
+[    4.721] C8, A kilidini aldi
+[    4.721] C8, A tamponundan 462 tuketti (0/5)
+[    4.721] C8, A kilidini birakti
+[    4.721] P1, A kilidini aldi
+[    4.721] P1, 60 uretti -> A (1/5)
+[    4.721] P1, A kilidini birakti
+[    4.721] C7, A kilidini aldi
+[    4.721] C7, A tamponundan 60 tuketti (0/5)
+[    4.721] C7, A kilidini birakti
+[    4.721] P3, A kilidini bekliyor (kilit sahibi: -)
+[    4.724] P3, A kilidini aldi
+[    4.724] P3, 987 uretti -> A (1/5)
+[    4.724] P3, A kilidini birakti
+[    4.724] C6, A kilidini aldi
+[    4.724] C6, A tamponundan 987 tuketti (0/5)
+[    4.724] C6, A kilidini birakti
+[    4.731] C10, A tamponu BOS, bekliyor
+[    4.732] C7, A tamponu BOS, bekliyor
+[    4.732] C8, A tamponu BOS, bekliyor
+[    4.734] C6, A tamponu BOS, bekliyor
+[    4.771] P2, A kilidini aldi
+[    4.771] P2, 565 uretti -> A (1/5)
+[    4.771] P2, A kilidini birakti
+[    4.771] P4, A kilidini aldi
+[    4.771] P4, 687 uretti -> A (2/5)
+[    4.771] P4, A kilidini birakti
+[    4.771] C3, A kilidini aldi
+[    4.771] C3, A tamponundan 565 tuketti (1/5)
+[    4.771] C3, A kilidini birakti
+[    4.772] C2, A kilidini aldi
+[    4.772] C2, A tamponundan 687 tuketti (0/5)
+[    4.772] C2, A kilidini birakti
+[    4.772] P1, A kilidini aldi
+[    4.772] P1, 916 uretti -> A (1/5)
+[    4.772] P1, A kilidini birakti
+[    4.772] C4, A kilidini aldi
+[    4.772] C4, A tamponundan 916 tuketti (0/5)
+[    4.772] C4, A kilidini birakti
+[    4.774] P3, A kilidini aldi
+[    4.774] P3, 790 uretti -> A (1/5)
+[    4.774] P3, A kilidini birakti
+[    4.774] C1, A kilidini aldi
+[    4.774] C1, A tamponundan 790 tuketti (0/5)
+[    4.774] C1, A kilidini birakti
+[    4.782] C3, A tamponu BOS, bekliyor
+[    4.782] C2, A tamponu BOS, bekliyor
+[    4.782] C4, A tamponu BOS, bekliyor
+[    4.785] C1, A tamponu BOS, bekliyor
+[    4.822] P2, A kilidini aldi
+[    4.822] P2, 778 uretti -> A (1/5)
+[    4.822] P2, A kilidini birakti
+[    4.822] C10, A kilidini aldi
+[    4.822] C10, A tamponundan 778 tuketti (0/5)
+[    4.822] C10, A kilidini birakti
+[    4.822] P4, A kilidini bekliyor (kilit sahibi: C10)
+[    4.822] P4, A kilidini aldi
+[    4.822] P4, 570 uretti -> A (1/5)
+[    4.822] P4, A kilidini birakti
+[    4.822] P1, A kilidini aldi
+[    4.822] P1, 805 uretti -> A (2/5)
+[    4.822] P1, A kilidini birakti
+[    4.822] C7, A kilidini aldi
+[    4.822] C7, A tamponundan 570 tuketti (1/5)
+[    4.822] C7, A kilidini birakti
+[    4.822] C8, A kilidini aldi
+[    4.822] C8, A tamponundan 805 tuketti (0/5)
+[    4.822] C8, A kilidini birakti
+[    4.825] P3, A kilidini aldi
+[    4.825] P3, 174 uretti -> A (1/5)
+[    4.825] P3, A kilidini birakti
+[    4.825] C6, A kilidini aldi
+[    4.825] C6, A tamponundan 174 tuketti (0/5)
+[    4.825] C6, A kilidini birakti
+[    4.832] C10, A tamponu BOS, bekliyor
+[    4.832] C8, A tamponu BOS, bekliyor
+[    4.832] C7, A tamponu BOS, bekliyor
+[    4.835] C6, A tamponu BOS, bekliyor
+[    4.872] P2, A kilidini aldi
+[    4.872] P2, 930 uretti -> A (1/5)
+[    4.872] P2, A kilidini birakti
+[    4.872] C3, A kilidini aldi
+[    4.872] C3, A tamponundan 930 tuketti (0/5)
+[    4.872] C3, A kilidini birakti
+[    4.872] P1, A kilidini aldi
+[    4.872] P1, 191 uretti -> A (1/5)
+[    4.872] P1, A kilidini birakti
+[    4.872] P4, A kilidini aldi
+[    4.872] P4, 457 uretti -> A (2/5)
+[    4.872] P4, A kilidini birakti
+[    4.872] C2, A kilidini bekliyor (kilit sahibi: P4)
+[    4.872] C2, A kilidini aldi
+[    4.872] C2, A tamponundan 191 tuketti (1/5)
+[    4.872] C2, A kilidini birakti
+[    4.872] C4, A kilidini aldi
+[    4.872] C4, A tamponundan 457 tuketti (0/5)
+[    4.872] C4, A kilidini birakti
+[    4.875] P3, A kilidini aldi
+[    4.875] P3, 318 uretti -> A (1/5)
+[    4.875] P3, A kilidini birakti
+[    4.875] C1, A kilidini aldi
+[    4.875] C1, A tamponundan 318 tuketti (0/5)
+[    4.875] C1, A kilidini birakti
+[    4.882] C3, A tamponu BOS, bekliyor
+[    4.882] C2, A tamponu BOS, bekliyor
+[    4.882] C4, A tamponu BOS, bekliyor
+[    4.885] C1, A tamponu BOS, bekliyor
+[    4.922] P2, A kilidini aldi
+[    4.922] P2, 838 uretti -> A (1/5)
+[    4.922] P2, A kilidini birakti
+[    4.922] P1, A kilidini aldi
+[    4.922] P1, 435 uretti -> A (2/5)
+[    4.922] P1, A kilidini birakti
+[    4.922] C10, A kilidini aldi
+[    4.922] C10, A tamponundan 838 tuketti (1/5)
+[    4.922] C10, A kilidini birakti
+[    4.922] P4, A kilidini aldi
+[    4.922] P4, 598 uretti -> A (2/5)
+[    4.922] P4, A kilidini birakti
+[    4.922] C8, A kilidini aldi
+[    4.922] C8, A tamponundan 435 tuketti (1/5)
+[    4.922] C8, A kilidini birakti
+[    4.922] C7, A kilidini aldi
+[    4.922] C7, A tamponundan 598 tuketti (0/5)
+[    4.922] C7, A kilidini birakti
+[    4.925] P3, A kilidini aldi
+[    4.925] P3, 194 uretti -> A (1/5)
+[    4.925] P3, A kilidini birakti
+[    4.925] C6, A kilidini aldi
+[    4.925] C6, A tamponundan 194 tuketti (0/5)
+[    4.925] C6, A kilidini birakti
+[    4.932] C10, A tamponu BOS, bekliyor
+[    4.932] C8, A tamponu BOS, bekliyor
+[    4.932] C7, A tamponu BOS, bekliyor
+[    4.935] C6, A tamponu BOS, bekliyor
+[    4.972] P2, A kilidini aldi
+[    4.972] P2, 424 uretti -> A (1/5)
+[    4.972] P2, A kilidini birakti
+[    4.972] P1, A kilidini aldi
+[    4.972] P1, 584 uretti -> A (2/5)
+[    4.972] P1, A kilidini birakti
+[    4.972] P4, A kilidini aldi
+[    4.972] P4, 102 uretti -> A (3/5)
+[    4.972] P4, A kilidini birakti
+[    4.972] C3, A kilidini bekliyor (kilit sahibi: P1)
+[    4.972] C3, A kilidini aldi
+[    4.972] C3, A tamponundan 424 tuketti (2/5)
+[    4.972] C3, A kilidini birakti
+[    4.972] C4, A kilidini aldi
+[    4.972] C4, A tamponundan 584 tuketti (1/5)
+[    4.972] C4, A kilidini birakti
+[    4.972] C2, A kilidini aldi
+[    4.972] C2, A tamponundan 102 tuketti (0/5)
+[    4.972] C2, A kilidini birakti
+[    4.975] P3, A kilidini aldi
+[    4.975] P3, 263 uretti -> A (1/5)
+[    4.975] P3, A kilidini birakti
+[    4.975] C1, A kilidini aldi
+[    4.975] C1, A tamponundan 263 tuketti (0/5)
+[    4.975] C1, A kilidini birakti
+[    4.982] C3, A tamponu BOS, bekliyor
+[    4.982] C2, A tamponu BOS, bekliyor
+[    4.982] C4, A tamponu BOS, bekliyor
+[    4.985] C1, A tamponu BOS, bekliyor
+[    5.009] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 5.0 sn) C9(A tampon bos, 5.0 sn)
+[    5.009] DURUM: A 0/5 (eklenen 396, alinan 396, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[    5.022] P2, A kilidini aldi
+[    5.022] P2, 194 uretti -> A (1/5)
+[    5.022] P2, A kilidini birakti
+[    5.022] C10, A kilidini aldi
+[    5.022] C10, A tamponundan 194 tuketti (0/5)
+[    5.022] C10, A kilidini birakti
+[    5.022] P4, A kilidini aldi
+[    5.022] P4, 658 uretti -> A (1/5)
+[    5.022] P4, A kilidini birakti
+[    5.022] C8, A kilidini aldi
+[    5.022] C8, A tamponundan 658 tuketti (0/5)
+[    5.022] C8, A kilidini birakti
+[    5.022] P1, A kilidini aldi
+[    5.022] P1, 523 uretti -> A (1/5)
+[    5.022] P1, A kilidini birakti
+[    5.022] C7, A kilidini aldi
+[    5.022] C7, A tamponundan 523 tuketti (0/5)
+[    5.022] C7, A kilidini birakti
+[    5.025] P3, A kilidini aldi
+[    5.025] P3, 962 uretti -> A (1/5)
+[    5.025] P3, A kilidini birakti
+[    5.025] C6, A kilidini aldi
+[    5.025] C6, A tamponundan 962 tuketti (0/5)
+[    5.025] C6, A kilidini birakti
+[    5.032] C10, A tamponu BOS, bekliyor
+[    5.033] C8, A tamponu BOS, bekliyor
+[    5.033] C7, A tamponu BOS, bekliyor
+[    5.036] C6, A tamponu BOS, bekliyor
+[    5.072] P2, A kilidini aldi
+[    5.072] P2, 832 uretti -> A (1/5)
+[    5.072] P2, A kilidini birakti
+[    5.072] P4, A kilidini aldi
+[    5.072] P4, 842 uretti -> A (2/5)
+[    5.073] P4, A kilidini birakti
+[    5.073] C3, A kilidini aldi
+[    5.073] C3, A tamponundan 832 tuketti (1/5)
+[    5.073] C3, A kilidini birakti
+[    5.073] P1, A kilidini aldi
+[    5.073] P1, 31 uretti -> A (2/5)
+[    5.073] C2, A kilidini bekliyor (kilit sahibi: P1)
+[    5.073] P1, A kilidini birakti
+[    5.073] C2, A kilidini aldi
+[    5.073] C2, A tamponundan 842 tuketti (1/5)
+[    5.073] C2, A kilidini birakti
+[    5.073] C4, A kilidini aldi
+[    5.073] C4, A tamponundan 31 tuketti (0/5)
+[    5.073] C4, A kilidini birakti
+[    5.076] P3, A kilidini aldi
+[    5.076] P3, 137 uretti -> A (1/5)
+[    5.076] P3, A kilidini birakti
+[    5.077] C1, A kilidini aldi
+[    5.077] C1, A tamponundan 137 tuketti (0/5)

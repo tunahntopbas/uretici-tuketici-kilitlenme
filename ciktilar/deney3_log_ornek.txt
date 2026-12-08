@@ -1,0 +1,3000 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : KILITLENMELI (kilitler ters sirada aliniyor)
+Tampon A       : boyut 5
+Tampon B       : boyut 5
+P1    uretici           -> A       her 10 ms
+P2    uretici           -> A       her 10 ms
+P3    uretici           -> B       her 10 ms
+P4    uretici           -> B       her 10 ms
+C1    tuketici+uretici  A -> B     her 10 ms
+C2    tuketici+uretici  B -> A     her 10 ms
+C3    tuketici+uretici  A -> B     her 10 ms
+C4    tuketici          A ->       her 10 ms
+C5    tuketici          B ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney3.log
+[    0.001] C1, A tamponu BOS, bekliyor
+[    0.001] C2, B tamponu BOS, bekliyor
+[    0.001] C3, A tamponu BOS, bekliyor
+[    0.001] C4, A tamponu BOS, bekliyor
+[    0.001] C5, B tamponu BOS, bekliyor
+[    0.011] P2, A kilidini aldi
+[    0.011] P2, 835 uretti -> A (1/5)
+[    0.011] P2, A kilidini birakti
+[    0.011] P4, B kilidini aldi
+[    0.011] P4, 36 uretti -> B (1/5)
+[    0.011] P4, B kilidini birakti
+[    0.011] P1, A kilidini aldi
+[    0.011] P1, 59 uretti -> A (2/5)
+[    0.011] P1, A kilidini birakti
+[    0.011] C2, B kilidini aldi
+[    0.011] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.011] C1, A kilidini aldi
+[    0.011] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    0.021] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.021] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    0.021] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    0.021] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.021] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    0.101] *** KILITLENME TESPIT EDILDI (#1) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.121] C1, B kilidini beklemekten vazgecti (kurban)
+[    0.121] C1, A kilidini birakti
+[    0.121] C1, islemi geri aldi, tekrar deneyecek
+[    0.121] P1, A kilidini aldi
+[    0.121] P1, 68 uretti -> A (3/5)
+[    0.121] P1, A kilidini birakti
+[    0.121] C2, A kilidini aldi
+[    0.121] C2, B tamponundan 36 tuketti, 72 uretti -> A (4/5)
+[    0.121] C2, A kilidini birakti
+[    0.121] C2, B kilidini birakti
+[    0.121] C3, A kilidini aldi
+[    0.121] C2, B tamponu BOS, bekliyor
+[    0.121] P3, B kilidini aldi
+[    0.121] P3, 260 uretti -> B (1/5)
+[    0.121] P3, B kilidini birakti
+[    0.121] P4, B kilidini aldi
+[    0.121] C5, B kilidini bekliyor (kilit sahibi: P4)
+[    0.121] P4, 84 uretti -> B (2/5)
+[    0.121] P4, B kilidini birakti
+[    0.122] C5, B kilidini aldi
+[    0.122] C5, B tamponundan 260 tuketti (1/5)
+[    0.122] C5, B kilidini birakti
+[    0.122] C2, A tamponu DOLU, bekliyor
+[    0.122] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    0.126] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    0.132] P1, A tamponu DOLU, bekliyor
+[    0.132] C3, B kilidini aldi
+[    0.132] C3, A tamponundan 835 tuketti, 670 uretti -> B (2/5)
+[    0.132] C3, B kilidini birakti
+[    0.132] C3, A kilidini birakti
+[    0.132] C3, A kilidini aldi
+[    0.132] C2, B kilidini aldi
+[    0.132] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.132] P4, B tamponu DOLU, bekliyor
+[    0.132] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.142] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.142] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.201] *** KILITLENME TESPIT EDILDI (#2) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.242] C3, B kilidini beklemekten vazgecti (kurban)
+[    0.242] C3, A kilidini birakti
+[    0.242] C3, islemi geri aldi, tekrar deneyecek
+[    0.242] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    0.242] C2, A kilidini aldi
+[    0.242] C2, B tamponundan 84 tuketti, 168 uretti -> A (4/5)
+[    0.242] C2, A kilidini birakti
+[    0.242] C2, B kilidini birakti
+[    0.242] C2, B tamponu BOS, bekliyor
+[    0.242] P2, A kilidini aldi
+[    0.242] P2, 641 uretti -> A (5/5)
+[    0.242] P2, A kilidini birakti
+[    0.242] C4, A kilidini aldi
+[    0.242] C4, A tamponundan 59 tuketti (4/5)
+[    0.242] C4, A kilidini birakti
+[    0.242] C1, A kilidini aldi
+[    0.242] P3, B kilidini aldi
+[    0.242] P3, 887 uretti -> B (2/5)
+[    0.242] P3, B kilidini birakti
+[    0.242] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    0.242] C2, A tamponu DOLU, bekliyor
+[    0.242] C5, B kilidini aldi
+[    0.242] C5, B tamponundan 670 tuketti (1/5)
+[    0.242] C5, B kilidini birakti
+[    0.242] P4, B kilidini aldi
+[    0.242] P4, 186 uretti -> B (2/5)
+[    0.242] P4, B kilidini birakti
+[    0.247] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    0.252] P2, A tamponu DOLU, bekliyor
+[    0.252] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    0.252] P4, B kilidini aldi
+[    0.252] P4, 437 uretti -> B (3/5)
+[    0.252] P4, B kilidini birakti
+[    0.253] C5, B kilidini aldi
+[    0.253] C5, B tamponundan 887 tuketti (2/5)
+[    0.253] C5, B kilidini birakti
+[    0.253] P3, B kilidini aldi
+[    0.253] P3, 834 uretti -> B (3/5)
+[    0.253] P3, B kilidini birakti
+[    0.253] C1, B kilidini aldi
+[    0.253] C1, A tamponundan 68 tuketti, 136 uretti -> B (4/5)
+[    0.253] C1, B kilidini birakti
+[    0.253] C1, A kilidini birakti
+[    0.253] C1, B tamponu DOLU, bekliyor
+[    0.253] C2, B kilidini aldi
+[    0.253] P1, A kilidini aldi
+[    0.253] P1, 483 uretti -> A (4/5)
+[    0.253] P1, A kilidini birakti
+[    0.253] C3, A kilidini aldi
+[    0.263] P4, B tamponu DOLU, bekliyor
+[    0.263] P3, B tamponu DOLU, bekliyor
+[    0.263] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.263] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.263] P1, A tamponu DOLU, bekliyor
+[    0.263] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.301] *** KILITLENME TESPIT EDILDI (#3) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.313] C2, A kilidini beklemekten vazgecti (kurban)
+[    0.313] C2, B kilidini birakti
+[    0.313] C2, islemi geri aldi, tekrar deneyecek
+[    0.313] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.313] C3, B kilidini aldi
+[    0.313] C3, A tamponundan 72 tuketti, 144 uretti -> B (5/5)
+[    0.313] C3, B kilidini birakti
+[    0.313] C3, A kilidini birakti
+[    0.313] C5, B kilidini aldi
+[    0.313] C5, B tamponundan 186 tuketti (4/5)
+[    0.313] C5, B kilidini birakti
+[    0.313] C3, A kilidini aldi
+[    0.313] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    0.314] C2, A tamponu DOLU, bekliyor
+[    0.323] C3, B kilidini aldi
+[    0.323] C3, A tamponundan 168 tuketti, 336 uretti -> B (5/5)
+[    0.323] C3, B kilidini birakti
+[    0.323] C3, A kilidini birakti
+[    0.323] C5, B kilidini aldi
+[    0.323] C5, B tamponundan 437 tuketti (4/5)
+[    0.323] C5, B kilidini birakti
+[    0.323] C3, A tamponu BOS, bekliyor
+[    0.323] P2, A kilidini aldi
+[    0.323] P2, 483 uretti -> A (3/5)
+[    0.323] P2, A kilidini birakti
+[    0.323] C2, B kilidini aldi
+[    0.323] C4, A kilidini aldi
+[    0.323] C4, A tamponundan 641 tuketti (2/5)
+[    0.323] C4, A kilidini birakti
+[    0.323] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    0.323] C3, B tamponu DOLU, bekliyor
+[    0.323] P1, A kilidini aldi
+[    0.323] P1, 230 uretti -> A (3/5)
+[    0.323] P1, A kilidini birakti
+[    0.333] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.333] P2, A kilidini aldi
+[    0.333] P2, 333 uretti -> A (4/5)
+[    0.333] P2, A kilidini birakti
+[    0.333] C4, A kilidini aldi
+[    0.333] C4, A tamponundan 483 tuketti (3/5)
+[    0.333] C4, A kilidini birakti
+[    0.333] C2, A kilidini aldi
+[    0.333] C2, B tamponundan 834 tuketti, 668 uretti -> A (4/5)
+[    0.333] C2, A kilidini birakti
+[    0.333] C2, B kilidini birakti
+[    0.333] P1, A kilidini aldi
+[    0.333] P1, 499 uretti -> A (5/5)
+[    0.334] P1, A kilidini birakti
+[    0.333] C2, A tamponu DOLU, bekliyor
+[    0.333] P4, B kilidini aldi
+[    0.334] P4, 892 uretti -> B (4/5)
+[    0.334] P4, B kilidini birakti
+[    0.333] P3, B kilidini bekliyor (kilit sahibi: P4)
+[    0.334] P3, B kilidini aldi
+[    0.334] P3, 885 uretti -> B (5/5)
+[    0.334] P3, B kilidini birakti
+[    0.334] C5, B kilidini aldi
+[    0.334] C5, B tamponundan 136 tuketti (4/5)
+[    0.334] C5, B kilidini birakti
+[    0.334] C1, A kilidini aldi
+[    0.344] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    0.344] P2, A tamponu DOLU, bekliyor
+[    0.344] P1, A tamponu DOLU, bekliyor
+[    0.344] P4, B tamponu DOLU, bekliyor
+[    0.344] C5, B kilidini aldi
+[    0.344] C5, B tamponundan 144 tuketti (3/5)
+[    0.344] C5, B kilidini birakti
+[    0.344] P3, B kilidini aldi
+[    0.344] P3, 729 uretti -> B (4/5)
+[    0.344] P3, B kilidini birakti
+[    0.344] C1, B kilidini bekliyor (kilit sahibi: P3)
+[    0.344] C1, B kilidini aldi
+[    0.344] C1, A tamponundan 483 tuketti, 966 uretti -> B (5/5)
+[    0.344] C1, B kilidini birakti
+[    0.344] C1, A kilidini birakti
+[    0.344] C4, A kilidini aldi
+[    0.344] C4, A tamponundan 230 tuketti (3/5)
+[    0.344] C4, A kilidini birakti
+[    0.344] C1, B tamponu DOLU, bekliyor
+[    0.344] C2, B kilidini aldi
+[    0.344] P2, A kilidini aldi
+[    0.344] P2, 214 uretti -> A (4/5)
+[    0.344] P2, A kilidini birakti
+[    0.354] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.354] C2, A kilidini aldi
+[    0.354] C2, B tamponundan 336 tuketti, 672 uretti -> A (5/5)
+[    0.354] C2, A kilidini birakti
+[    0.354] C2, B kilidini birakti
+[    0.354] P3, B tamponu DOLU, bekliyor
+[    0.354] P3, B kilidini aldi
+[    0.354] P2, A tamponu DOLU, bekliyor
+[    0.354] C2, A tamponu DOLU, bekliyor
+[    0.354] C4, A kilidini aldi
+[    0.354] C4, A tamponundan 333 tuketti (4/5)
+[    0.354] C4, A kilidini birakti
+[    0.354] P2, A kilidini aldi
+[    0.354] P2, 31 uretti -> A (5/5)
+[    0.354] P2, A kilidini birakti
+[    0.354] P3, 934 uretti -> B (5/5)
+[    0.354] P3, B kilidini birakti
+[    0.354] C5, B kilidini aldi
+[    0.354] C5, B tamponundan 892 tuketti (4/5)
+[    0.354] C5, B kilidini birakti
+[    0.354] C3, A kilidini aldi
+[    0.364] P2, A tamponu DOLU, bekliyor
+[    0.364] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    0.364] C3, B kilidini aldi
+[    0.364] C3, A tamponundan 668 tuketti, 336 uretti -> B (5/5)
+[    0.364] C3, B kilidini birakti
+[    0.364] C3, A kilidini birakti
+[    0.364] C5, B kilidini aldi
+[    0.364] C2, B kilidini bekliyor (kilit sahibi: C5)
+[    0.364] C4, A kilidini aldi
+[    0.364] C4, A tamponundan 499 tuketti (3/5)
+[    0.364] C4, A kilidini birakti
+[    0.364] P3, B tamponu DOLU, bekliyor
+[    0.364] P1, A kilidini aldi
+[    0.364] P1, 751 uretti -> A (4/5)
+[    0.364] P1, A kilidini birakti
+[    0.364] C5, B tamponundan 885 tuketti (4/5)
+[    0.364] C5, B kilidini birakti
+[    0.364] C2, B kilidini aldi
+[    0.364] C3, B tamponu DOLU, bekliyor
+[    0.364] C3, A kilidini aldi
+[    0.374] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    0.374] P1, A tamponu DOLU, bekliyor
+[    0.374] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.374] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.374] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.402] *** KILITLENME TESPIT EDILDI (#4) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.425] C2, A kilidini beklemekten vazgecti (kurban)
+[    0.425] C2, B kilidini birakti
+[    0.425] C2, islemi geri aldi, tekrar deneyecek
+[    0.425] C3, B kilidini aldi
+[    0.425] C3, A tamponundan 214 tuketti, 428 uretti -> B (5/5)
+[    0.425] C3, B kilidini birakti
+[    0.425] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.425] C3, A kilidini birakti
+[    0.425] C5, B kilidini aldi
+[    0.425] C5, B tamponundan 729 tuketti (4/5)
+[    0.425] C3, B tamponu DOLU, bekliyor
+[    0.425] C5, B kilidini birakti
+[    0.425] C4, A kilidini aldi
+[    0.425] C4, A tamponundan 672 tuketti (2/5)
+[    0.425] C4, A kilidini birakti
+[    0.425] P4, B kilidini aldi
+[    0.425] P4, 462 uretti -> B (5/5)
+[    0.425] P4, B kilidini birakti
+[    0.425] P1, A kilidini bekliyor (kilit sahibi: C4)
+[    0.425] P1, A kilidini aldi
+[    0.425] P1, 711 uretti -> A (3/5)
+[    0.425] P1, A kilidini birakti
+[    0.425] P2, A kilidini aldi
+[    0.425] P2, 562 uretti -> A (4/5)
+[    0.425] P2, A kilidini birakti
+[    0.433] C2, B kilidini aldi
+[    0.435] C4, A kilidini aldi
+[    0.435] C4, A tamponundan 31 tuketti (3/5)
+[    0.435] C4, A kilidini birakti
+[    0.435] P4, B tamponu DOLU, bekliyor
+[    0.435] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.435] P1, A kilidini aldi
+[    0.435] P1, 152 uretti -> A (4/5)
+[    0.435] P1, A kilidini birakti
+[    0.435] P2, A tamponu DOLU, bekliyor
+[    0.443] C2, A kilidini aldi
+[    0.443] C2, B tamponundan 966 tuketti, 932 uretti -> A (5/5)
+[    0.443] C2, A kilidini birakti
+[    0.443] C2, B kilidini birakti
+[    0.443] C2, A tamponu DOLU, bekliyor
+[    0.443] C5, B kilidini aldi
+[    0.443] C5, B tamponundan 934 tuketti (3/5)
+[    0.443] C5, B kilidini birakti
+[    0.443] C1, A kilidini aldi
+[    0.443] P3, B kilidini aldi
+[    0.443] P3, 341 uretti -> B (4/5)
+[    0.443] P3, B kilidini birakti
+[    0.445] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    0.445] P1, A tamponu DOLU, bekliyor
+[    0.453] C1, B kilidini aldi
+[    0.453] C1, A tamponundan 751 tuketti, 502 uretti -> B (5/5)
+[    0.453] C1, B kilidini birakti
+[    0.453] C1, A kilidini birakti
+[    0.453] C5, B kilidini aldi
+[    0.453] C5, B tamponundan 336 tuketti (4/5)
+[    0.453] C5, B kilidini birakti
+[    0.453] C1, A kilidini aldi
+[    0.453] P3, B tamponu DOLU, bekliyor
+[    0.453] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.463] C1, B kilidini aldi
+[    0.463] C1, A tamponundan 711 tuketti, 422 uretti -> B (5/5)
+[    0.463] C1, B kilidini birakti
+[    0.463] C1, A kilidini birakti
+[    0.463] C5, B kilidini aldi
+[    0.463] C5, B tamponundan 428 tuketti (4/5)
+[    0.463] C5, B kilidini birakti
+[    0.463] C1, B tamponu DOLU, bekliyor
+[    0.463] C1, A kilidini aldi
+[    0.463] C2, B kilidini aldi
+[    0.473] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    0.473] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.473] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.502] *** KILITLENME TESPIT EDILDI (#5) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.523] C1, B kilidini beklemekten vazgecti (kurban)
+[    0.523] C1, A kilidini birakti
+[    0.523] C1, islemi geri aldi, tekrar deneyecek
+[    0.523] C3, A kilidini aldi
+[    0.533] C1, B tamponu DOLU, bekliyor
+[    0.534] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.602] *** KILITLENME TESPIT EDILDI (#6) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.634] C3, B kilidini beklemekten vazgecti (kurban)
+[    0.634] C3, A kilidini birakti
+[    0.634] C3, islemi geri aldi, tekrar deneyecek
+[    0.634] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    0.634] C4, A kilidini aldi
+[    0.634] C4, A tamponundan 562 tuketti (2/5)
+[    0.634] C4, A kilidini birakti
+[    0.634] P2, A kilidini aldi
+[    0.634] P2, 459 uretti -> A (3/5)
+[    0.634] P2, A kilidini birakti
+[    0.634] P1, A kilidini aldi
+[    0.634] P1, 43 uretti -> A (4/5)
+[    0.634] P1, A kilidini birakti
+[    0.634] C2, A kilidini aldi
+[    0.634] C2, B tamponundan 462 tuketti, 924 uretti -> A (5/5)
+[    0.634] C2, A kilidini birakti
+[    0.634] C2, B kilidini birakti
+[    0.634] C2, A tamponu DOLU, bekliyor
+[    0.634] P3, B kilidini aldi
+[    0.634] P3, 343 uretti -> B (4/5)
+[    0.634] P3, B kilidini birakti
+[    0.634] C5, B kilidini aldi
+[    0.634] C5, B tamponundan 341 tuketti (3/5)
+[    0.634] C5, B kilidini birakti
+[    0.634] P4, B kilidini aldi
+[    0.634] P4, 767 uretti -> B (4/5)
+[    0.634] P4, B kilidini birakti
+[    0.634] C1, A kilidini aldi
+[    0.641] C3, B tamponu DOLU, bekliyor
+[    0.644] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    0.644] P3, B tamponu DOLU, bekliyor
+[    0.644] P2, A tamponu DOLU, bekliyor
+[    0.644] C1, B kilidini aldi
+[    0.644] C5, B kilidini bekliyor (kilit sahibi: C1)
+[    0.644] C1, A tamponundan 152 tuketti, 304 uretti -> B (5/5)
+[    0.644] C1, B kilidini birakti
+[    0.644] C1, A kilidini birakti
+[    0.644] C5, B kilidini aldi
+[    0.644] C5, B tamponundan 502 tuketti (4/5)
+[    0.644] C5, B kilidini birakti
+[    0.644] C1, A kilidini aldi
+[    0.644] C2, B kilidini aldi
+[    0.645] P4, B tamponu DOLU, bekliyor
+[    0.645] P1, A tamponu DOLU, bekliyor
+[    0.655] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    0.655] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.655] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.702] *** KILITLENME TESPIT EDILDI (#7) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.705] C1, B kilidini beklemekten vazgecti (kurban)
+[    0.705] C1, A kilidini birakti
+[    0.705] C2, A kilidini aldi
+[    0.705] C2, B tamponundan 422 tuketti, 844 uretti -> A (5/5)
+[    0.705] C2, A kilidini birakti
+[    0.705] C1, islemi geri aldi, tekrar deneyecek
+[    0.705] C2, B kilidini birakti
+[    0.705] C4, A kilidini aldi
+[    0.705] C4, A tamponundan 932 tuketti (4/5)
+[    0.705] C4, A kilidini birakti
+[    0.705] C2, A tamponu DOLU, bekliyor
+[    0.705] C2, B kilidini bekliyor (kilit sahibi: C5)
+[    0.705] C5, B kilidini aldi
+[    0.705] C5, B tamponundan 343 tuketti (2/5)
+[    0.705] C5, B kilidini birakti
+[    0.705] C2, B kilidini aldi
+[    0.705] C3, A kilidini aldi
+[    0.705] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.705] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    0.715] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.715] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.715] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    0.715] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    0.716] C1, B tamponu DOLU, bekliyor
+[    0.802] *** KILITLENME TESPIT EDILDI (#8) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.815] C2, A kilidini beklemekten vazgecti (kurban)
+[    0.815] C2, B kilidini birakti
+[    0.815] C2, islemi geri aldi, tekrar deneyecek
+[    0.815] P4, B kilidini aldi
+[    0.815] P4, 579 uretti -> B (3/5)
+[    0.815] P4, B kilidini birakti
+[    0.815] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.816] P3, B kilidini aldi
+[    0.816] P3, 528 uretti -> B (4/5)
+[    0.816] P3, B kilidini birakti
+[    0.816] C5, B kilidini aldi
+[    0.816] C5, B tamponundan 767 tuketti (3/5)
+[    0.816] C5, B kilidini birakti
+[    0.816] C3, B kilidini aldi
+[    0.816] C3, A tamponundan 459 tuketti, 918 uretti -> B (4/5)
+[    0.816] C3, B kilidini birakti
+[    0.816] C3, A kilidini birakti
+[    0.816] C1, A kilidini aldi
+[    0.816] C3, B tamponu DOLU, bekliyor
+[    0.816] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    0.817] C2, A tamponu DOLU, bekliyor
+[    0.826] P4, B tamponu DOLU, bekliyor
+[    0.826] P3, B tamponu DOLU, bekliyor
+[    0.826] C1, B kilidini aldi
+[    0.826] C1, A tamponundan 43 tuketti, 86 uretti -> B (5/5)
+[    0.826] C1, B kilidini birakti
+[    0.826] C1, A kilidini birakti
+[    0.826] C1, A tamponu BOS, bekliyor
+[    0.826] P2, A kilidini aldi
+[    0.826] P2, 346 uretti -> A (3/5)
+[    0.826] P2, A kilidini birakti
+[    0.826] C5, B kilidini aldi
+[    0.826] C5, B tamponundan 304 tuketti (4/5)
+[    0.826] C5, B kilidini birakti
+[    0.826] C4, A kilidini aldi
+[    0.826] C4, A tamponundan 924 tuketti (2/5)
+[    0.826] C4, A kilidini birakti
+[    0.826] C1, B tamponu DOLU, bekliyor
+[    0.826] C1, A kilidini aldi
+[    0.826] C2, B kilidini bekliyor (kilit sahibi: C5)
+[    0.826] C2, B kilidini aldi
+[    0.836] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.836] C4, A tamponu BOS, bekliyor
+[    0.836] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    0.836] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.836] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    0.902] *** KILITLENME TESPIT EDILDI (#9) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.936] C1, B kilidini beklemekten vazgecti (kurban)
+[    0.936] C1, A kilidini birakti
+[    0.936] C2, A kilidini aldi
+[    0.936] C2, B tamponundan 579 tuketti, 158 uretti -> A (3/5)
+[    0.936] C2, A kilidini birakti
+[    0.936] C2, B kilidini birakti
+[    0.936] C1, islemi geri aldi, tekrar deneyecek
+[    0.936] C2, A tamponu DOLU, bekliyor
+[    0.936] C4, A kilidini aldi
+[    0.936] C4, A tamponundan 844 tuketti (2/5)
+[    0.936] C4, A kilidini birakti
+[    0.936] C5, B kilidini aldi
+[    0.936] C5, B tamponundan 528 tuketti (2/5)
+[    0.936] C5, B kilidini birakti
+[    0.936] P4, B kilidini aldi
+[    0.936] P4, 734 uretti -> B (3/5)
+[    0.936] C3, A kilidini aldi
+[    0.936] C2, B kilidini bekliyor (kilit sahibi: -)
+[    0.936] P3, B kilidini bekliyor (kilit sahibi: -)
+[    0.936] P4, B kilidini birakti
+[    0.936] C2, B kilidini aldi
+[    0.940] C1, B tamponu DOLU, bekliyor
+[    0.946] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    0.946] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    0.946] C4, A tamponu BOS, bekliyor
+[    0.946] P4, B tamponu DOLU, bekliyor
+[    0.946] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    1.002] *** KILITLENME TESPIT EDILDI (#10) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.047] C3, B kilidini beklemekten vazgecti (kurban)
+[    1.047] C3, A kilidini birakti
+[    1.047] C2, A kilidini aldi
+[    1.047] C2, B tamponundan 918 tuketti, 836 uretti -> A (3/5)
+[    1.047] C2, A kilidini birakti
+[    1.047] C2, B kilidini birakti
+[    1.047] P1, A kilidini aldi
+[    1.047] P3, B kilidini aldi
+[    1.047] P3, 334 uretti -> B (3/5)
+[    1.047] P3, B kilidini birakti
+[    1.047] P1, 80 uretti -> A (4/5)
+[    1.047] C4, A kilidini bekliyor (kilit sahibi: P1)
+[    1.047] P4, B kilidini bekliyor (kilit sahibi: C5)
+[    1.047] C1, A kilidini bekliyor (kilit sahibi: P1)
+[    1.047] C5, B kilidini aldi
+[    1.047] C5, B tamponundan 86 tuketti (2/5)
+[    1.047] C5, B kilidini birakti
+[    1.047] C3, islemi geri aldi, tekrar deneyecek
+[    1.047] P4, B kilidini aldi
+[    1.047] P4, 849 uretti -> B (3/5)
+[    1.047] P4, B kilidini birakti
+[    1.047] P1, A kilidini birakti
+[    1.047] C2, A tamponu DOLU, bekliyor
+[    1.047] P2, A kilidini aldi
+[    1.047] P2, 171 uretti -> A (5/5)
+[    1.047] P2, A kilidini birakti
+[    1.047] C4, A kilidini aldi
+[    1.047] C4, A tamponundan 346 tuketti (4/5)
+[    1.047] C4, A kilidini birakti
+[    1.047] C1, A kilidini aldi
+[    1.047] C2, B kilidini aldi
+[    1.050] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    1.057] P3, B tamponu DOLU, bekliyor
+[    1.057] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.057] P1, A tamponu DOLU, bekliyor
+[    1.057] P4, B tamponu DOLU, bekliyor
+[    1.057] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    1.057] P2, A tamponu DOLU, bekliyor
+[    1.057] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.057] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.103] *** KILITLENME TESPIT EDILDI (#11) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.107] C2, A kilidini beklemekten vazgecti (kurban)
+[    1.107] C2, B kilidini birakti
+[    1.107] C5, B kilidini aldi
+[    1.107] C2, islemi geri aldi, tekrar deneyecek
+[    1.107] C5, B tamponundan 734 tuketti (2/5)
+[    1.107] C5, B kilidini birakti
+[    1.107] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    1.107] P3, B kilidini aldi
+[    1.107] P3, 882 uretti -> B (3/5)
+[    1.107] P3, B kilidini birakti
+[    1.107] C1, B kilidini aldi
+[    1.107] C1, A tamponundan 158 tuketti, 316 uretti -> B (4/5)
+[    1.107] C1, B kilidini birakti
+[    1.107] C1, A kilidini birakti
+[    1.107] C1, B tamponu DOLU, bekliyor
+[    1.107] C3, A kilidini aldi
+[    1.107] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    1.109] C2, A tamponu DOLU, bekliyor
+[    1.117] C5, B kilidini aldi
+[    1.117] C5, B tamponundan 334 tuketti (3/5)
+[    1.117] C5, B kilidini birakti
+[    1.117] P3, B kilidini aldi
+[    1.117] P3, 575 uretti -> B (4/5)
+[    1.117] P3, B kilidini birakti
+[    1.117] C3, B kilidini aldi
+[    1.117] C3, A tamponundan 836 tuketti, 672 uretti -> B (5/5)
+[    1.117] C3, B kilidini birakti
+[    1.117] C3, A kilidini birakti
+[    1.117] C3, A tamponu BOS, bekliyor
+[    1.117] C4, A kilidini aldi
+[    1.117] C4, A tamponundan 80 tuketti (1/5)
+[    1.117] C4, A kilidini birakti
+[    1.117] C2, B kilidini aldi
+[    1.117] P1, A kilidini aldi
+[    1.117] P1, 762 uretti -> A (2/5)
+[    1.117] P1, A kilidini birakti
+[    1.118] C3, B tamponu DOLU, bekliyor
+[    1.118] P2, A kilidini aldi
+[    1.118] P2, 210 uretti -> A (3/5)
+[    1.118] P2, A kilidini birakti
+[    1.127] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.127] P3, B tamponu DOLU, bekliyor
+[    1.128] C2, A kilidini aldi
+[    1.128] C2, B tamponundan 849 tuketti, 698 uretti -> A (4/5)
+[    1.128] C2, A kilidini birakti
+[    1.128] C2, B kilidini birakti
+[    1.128] C2, B kilidini aldi
+[    1.128] P2, A tamponu DOLU, bekliyor
+[    1.128] C4, A kilidini aldi
+[    1.128] C4, A tamponundan 171 tuketti (3/5)
+[    1.128] C4, A kilidini birakti
+[    1.128] P2, A kilidini aldi
+[    1.128] P2, 7 uretti -> A (4/5)
+[    1.128] P2, A kilidini birakti
+[    1.128] P1, A tamponu DOLU, bekliyor
+[    1.128] C1, A kilidini bekliyor (kilit sahibi: P2)
+[    1.128] C1, A kilidini aldi
+[    1.138] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.138] P2, A tamponu DOLU, bekliyor
+[    1.138] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.138] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    1.203] *** KILITLENME TESPIT EDILDI (#12) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.238] C1, B kilidini beklemekten vazgecti (kurban)
+[    1.238] C1, A kilidini birakti
+[    1.238] C4, A kilidini aldi
+[    1.238] C4, A tamponundan 762 tuketti (3/5)
+[    1.238] C4, A kilidini birakti
+[    1.238] C1, islemi geri aldi, tekrar deneyecek
+[    1.238] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    1.238] P1, A kilidini aldi
+[    1.238] P1, 88 uretti -> A (4/5)
+[    1.238] P1, A kilidini birakti
+[    1.238] C2, A kilidini aldi
+[    1.238] C2, B tamponundan 882 tuketti, 764 uretti -> A (5/5)
+[    1.238] C2, A kilidini birakti
+[    1.238] C2, B kilidini birakti
+[    1.238] C2, A tamponu DOLU, bekliyor
+[    1.238] C3, A kilidini aldi
+[    1.238] C5, B kilidini aldi
+[    1.238] C5, B tamponundan 316 tuketti (2/5)
+[    1.238] C5, B kilidini birakti
+[    1.238] P3, B kilidini aldi
+[    1.238] P3, 113 uretti -> B (3/5)
+[    1.238] P3, B kilidini birakti
+[    1.238] P4, B kilidini aldi
+[    1.238] P4, 330 uretti -> B (4/5)
+[    1.238] P4, B kilidini birakti
+[    1.242] C1, B tamponu DOLU, bekliyor
+[    1.248] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    1.248] C3, B kilidini aldi
+[    1.248] C3, A tamponundan 210 tuketti, 420 uretti -> B (5/5)
+[    1.248] C3, B kilidini birakti
+[    1.248] C3, A kilidini birakti
+[    1.248] P1, A tamponu DOLU, bekliyor
+[    1.248] C3, B tamponu DOLU, bekliyor
+[    1.248] P2, A kilidini aldi
+[    1.248] P2, 119 uretti -> A (5/5)
+[    1.248] P2, A kilidini birakti
+[    1.248] P4, B tamponu DOLU, bekliyor
+[    1.248] P3, B tamponu DOLU, bekliyor
+[    1.248] C5, B kilidini aldi
+[    1.248] C5, B tamponundan 575 tuketti (4/5)
+[    1.248] C5, B kilidini birakti
+[    1.248] C4, A kilidini aldi
+[    1.248] C4, A tamponundan 698 tuketti (4/5)
+[    1.248] C4, A kilidini birakti
+[    1.248] C1, A kilidini aldi
+[    1.248] C2, B kilidini aldi
+[    1.258] P2, A tamponu DOLU, bekliyor
+[    1.258] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.258] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.259] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    1.259] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.303] *** KILITLENME TESPIT EDILDI (#13) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.309] C2, A kilidini beklemekten vazgecti (kurban)
+[    1.309] C2, B kilidini birakti
+[    1.309] C2, islemi geri aldi, tekrar deneyecek
+[    1.309] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    1.309] C1, B kilidini aldi
+[    1.309] C1, A tamponundan 7 tuketti, 14 uretti -> B (5/5)
+[    1.309] C1, B kilidini birakti
+[    1.309] C1, A kilidini birakti
+[    1.309] C5, B kilidini aldi
+[    1.309] C5, B tamponundan 672 tuketti (4/5)
+[    1.309] C5, B kilidini birakti
+[    1.309] P1, A kilidini aldi
+[    1.309] P1, 677 uretti -> A (4/5)
+[    1.309] C1, A kilidini bekliyor (kilit sahibi: P1)
+[    1.309] P1, A kilidini birakti
+[    1.309] P2, A kilidini aldi
+[    1.309] P2, 785 uretti -> A (5/5)
+[    1.309] P2, A kilidini birakti
+[    1.309] C4, A kilidini aldi
+[    1.309] C4, A tamponundan 88 tuketti (4/5)
+[    1.309] C4, A kilidini birakti
+[    1.309] C1, A kilidini aldi
+[    1.313] C2, B kilidini aldi
+[    1.319] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.319] P1, A tamponu DOLU, bekliyor
+[    1.319] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.319] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    1.319] P2, A tamponu DOLU, bekliyor
+[    1.323] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.403] *** KILITLENME TESPIT EDILDI (#14) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.419] C1, B kilidini beklemekten vazgecti (kurban)
+[    1.419] C1, A kilidini birakti
+[    1.419] C1, islemi geri aldi, tekrar deneyecek
+[    1.419] C3, A kilidini aldi
+[    1.429] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    1.430] C1, B tamponu DOLU, bekliyor
+[    1.503] *** KILITLENME TESPIT EDILDI (#15) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.530] C3, B kilidini beklemekten vazgecti (kurban)
+[    1.530] C3, A kilidini birakti
+[    1.530] C3, islemi geri aldi, tekrar deneyecek
+[    1.530] C4, A kilidini aldi
+[    1.530] C4, A tamponundan 764 tuketti (3/5)
+[    1.530] C4, A kilidini birakti
+[    1.530] C1, A kilidini aldi
+[    1.530] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    1.540] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.540] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    1.541] C3, B tamponu DOLU, bekliyor
+[    1.604] *** KILITLENME TESPIT EDILDI (#16) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.624] C2, A kilidini beklemekten vazgecti (kurban)
+[    1.624] C2, B kilidini birakti
+[    1.624] C2, islemi geri aldi, tekrar deneyecek
+[    1.624] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.624] C1, B kilidini aldi
+[    1.624] C1, A tamponundan 119 tuketti, 238 uretti -> B (5/5)
+[    1.624] C1, B kilidini birakti
+[    1.624] C1, A kilidini birakti
+[    1.624] C1, A tamponu BOS, bekliyor
+[    1.624] C5, B kilidini aldi
+[    1.624] C5, B tamponundan 113 tuketti (4/5)
+[    1.624] C5, B kilidini birakti
+[    1.624] P1, A kilidini aldi
+[    1.624] P1, 145 uretti -> A (3/5)
+[    1.624] P1, A kilidini birakti
+[    1.624] C3, A kilidini aldi
+[    1.624] C1, B tamponu DOLU, bekliyor
+[    1.627] C2, B kilidini aldi
+[    1.634] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.634] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    1.634] P1, A tamponu DOLU, bekliyor
+[    1.637] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    1.704] *** KILITLENME TESPIT EDILDI (#17) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.734] C3, B kilidini beklemekten vazgecti (kurban)
+[    1.734] C3, A kilidini birakti
+[    1.734] C3, islemi geri aldi, tekrar deneyecek
+[    1.734] C2, A kilidini aldi
+[    1.734] C2, B tamponundan 330 tuketti, 660 uretti -> A (4/5)
+[    1.734] C2, A kilidini birakti
+[    1.734] C2, B kilidini birakti
+[    1.734] C2, A tamponu DOLU, bekliyor
+[    1.734] P4, B kilidini aldi
+[    1.734] P4, 118 uretti -> B (4/5)
+[    1.734] P4, B kilidini birakti
+[    1.734] C4, A kilidini aldi
+[    1.734] C4, A tamponundan 677 tuketti (3/5)
+[    1.734] C4, A kilidini birakti
+[    1.734] C5, B kilidini aldi
+[    1.734] C5, B tamponundan 420 tuketti (3/5)
+[    1.734] C5, B kilidini birakti
+[    1.734] C1, A kilidini aldi
+[    1.734] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    1.734] P3, B kilidini aldi
+[    1.734] P3, 377 uretti -> B (4/5)
+[    1.734] P3, B kilidini birakti
+[    1.741] C3, B tamponu DOLU, bekliyor
+[    1.744] P4, B tamponu DOLU, bekliyor
+[    1.744] C5, B kilidini aldi
+[    1.744] C5, B tamponundan 14 tuketti (3/5)
+[    1.744] C5, B kilidini birakti
+[    1.744] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.744] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    1.744] P3, B tamponu DOLU, bekliyor
+[    1.744] C1, B kilidini aldi
+[    1.744] C1, A tamponundan 785 tuketti, 570 uretti -> B (4/5)
+[    1.744] C1, B kilidini birakti
+[    1.744] C1, A kilidini birakti
+[    1.745] P1, A kilidini aldi
+[    1.745] C2, B kilidini aldi
+[    1.745] P1, 987 uretti -> A (3/5)
+[    1.745] P1, A kilidini birakti
+[    1.745] C1, A tamponu BOS, bekliyor
+[    1.745] C1, B tamponu DOLU, bekliyor
+[    1.745] P2, A kilidini aldi
+[    1.745] P2, 998 uretti -> A (4/5)
+[    1.745] P2, A kilidini birakti
+[    1.745] C4, A kilidini aldi
+[    1.745] C4, A tamponundan 145 tuketti (3/5)
+[    1.745] C4, A kilidini birakti
+[    1.745] C3, A kilidini aldi
+[    1.755] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.755] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    1.755] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    1.755] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    1.755] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    1.755] P1, A tamponu DOLU, bekliyor
+[    1.804] *** KILITLENME TESPIT EDILDI (#18) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.805] C3, B kilidini beklemekten vazgecti (kurban)
+[    1.805] C3, A kilidini birakti
+[    1.805] C3, islemi geri aldi, tekrar deneyecek
+[    1.805] C2, A kilidini aldi
+[    1.805] C2, B tamponundan 238 tuketti, 476 uretti -> A (4/5)
+[    1.805] C2, A kilidini birakti
+[    1.805] C2, B kilidini birakti
+[    1.805] C2, A tamponu DOLU, bekliyor
+[    1.805] P3, B kilidini bekliyor (kilit sahibi: -)
+[    1.805] C4, A kilidini aldi
+[    1.805] C4, A tamponundan 660 tuketti (3/5)
+[    1.805] C4, A kilidini birakti
+[    1.805] C5, B kilidini aldi
+[    1.805] C5, B tamponundan 118 tuketti (2/5)
+[    1.805] C5, B kilidini birakti
+[    1.805] P2, A kilidini aldi
+[    1.805] P2, 7 uretti -> A (4/5)
+[    1.805] P2, A kilidini birakti
+[    1.805] P1, A kilidini aldi
+[    1.805] P1, 417 uretti -> A (5/5)
+[    1.805] P1, A kilidini birakti
+[    1.805] P3, B kilidini aldi
+[    1.805] P3, 785 uretti -> B (3/5)
+[    1.805] P3, B kilidini birakti
+[    1.805] C1, A kilidini aldi
+[    1.805] P4, B kilidini aldi
+[    1.805] P4, 555 uretti -> B (4/5)
+[    1.805] P4, B kilidini birakti
+[    1.807] C3, B tamponu DOLU, bekliyor
+[    1.815] P3, B tamponu DOLU, bekliyor
+[    1.815] P1, A tamponu DOLU, bekliyor
+[    1.815] C1, B kilidini bekliyor (kilit sahibi: C5)
+[    1.815] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.815] C5, B kilidini aldi
+[    1.815] C5, B tamponundan 377 tuketti (3/5)
+[    1.815] C5, B kilidini birakti
+[    1.815] P2, A tamponu DOLU, bekliyor
+[    1.815] P4, B kilidini aldi
+[    1.815] P4, 393 uretti -> B (4/5)
+[    1.815] P4, B kilidini birakti
+[    1.815] C1, B kilidini aldi
+[    1.815] C1, A tamponundan 987 tuketti, 974 uretti -> B (5/5)
+[    1.815] C1, B kilidini birakti
+[    1.815] C1, A kilidini birakti
+[    1.815] C1, B tamponu DOLU, bekliyor
+[    1.815] C4, A kilidini aldi
+[    1.815] C4, A tamponundan 998 tuketti (3/5)
+[    1.815] C4, A kilidini birakti
+[    1.815] C2, B kilidini aldi
+[    1.815] P1, A kilidini aldi
+[    1.815] P1, 381 uretti -> A (4/5)
+[    1.815] P1, A kilidini birakti
+[    1.825] P4, B tamponu DOLU, bekliyor
+[    1.825] P1, A tamponu DOLU, bekliyor
+[    1.825] C4, A kilidini aldi
+[    1.825] C4, A tamponundan 476 tuketti (3/5)
+[    1.825] C4, A kilidini birakti
+[    1.825] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.825] P2, A kilidini aldi
+[    1.825] P2, 118 uretti -> A (4/5)
+[    1.825] P2, A kilidini birakti
+[    1.825] C2, A kilidini aldi
+[    1.825] C2, B tamponundan 570 tuketti, 140 uretti -> A (5/5)
+[    1.825] C2, A kilidini birakti
+[    1.825] C2, B kilidini birakti
+[    1.825] C2, A tamponu DOLU, bekliyor
+[    1.825] C5, B kilidini aldi
+[    1.825] C5, B tamponundan 785 tuketti (3/5)
+[    1.825] C5, B kilidini birakti
+[    1.825] P3, B kilidini aldi
+[    1.825] P3, 244 uretti -> B (4/5)
+[    1.825] P3, B kilidini birakti
+[    1.825] C3, A kilidini aldi
+[    1.835] P2, A tamponu DOLU, bekliyor
+[    1.835] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    1.836] P3, B tamponu DOLU, bekliyor
+[    1.836] C5, B kilidini aldi
+[    1.836] C5, B tamponundan 555 tuketti (3/5)
+[    1.836] C5, B kilidini birakti
+[    1.836] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    1.836] C3, B kilidini aldi
+[    1.836] C3, A tamponundan 7 tuketti, 14 uretti -> B (4/5)
+[    1.836] C3, B kilidini birakti
+[    1.836] C3, A kilidini birakti
+[    1.836] C3, B tamponu DOLU, bekliyor
+[    1.836] P1, A kilidini aldi
+[    1.836] P1, 698 uretti -> A (5/5)
+[    1.836] P1, A kilidini birakti
+[    1.836] C4, A kilidini aldi
+[    1.836] C4, A tamponundan 417 tuketti (4/5)
+[    1.836] C4, A kilidini birakti
+[    1.836] C1, A kilidini aldi
+[    1.836] C2, B kilidini aldi
+[    1.846] P1, A tamponu DOLU, bekliyor
+[    1.846] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.846] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.846] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    1.846] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.904] *** KILITLENME TESPIT EDILDI (#19) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.946] C1, B kilidini beklemekten vazgecti (kurban)
+[    1.946] C1, A kilidini birakti
+[    1.946] C4, A kilidini aldi
+[    1.946] C4, A tamponundan 381 tuketti (3/5)
+[    1.946] C4, A kilidini birakti
+[    1.946] C1, islemi geri aldi, tekrar deneyecek
+[    1.946] C2, A kilidini aldi
+[    1.946] C2, B tamponundan 393 tuketti, 786 uretti -> A (4/5)
+[    1.946] C2, A kilidini birakti
+[    1.946] C2, B kilidini birakti
+[    1.946] P2, A kilidini aldi
+[    1.946] P2, 962 uretti -> A (5/5)
+[    1.946] P2, A kilidini birakti
+[    1.946] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    1.946] C5, B kilidini aldi
+[    1.946] C5, B tamponundan 974 tuketti (2/5)
+[    1.946] C5, B kilidini birakti
+[    1.946] C2, A tamponu DOLU, bekliyor
+[    1.946] P3, B kilidini aldi
+[    1.946] P3, 207 uretti -> B (3/5)
+[    1.946] P3, B kilidini birakti
+[    1.946] P4, B kilidini aldi
+[    1.946] P4, 596 uretti -> B (4/5)
+[    1.946] P4, B kilidini birakti
+[    1.946] C3, A kilidini aldi
+[    1.948] C1, B tamponu DOLU, bekliyor
+[    1.956] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    1.956] P3, B tamponu DOLU, bekliyor
+[    1.956] P4, B tamponu DOLU, bekliyor
+[    1.956] C3, B kilidini aldi
+[    1.956] C3, A tamponundan 118 tuketti, 236 uretti -> B (5/5)
+[    1.956] C3, B kilidini birakti
+[    1.956] C3, A kilidini birakti
+[    1.956] P2, A tamponu DOLU, bekliyor
+[    1.956] C4, A kilidini aldi
+[    1.956] C4, A tamponundan 140 tuketti (3/5)
+[    1.956] C4, A kilidini birakti
+[    1.956] C5, B kilidini aldi
+[    1.956] P1, A kilidini aldi
+[    1.957] P1, 135 uretti -> A (4/5)
+[    1.957] P1, A kilidini birakti
+[    1.957] C2, B kilidini bekliyor (kilit sahibi: C5)
+[    1.957] C5, B tamponundan 244 tuketti (4/5)
+[    1.957] C5, B kilidini birakti
+[    1.957] C1, A kilidini aldi
+[    1.957] C2, B kilidini aldi
+[    1.956] C3, B tamponu DOLU, bekliyor
+[    1.967] P1, A tamponu DOLU, bekliyor
+[    1.967] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    1.967] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    1.967] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    1.967] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    2.004] *** KILITLENME TESPIT EDILDI (#20) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.017] C2, A kilidini beklemekten vazgecti (kurban)
+[    2.017] C2, B kilidini birakti
+[    2.017] C5, B kilidini aldi
+[    2.017] C2, islemi geri aldi, tekrar deneyecek
+[    2.017] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.017] C5, B tamponundan 14 tuketti (3/5)
+[    2.017] C5, B kilidini birakti
+[    2.017] C1, B kilidini aldi
+[    2.017] C1, A tamponundan 698 tuketti, 396 uretti -> B (4/5)
+[    2.017] C1, B kilidini birakti
+[    2.017] C1, A kilidini birakti
+[    2.017] P3, B kilidini aldi
+[    2.017] P3, 553 uretti -> B (5/5)
+[    2.017] P3, B kilidini birakti
+[    2.017] C1, B tamponu DOLU, bekliyor
+[    2.017] P1, A kilidini aldi
+[    2.017] P1, 11 uretti -> A (4/5)
+[    2.017] P1, A kilidini birakti
+[    2.017] C4, A kilidini aldi
+[    2.017] C4, A tamponundan 786 tuketti (3/5)
+[    2.017] C4, A kilidini birakti
+[    2.017] P2, A kilidini aldi
+[    2.017] P2, 375 uretti -> A (4/5)
+[    2.017] P2, A kilidini birakti
+[    2.023] C2, B kilidini aldi
+[    2.027] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.027] P1, A tamponu DOLU, bekliyor
+[    2.027] P3, B tamponu DOLU, bekliyor
+[    2.027] C4, A kilidini aldi
+[    2.027] C4, A tamponundan 962 tuketti (3/5)
+[    2.027] C4, A kilidini birakti
+[    2.027] P1, A kilidini aldi
+[    2.027] P1, 632 uretti -> A (4/5)
+[    2.027] P1, A kilidini birakti
+[    2.027] P2, A tamponu DOLU, bekliyor
+[    2.033] C2, A kilidini aldi
+[    2.033] C2, B tamponundan 207 tuketti, 414 uretti -> A (5/5)
+[    2.033] C2, A kilidini birakti
+[    2.033] C2, B kilidini birakti
+[    2.033] C2, A tamponu DOLU, bekliyor
+[    2.033] C5, B kilidini aldi
+[    2.033] C5, B tamponundan 596 tuketti (3/5)
+[    2.033] C5, B kilidini birakti
+[    2.033] P4, B kilidini aldi
+[    2.033] P4, 81 uretti -> B (4/5)
+[    2.033] P4, B kilidini birakti
+[    2.033] C3, A kilidini aldi
+[    2.037] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    2.037] P1, A tamponu DOLU, bekliyor
+[    2.043] C5, B kilidini aldi
+[    2.043] C5, B tamponundan 236 tuketti (3/5)
+[    2.043] C5, B kilidini birakti
+[    2.043] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    2.043] C3, B kilidini aldi
+[    2.043] C3, A tamponundan 135 tuketti, 270 uretti -> B (4/5)
+[    2.043] C3, B kilidini birakti
+[    2.043] C3, A kilidini birakti
+[    2.043] P4, B tamponu DOLU, bekliyor
+[    2.043] C3, B tamponu DOLU, bekliyor
+[    2.043] C4, A kilidini aldi
+[    2.043] C4, A tamponundan 11 tuketti (3/5)
+[    2.043] C4, A kilidini birakti
+[    2.043] P2, A kilidini aldi
+[    2.043] P2, 913 uretti -> A (4/5)
+[    2.043] P2, A kilidini birakti
+[    2.043] C1, A kilidini aldi
+[    2.043] C2, B kilidini aldi
+[    2.053] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.053] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    2.053] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    2.053] P2, A tamponu DOLU, bekliyor
+[    2.053] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.105] *** KILITLENME TESPIT EDILDI (#21) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.154] C1, B kilidini beklemekten vazgecti (kurban)
+[    2.154] C1, A kilidini birakti
+[    2.154] C1, islemi geri aldi, tekrar deneyecek
+[    2.154] C4, A kilidini aldi
+[    2.154] C4, A tamponundan 375 tuketti (3/5)
+[    2.154] C4, A kilidini birakti
+[    2.154] P1, A kilidini aldi
+[    2.154] P1, 309 uretti -> A (4/5)
+[    2.154] P1, A kilidini birakti
+[    2.154] C2, A kilidini aldi
+[    2.154] C2, B tamponundan 396 tuketti, 792 uretti -> A (5/5)
+[    2.154] C2, A kilidini birakti
+[    2.154] C2, B kilidini birakti
+[    2.154] C2, A tamponu DOLU, bekliyor
+[    2.154] P3, B kilidini aldi
+[    2.154] P3, 40 uretti -> B (4/5)
+[    2.154] P3, B kilidini birakti
+[    2.154] C3, A kilidini aldi
+[    2.154] C5, B kilidini aldi
+[    2.154] C5, B tamponundan 553 tuketti (3/5)
+[    2.154] C5, B kilidini birakti
+[    2.154] P4, B kilidini aldi
+[    2.154] P4, 944 uretti -> B (4/5)
+[    2.154] P4, B kilidini birakti
+[    2.158] C1, B tamponu DOLU, bekliyor
+[    2.164] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    2.164] P1, A tamponu DOLU, bekliyor
+[    2.164] P3, B tamponu DOLU, bekliyor
+[    2.164] C3, B kilidini aldi
+[    2.164] C3, A tamponundan 632 tuketti, 264 uretti -> B (5/5)
+[    2.164] C3, B kilidini birakti
+[    2.164] C3, A kilidini birakti
+[    2.164] C3, B tamponu DOLU, bekliyor
+[    2.164] C4, A kilidini aldi
+[    2.164] C4, A tamponundan 414 tuketti (3/5)
+[    2.164] C4, A kilidini birakti
+[    2.164] C2, B kilidini aldi
+[    2.164] P2, A kilidini aldi
+[    2.164] P2, 112 uretti -> A (4/5)
+[    2.164] P2, A kilidini birakti
+[    2.164] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.164] P4, B tamponu DOLU, bekliyor
+[    2.174] C4, A kilidini aldi
+[    2.174] C4, A tamponundan 913 tuketti (3/5)
+[    2.174] C4, A kilidini birakti
+[    2.174] C2, A kilidini aldi
+[    2.174] C2, B tamponundan 81 tuketti, 162 uretti -> A (4/5)
+[    2.174] C2, A kilidini birakti
+[    2.174] C2, B kilidini birakti
+[    2.174] P2, A kilidini bekliyor (kilit sahibi: C2)
+[    2.174] P2, A kilidini aldi
+[    2.174] P2, 661 uretti -> A (5/5)
+[    2.174] P2, A kilidini birakti
+[    2.174] C2, A tamponu DOLU, bekliyor
+[    2.174] C5, B kilidini aldi
+[    2.174] C5, B tamponundan 270 tuketti (3/5)
+[    2.174] C5, B kilidini birakti
+[    2.174] C1, A kilidini aldi
+[    2.174] P3, B kilidini aldi
+[    2.174] P3, 296 uretti -> B (4/5)
+[    2.174] P3, B kilidini birakti
+[    2.184] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    2.184] C5, B kilidini aldi
+[    2.184] C5, B tamponundan 40 tuketti (3/5)
+[    2.184] C5, B kilidini birakti
+[    2.184] P3, B kilidini aldi
+[    2.184] P3, 841 uretti -> B (4/5)
+[    2.184] P3, B kilidini birakti
+[    2.184] C1, B kilidini bekliyor (kilit sahibi: -)
+[    2.184] C1, B kilidini aldi
+[    2.184] C1, A tamponundan 309 tuketti, 618 uretti -> B (5/5)
+[    2.184] C1, B kilidini birakti
+[    2.184] C1, A kilidini birakti
+[    2.184] P2, A tamponu DOLU, bekliyor
+[    2.185] C1, B tamponu DOLU, bekliyor
+[    2.185] C4, A kilidini aldi
+[    2.185] C4, A tamponundan 792 tuketti (3/5)
+[    2.185] C4, A kilidini birakti
+[    2.185] P1, A kilidini aldi
+[    2.185] P1, 73 uretti -> A (4/5)
+[    2.185] P1, A kilidini birakti
+[    2.185] C2, B kilidini aldi
+[    2.195] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.195] P3, B tamponu DOLU, bekliyor
+[    2.195] C2, A kilidini aldi
+[    2.195] C2, B tamponundan 944 tuketti, 888 uretti -> A (5/5)
+[    2.195] C2, A kilidini birakti
+[    2.195] C2, B kilidini birakti
+[    2.195] P1, A tamponu DOLU, bekliyor
+[    2.195] C4, A kilidini aldi
+[    2.195] C4, A tamponundan 112 tuketti (4/5)
+[    2.195] C4, A kilidini birakti
+[    2.195] C2, B kilidini aldi
+[    2.195] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    2.205] C4, A kilidini aldi
+[    2.205] C4, A tamponundan 162 tuketti (3/5)
+[    2.205] C4, A kilidini birakti
+[    2.205] C2, A kilidini aldi
+[    2.205] C2, B tamponundan 264 tuketti, 528 uretti -> A (4/5)
+[    2.205] C2, A kilidini birakti
+[    2.205] C2, B kilidini birakti
+[    2.205] C2, B kilidini aldi
+[    2.205] C1, A kilidini aldi
+[    2.215] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    2.215] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.215] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    2.305] *** KILITLENME TESPIT EDILDI (#22) ***
+            Dongusel bekleme (wait-for): C2 -> C1 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.315] C2, A kilidini beklemekten vazgecti (kurban)
+[    2.315] C2, B kilidini birakti
+[    2.315] C2, islemi geri aldi, tekrar deneyecek
+[    2.315] C1, B kilidini aldi
+[    2.315] C1, A tamponundan 661 tuketti, 322 uretti -> B (4/5)
+[    2.315] C1, B kilidini birakti
+[    2.315] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.315] C1, A kilidini birakti
+[    2.315] C1, B tamponu DOLU, bekliyor
+[    2.315] C4, A kilidini aldi
+[    2.315] P1, A kilidini bekliyor (kilit sahibi: C4)
+[    2.315] C4, A tamponundan 73 tuketti (2/5)
+[    2.315] C4, A kilidini birakti
+[    2.315] C5, B kilidini aldi
+[    2.315] C5, B tamponundan 296 tuketti (3/5)
+[    2.315] C5, B kilidini birakti
+[    2.315] P2, A kilidini aldi
+[    2.315] P2, 964 uretti -> A (3/5)
+[    2.315] P2, A kilidini birakti
+[    2.315] C3, A kilidini aldi
+[    2.315] P4, B kilidini aldi
+[    2.315] P4, 817 uretti -> B (4/5)
+[    2.315] P4, B kilidini birakti
+[    2.325] C2, B kilidini aldi
+[    2.325] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    2.325] P2, A tamponu DOLU, bekliyor
+[    2.325] P4, B tamponu DOLU, bekliyor
+[    2.326] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.326] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    2.335] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    2.405] *** KILITLENME TESPIT EDILDI (#23) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.426] C3, B kilidini beklemekten vazgecti (kurban)
+[    2.426] C3, A kilidini birakti
+[    2.426] C3, islemi geri aldi, tekrar deneyecek
+[    2.426] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    2.426] C2, A kilidini aldi
+[    2.426] C2, B tamponundan 841 tuketti, 682 uretti -> A (4/5)
+[    2.426] C2, A kilidini birakti
+[    2.426] C2, B kilidini birakti
+[    2.426] P1, A kilidini aldi
+[    2.426] P1, 227 uretti -> A (5/5)
+[    2.426] P1, A kilidini birakti
+[    2.426] P3, B kilidini aldi
+[    2.426] P3, 436 uretti -> B (4/5)
+[    2.426] P3, B kilidini birakti
+[    2.426] C2, A tamponu DOLU, bekliyor
+[    2.426] C1, A kilidini aldi
+[    2.426] C5, B kilidini aldi
+[    2.426] C5, B tamponundan 618 tuketti (3/5)
+[    2.426] C5, B kilidini birakti
+[    2.426] P4, B kilidini aldi
+[    2.426] P4, 705 uretti -> B (4/5)
+[    2.426] P4, B kilidini birakti
+[    2.435] C3, B tamponu DOLU, bekliyor
+[    2.436] P1, A tamponu DOLU, bekliyor
+[    2.436] C1, B kilidini aldi
+[    2.436] C1, A tamponundan 888 tuketti, 776 uretti -> B (5/5)
+[    2.436] C1, B kilidini birakti
+[    2.436] C1, A kilidini birakti
+[    2.436] C1, B tamponu DOLU, bekliyor
+[    2.436] C4, A kilidini aldi
+[    2.436] C4, A tamponundan 528 tuketti (3/5)
+[    2.436] C4, A kilidini birakti
+[    2.436] C2, B kilidini aldi
+[    2.436] P2, A kilidini aldi
+[    2.436] P2, 926 uretti -> A (4/5)
+[    2.436] P2, A kilidini birakti
+[    2.436] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.436] P3, B tamponu DOLU, bekliyor
+[    2.436] P4, B tamponu DOLU, bekliyor
+[    2.446] C4, A kilidini aldi
+[    2.446] C4, A tamponundan 964 tuketti (3/5)
+[    2.446] C4, A kilidini birakti
+[    2.446] C2, A kilidini aldi
+[    2.446] C2, B tamponundan 322 tuketti, 644 uretti -> A (4/5)
+[    2.446] P1, A kilidini bekliyor (kilit sahibi: C2)
+[    2.446] P2, A tamponu DOLU, bekliyor
+[    2.446] C2, A kilidini birakti
+[    2.446] P1, A kilidini aldi
+[    2.446] C2, B kilidini birakti
+[    2.446] P1, 988 uretti -> A (5/5)
+[    2.446] P1, A kilidini birakti
+[    2.446] C2, A tamponu DOLU, bekliyor
+[    2.446] C5, B kilidini aldi
+[    2.446] C5, B tamponundan 817 tuketti (3/5)
+[    2.446] C5, B kilidini birakti
+[    2.446] C3, A kilidini aldi
+[    2.446] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    2.456] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    2.457] P1, A tamponu DOLU, bekliyor
+[    2.457] C3, B kilidini aldi
+[    2.457] C3, A tamponundan 682 tuketti, 364 uretti -> B (4/5)
+[    2.457] C3, B kilidini birakti
+[    2.457] C3, A kilidini birakti
+[    2.457] C3, B tamponu DOLU, bekliyor
+[    2.457] C1, A kilidini aldi
+[    2.457] C5, B kilidini aldi
+[    2.457] C5, B tamponundan 436 tuketti (3/5)
+[    2.457] C5, B kilidini birakti
+[    2.457] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.457] P3, B kilidini aldi
+[    2.457] P3, 351 uretti -> B (4/5)
+[    2.457] P3, B kilidini birakti
+[    2.467] C5, B kilidini aldi
+[    2.467] C5, B tamponundan 705 tuketti (3/5)
+[    2.467] C5, B kilidini birakti
+[    2.467] C1, B kilidini aldi
+[    2.467] C1, A tamponundan 227 tuketti, 454 uretti -> B (4/5)
+[    2.467] C1, B kilidini birakti
+[    2.467] C1, A kilidini birakti
+[    2.467] C1, A kilidini aldi
+[    2.467] P3, B tamponu DOLU, bekliyor
+[    2.467] C2, B kilidini aldi
+[    2.477] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.477] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    2.477] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.505] *** KILITLENME TESPIT EDILDI (#24) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.527] C1, B kilidini beklemekten vazgecti (kurban)
+[    2.527] C1, A kilidini birakti
+[    2.527] C1, islemi geri aldi, tekrar deneyecek
+[    2.527] C4, A kilidini aldi
+[    2.527] C4, A tamponundan 926 tuketti (2/5)
+[    2.527] C4, A kilidini birakti
+[    2.527] C3, A kilidini aldi
+[    2.527] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    2.536] C1, B tamponu DOLU, bekliyor
+[    2.537] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    2.537] C4, A tamponu BOS, bekliyor
+[    2.606] *** KILITLENME TESPIT EDILDI (#25) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.637] C3, B kilidini beklemekten vazgecti (kurban)
+[    2.637] C3, A kilidini birakti
+[    2.637] C3, islemi geri aldi, tekrar deneyecek
+[    2.637] C4, A kilidini aldi
+[    2.637] C4, A tamponundan 644 tuketti (1/5)
+[    2.637] C4, A kilidini birakti
+[    2.637] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    2.638] C2, A kilidini aldi
+[    2.638] C2, B tamponundan 776 tuketti, 552 uretti -> A (2/5)
+[    2.638] C2, A kilidini birakti
+[    2.638] C2, B kilidini birakti
+[    2.638] C2, B kilidini aldi
+[    2.638] P1, A kilidini aldi
+[    2.638] P1, 276 uretti -> A (3/5)
+[    2.638] P1, A kilidini birakti
+[    2.638] C1, A kilidini aldi
+[    2.645] C3, B tamponu DOLU, bekliyor
+[    2.648] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    2.648] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.648] P1, A tamponu DOLU, bekliyor
+[    2.648] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    2.706] *** KILITLENME TESPIT EDILDI (#26) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.748] C2, A kilidini beklemekten vazgecti (kurban)
+[    2.748] C2, B kilidini birakti
+[    2.748] C2, islemi geri aldi, tekrar deneyecek
+[    2.748] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    2.748] C1, B kilidini aldi
+[    2.748] C1, A tamponundan 988 tuketti, 976 uretti -> B (4/5)
+[    2.748] C1, B kilidini birakti
+[    2.748] C1, A kilidini birakti
+[    2.748] C1, A tamponu BOS, bekliyor
+[    2.748] C5, B kilidini aldi
+[    2.748] C5, B tamponundan 364 tuketti (3/5)
+[    2.748] C5, B kilidini birakti
+[    2.748] P2, A kilidini aldi
+[    2.748] P2, 957 uretti -> A (3/5)
+[    2.748] P2, A kilidini birakti
+[    2.748] P1, A kilidini aldi
+[    2.748] P1, 876 uretti -> A (4/5)
+[    2.748] C1, B tamponu DOLU, bekliyor
+[    2.748] P4, B kilidini aldi
+[    2.748] P4, 126 uretti -> B (4/5)
+[    2.748] P4, B kilidini birakti
+[    2.748] P1, A kilidini birakti
+[    2.748] P3, B kilidini aldi
+[    2.748] P3, 529 uretti -> B (5/5)
+[    2.748] P3, B kilidini birakti
+[    2.748] C4, A kilidini aldi
+[    2.748] C4, A tamponundan 552 tuketti (3/5)
+[    2.748] C4, A kilidini birakti
+[    2.751] C2, B kilidini aldi
+[    2.758] P2, A kilidini aldi
+[    2.758] P2, 306 uretti -> A (4/5)
+[    2.758] P2, A kilidini birakti
+[    2.758] C4, A kilidini aldi
+[    2.758] C4, A tamponundan 276 tuketti (3/5)
+[    2.758] C4, A kilidini birakti
+[    2.758] P3, B tamponu DOLU, bekliyor
+[    2.758] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.758] P1, A kilidini aldi
+[    2.758] P1, 20 uretti -> A (4/5)
+[    2.758] P1, A kilidini birakti
+[    2.758] P4, B tamponu DOLU, bekliyor
+[    2.761] C2, A kilidini aldi
+[    2.761] C2, B tamponundan 351 tuketti, 702 uretti -> A (5/5)
+[    2.761] C2, A kilidini birakti
+[    2.761] C2, B kilidini birakti
+[    2.761] C2, A tamponu DOLU, bekliyor
+[    2.761] C5, B kilidini aldi
+[    2.761] C5, B tamponundan 454 tuketti (3/5)
+[    2.761] C5, B kilidini birakti
+[    2.761] C3, A kilidini aldi
+[    2.761] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    2.768] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    2.768] P2, A tamponu DOLU, bekliyor
+[    2.768] P1, A tamponu DOLU, bekliyor
+[    2.771] C5, B kilidini aldi
+[    2.771] C5, B tamponundan 976 tuketti (2/5)
+[    2.771] C5, B kilidini birakti
+[    2.771] C3, B kilidini aldi
+[    2.771] C3, A tamponundan 957 tuketti, 914 uretti -> B (3/5)
+[    2.771] C3, B kilidini birakti
+[    2.771] C3, A kilidini birakti
+[    2.771] P3, B kilidini aldi
+[    2.771] P3, 702 uretti -> B (4/5)
+[    2.771] P3, B kilidini birakti
+[    2.771] C3, B tamponu DOLU, bekliyor
+[    2.771] C2, B kilidini aldi
+[    2.771] C1, A kilidini aldi
+[    2.781] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.781] P3, B tamponu DOLU, bekliyor
+[    2.781] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    2.781] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.806] *** KILITLENME TESPIT EDILDI (#27) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.832] C1, B kilidini beklemekten vazgecti (kurban)
+[    2.832] C1, A kilidini birakti
+[    2.832] C2, A kilidini aldi
+[    2.832] C2, B tamponundan 126 tuketti, 252 uretti -> A (5/5)
+[    2.832] C2, A kilidini birakti
+[    2.832] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    2.832] C1, islemi geri aldi, tekrar deneyecek
+[    2.832] C2, B kilidini birakti
+[    2.832] C5, B kilidini aldi
+[    2.832] C5, B tamponundan 529 tuketti (2/5)
+[    2.832] C5, B kilidini birakti
+[    2.832] C2, A tamponu DOLU, bekliyor
+[    2.832] C3, A kilidini aldi
+[    2.832] P3, B kilidini bekliyor (kilit sahibi: P4)
+[    2.832] P4, B kilidini aldi
+[    2.832] P4, 969 uretti -> B (3/5)
+[    2.832] P4, B kilidini birakti
+[    2.832] P3, B kilidini aldi
+[    2.832] P3, 31 uretti -> B (4/5)
+[    2.832] P3, B kilidini birakti
+[    2.842] P3, B tamponu DOLU, bekliyor
+[    2.842] C5, B kilidini aldi
+[    2.842] C5, B tamponundan 914 tuketti (3/5)
+[    2.842] C5, B kilidini birakti
+[    2.842] P4, B tamponu DOLU, bekliyor
+[    2.842] P4, B kilidini aldi
+[    2.842] P4, 763 uretti -> B (4/5)
+[    2.842] P4, B kilidini birakti
+[    2.842] C3, B kilidini aldi
+[    2.842] C3, A tamponundan 876 tuketti, 752 uretti -> B (5/5)
+[    2.842] C3, B kilidini birakti
+[    2.842] C3, A kilidini birakti
+[    2.842] C4, A kilidini aldi
+[    2.842] C4, A tamponundan 306 tuketti (3/5)
+[    2.842] C4, A kilidini birakti
+[    2.842] C3, B tamponu DOLU, bekliyor
+[    2.842] P2, A kilidini aldi
+[    2.842] P2, 450 uretti -> A (4/5)
+[    2.842] P2, A kilidini birakti
+[    2.842] P1, A kilidini aldi
+[    2.842] P1, 583 uretti -> A (5/5)
+[    2.842] P1, A kilidini birakti
+[    2.843] C1, B tamponu DOLU, bekliyor
+[    2.852] P4, B tamponu DOLU, bekliyor
+[    2.852] C5, B kilidini aldi
+[    2.852] C5, B tamponundan 702 tuketti (4/5)
+[    2.852] C5, B kilidini birakti
+[    2.852] P3, B kilidini aldi
+[    2.852] C4, A kilidini aldi
+[    2.852] P3, 600 uretti -> B (5/5)
+[    2.852] P1, A tamponu DOLU, bekliyor
+[    2.852] P3, B kilidini birakti
+[    2.852] P2, A tamponu DOLU, bekliyor
+[    2.852] C4, A tamponundan 20 tuketti (4/5)
+[    2.852] C4, A kilidini birakti
+[    2.852] C2, B kilidini aldi
+[    2.862] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.862] C2, A kilidini aldi
+[    2.862] C2, B tamponundan 969 tuketti, 938 uretti -> A (5/5)
+[    2.862] C2, A kilidini birakti
+[    2.862] C2, B kilidini birakti
+[    2.862] P3, B tamponu DOLU, bekliyor
+[    2.862] C4, A kilidini aldi
+[    2.862] C4, A tamponundan 702 tuketti (4/5)
+[    2.862] C4, A kilidini birakti
+[    2.862] C2, B kilidini aldi
+[    2.862] C3, A kilidini aldi
+[    2.872] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    2.872] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    2.872] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    2.906] *** KILITLENME TESPIT EDILDI (#28) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.922] C3, B kilidini beklemekten vazgecti (kurban)
+[    2.922] C3, A kilidini birakti
+[    2.922] C4, A kilidini aldi
+[    2.922] C4, A tamponundan 252 tuketti (3/5)
+[    2.922] C4, A kilidini birakti
+[    2.922] C3, islemi geri aldi, tekrar deneyecek
+[    2.922] C2, A kilidini aldi
+[    2.922] C2, B tamponundan 31 tuketti, 62 uretti -> A (4/5)
+[    2.922] C2, A kilidini birakti
+[    2.922] C2, B kilidini birakti
+[    2.922] C1, A kilidini aldi
+[    2.922] C5, B kilidini aldi
+[    2.922] C5, B tamponundan 763 tuketti (2/5)
+[    2.922] C5, B kilidini birakti
+[    2.922] C2, A tamponu DOLU, bekliyor
+[    2.922] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    2.922] P4, B kilidini aldi
+[    2.922] P4, 115 uretti -> B (3/5)
+[    2.922] P4, B kilidini birakti
+[    2.922] P3, B kilidini bekliyor (kilit sahibi: -)
+[    2.922] P3, B kilidini aldi
+[    2.922] P3, 642 uretti -> B (4/5)
+[    2.922] P3, B kilidini birakti
+[    2.932] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    2.932] P4, B tamponu DOLU, bekliyor
+[    2.932] C5, B kilidini aldi
+[    2.933] C5, B tamponundan 752 tuketti (3/5)
+[    2.933] C5, B kilidini birakti
+[    2.933] C1, B kilidini bekliyor (kilit sahibi: C5)
+[    2.933] C1, B kilidini aldi
+[    2.933] C1, A tamponundan 450 tuketti, 900 uretti -> B (4/5)
+[    2.933] C1, B kilidini birakti
+[    2.933] C1, A kilidini birakti
+[    2.933] C1, B tamponu DOLU, bekliyor
+[    2.933] P4, B kilidini aldi
+[    2.933] P2, A kilidini aldi
+[    2.933] P2, 543 uretti -> A (4/5)
+[    2.933] P2, A kilidini birakti
+[    2.933] P4, 180 uretti -> B (5/5)
+[    2.933] P1, A kilidini aldi
+[    2.933] P1, 870 uretti -> A (5/5)
+[    2.933] P1, A kilidini birakti
+[    2.933] C4, A kilidini aldi
+[    2.933] P4, B kilidini birakti
+[    2.933] C4, A tamponundan 583 tuketti (4/5)
+[    2.933] C4, A kilidini birakti
+[    2.932] P3, B tamponu DOLU, bekliyor
+[    2.933] C2, B kilidini aldi
+[    2.933] C3, B tamponu DOLU, bekliyor
+[    2.943] P1, A tamponu DOLU, bekliyor
+[    2.943] C2, A kilidini aldi
+[    2.943] C2, B tamponundan 600 tuketti, 200 uretti -> A (5/5)
+[    2.943] C2, A kilidini birakti
+[    2.943] C2, B kilidini birakti
+[    2.943] C2, A tamponu DOLU, bekliyor
+[    2.943] C1, A kilidini aldi
+[    2.943] C5, B kilidini aldi
+[    2.943] C5, B tamponundan 115 tuketti (3/5)
+[    2.943] P2, A tamponu DOLU, bekliyor
+[    2.943] C5, B kilidini birakti
+[    2.943] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    2.943] P3, B kilidini aldi
+[    2.943] P3, 843 uretti -> B (4/5)
+[    2.943] P3, B kilidini birakti
+[    2.943] P4, B tamponu DOLU, bekliyor
+[    2.953] P3, B tamponu DOLU, bekliyor
+[    2.953] C1, B kilidini aldi
+[    2.953] C1, A tamponundan 938 tuketti, 876 uretti -> B (5/5)
+[    2.953] C1, B kilidini birakti
+[    2.953] C1, A kilidini birakti
+[    2.953] C1, B tamponu DOLU, bekliyor
+[    2.953] P1, A kilidini aldi
+[    2.953] P1, 81 uretti -> A (5/5)
+[    2.953] P1, A kilidini birakti
+[    2.953] C5, B kilidini aldi
+[    2.953] C5, B tamponundan 642 tuketti (4/5)
+[    2.953] C5, B kilidini birakti
+[    2.953] C3, A kilidini aldi
+[    2.963] C5, B kilidini aldi
+[    2.963] C5, B tamponundan 900 tuketti (3/5)
+[    2.963] C5, B kilidini birakti
+[    2.963] C3, B kilidini aldi
+[    2.963] C3, A tamponundan 62 tuketti, 124 uretti -> B (4/5)
+[    2.963] C3, B kilidini birakti
+[    2.963] C3, A kilidini birakti
+[    2.963] C3, A kilidini aldi
+[    2.963] C2, B kilidini aldi
+[    2.963] P1, A tamponu DOLU, bekliyor
+[    2.973] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    2.973] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    2.973] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.006] *** KILITLENME TESPIT EDILDI (#29) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.023] C2, A kilidini beklemekten vazgecti (kurban)
+[    3.023] C2, B kilidini birakti
+[    3.023] C3, B kilidini aldi
+[    3.023] C3, A tamponundan 543 tuketti, 86 uretti -> B (5/5)
+[    3.023] C3, B kilidini birakti
+[    3.023] C2, islemi geri aldi, tekrar deneyecek
+[    3.023] C3, A kilidini birakti
+[    3.023] P2, A kilidini aldi
+[    3.023] C5, B kilidini aldi
+[    3.023] C3, B tamponu DOLU, bekliyor
+[    3.023] P1, A kilidini bekliyor (kilit sahibi: P2)
+[    3.023] C5, B tamponundan 180 tuketti (4/5)
+[    3.023] C5, B kilidini birakti
+[    3.023] P2, 877 uretti -> A (4/5)
+[    3.023] P2, A kilidini birakti
+[    3.023] C4, A kilidini aldi
+[    3.023] C4, A tamponundan 870 tuketti (3/5)
+[    3.023] C4, A kilidini birakti
+[    3.023] C1, A kilidini aldi
+[    3.033] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.033] C1, B kilidini aldi
+[    3.033] C1, A tamponundan 200 tuketti, 400 uretti -> B (5/5)
+[    3.033] C1, B kilidini birakti
+[    3.033] C1, A kilidini birakti
+[    3.033] C5, B kilidini aldi
+[    3.033] C5, B tamponundan 843 tuketti (4/5)
+[    3.033] C5, B kilidini birakti
+[    3.033] C1, B tamponu DOLU, bekliyor
+[    3.034] C1, A kilidini bekliyor (kilit sahibi: P1)
+[    3.033] P1, A kilidini aldi
+[    3.034] P1, 288 uretti -> A (3/5)
+[    3.034] P1, A kilidini birakti
+[    3.033] C4, A tamponu BOS, bekliyor
+[    3.034] C4, A kilidini aldi
+[    3.034] C4, A tamponundan 81 tuketti (2/5)
+[    3.034] C4, A kilidini birakti
+[    3.034] P2, A kilidini aldi
+[    3.034] P2, 789 uretti -> A (3/5)
+[    3.034] P2, A kilidini birakti
+[    3.034] C1, A kilidini aldi
+[    3.034] C2, B kilidini aldi
+[    3.044] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.044] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    3.044] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    3.044] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    3.044] P2, A tamponu DOLU, bekliyor
+[    3.044] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.106] *** KILITLENME TESPIT EDILDI (#30) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.144] C1, B kilidini beklemekten vazgecti (kurban)
+[    3.144] C1, A kilidini birakti
+[    3.144] C1, islemi geri aldi, tekrar deneyecek
+[    3.144] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.144] P1, A kilidini aldi
+[    3.144] P1, 297 uretti -> A (4/5)
+[    3.144] P1, A kilidini birakti
+[    3.144] C2, A kilidini aldi
+[    3.144] C2, B tamponundan 876 tuketti, 752 uretti -> A (5/5)
+[    3.144] C2, A kilidini birakti
+[    3.144] C2, B kilidini birakti
+[    3.144] C4, A kilidini aldi
+[    3.144] C4, A tamponundan 877 tuketti (4/5)
+[    3.144] C4, A kilidini birakti
+[    3.144] C5, B kilidini aldi
+[    3.144] C5, B tamponundan 124 tuketti (2/5)
+[    3.144] P2, A kilidini aldi
+[    3.144] C2, A tamponu DOLU, bekliyor
+[    3.144] P2, 778 uretti -> A (5/5)
+[    3.144] C3, A kilidini bekliyor (kilit sahibi: P2)
+[    3.144] C5, B kilidini birakti
+[    3.144] P2, A kilidini birakti
+[    3.144] P4, B kilidini aldi
+[    3.144] P4, 446 uretti -> B (3/5)
+[    3.144] P4, B kilidini birakti
+[    3.144] C3, A kilidini aldi
+[    3.144] P3, B kilidini aldi
+[    3.144] P3, 285 uretti -> B (4/5)
+[    3.144] P3, B kilidini birakti
+[    3.145] C1, B tamponu DOLU, bekliyor
+[    3.154] P1, A tamponu DOLU, bekliyor
+[    3.154] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    3.154] P2, A tamponu DOLU, bekliyor
+[    3.154] P4, B tamponu DOLU, bekliyor
+[    3.154] P3, B tamponu DOLU, bekliyor
+[    3.154] C5, B kilidini aldi
+[    3.154] C5, B tamponundan 86 tuketti (3/5)
+[    3.154] C5, B kilidini birakti
+[    3.154] C3, B kilidini aldi
+[    3.154] C3, A tamponundan 288 tuketti, 576 uretti -> B (4/5)
+[    3.154] C3, B kilidini birakti
+[    3.154] C3, A kilidini birakti
+[    3.154] C1, A kilidini aldi
+[    3.154] C3, B tamponu DOLU, bekliyor
+[    3.154] C2, B kilidini aldi
+[    3.164] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.165] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    3.165] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.207] *** KILITLENME TESPIT EDILDI (#31) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.215] C2, A kilidini beklemekten vazgecti (kurban)
+[    3.215] C2, B kilidini birakti
+[    3.215] C5, B kilidini aldi
+[    3.215] C5, B tamponundan 400 tuketti (3/5)
+[    3.215] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    3.215] C2, islemi geri aldi, tekrar deneyecek
+[    3.215] C5, B kilidini birakti
+[    3.215] C1, B kilidini aldi
+[    3.215] C1, A tamponundan 789 tuketti, 578 uretti -> B (4/5)
+[    3.215] C1, B kilidini birakti
+[    3.215] C1, A kilidini birakti
+[    3.215] C1, A kilidini aldi
+[    3.215] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.221] C2, A tamponu DOLU, bekliyor
+[    3.225] C5, B kilidini aldi
+[    3.225] C5, B tamponundan 446 tuketti (3/5)
+[    3.225] C5, B kilidini birakti
+[    3.225] C1, B kilidini aldi
+[    3.225] C1, A tamponundan 297 tuketti, 594 uretti -> B (4/5)
+[    3.225] C1, B kilidini birakti
+[    3.225] C1, A kilidini birakti
+[    3.225] C1, A tamponu BOS, bekliyor
+[    3.225] C2, B kilidini aldi
+[    3.225] P1, A kilidini aldi
+[    3.225] P1, 933 uretti -> A (3/5)
+[    3.225] P1, A kilidini birakti
+[    3.225] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.225] C4, A kilidini aldi
+[    3.225] C4, A tamponundan 752 tuketti (2/5)
+[    3.225] C4, A kilidini birakti
+[    3.225] C1, B tamponu DOLU, bekliyor
+[    3.225] P2, A kilidini aldi
+[    3.225] P2, 676 uretti -> A (3/5)
+[    3.225] P2, A kilidini birakti
+[    3.235] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.235] C2, A kilidini aldi
+[    3.235] C2, B tamponundan 285 tuketti, 570 uretti -> A (4/5)
+[    3.235] C2, A kilidini birakti
+[    3.235] C2, B kilidini birakti
+[    3.235] C2, B kilidini aldi
+[    3.235] C3, A kilidini aldi
+[    3.235] P1, A tamponu DOLU, bekliyor
+[    3.235] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    3.235] P2, A tamponu DOLU, bekliyor
+[    3.245] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.245] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.307] *** KILITLENME TESPIT EDILDI (#32) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.345] C3, B kilidini beklemekten vazgecti (kurban)
+[    3.345] C3, A kilidini birakti
+[    3.345] C3, islemi geri aldi, tekrar deneyecek
+[    3.345] C4, A kilidini aldi
+[    3.345] C4, A tamponundan 778 tuketti (3/5)
+[    3.345] C4, A kilidini birakti
+[    3.345] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    3.345] P1, A kilidini aldi
+[    3.345] P1, 48 uretti -> A (4/5)
+[    3.345] P1, A kilidini birakti
+[    3.345] C2, A kilidini aldi
+[    3.345] C2, B tamponundan 576 tuketti, 152 uretti -> A (5/5)
+[    3.345] C2, A kilidini birakti
+[    3.345] C2, B kilidini birakti
+[    3.345] C2, A tamponu DOLU, bekliyor
+[    3.346] P3, B kilidini aldi
+[    3.346] P3, 474 uretti -> B (3/5)
+[    3.346] P3, B kilidini birakti
+[    3.346] C1, A kilidini aldi
+[    3.346] C5, B kilidini aldi
+[    3.346] C5, B tamponundan 578 tuketti (2/5)
+[    3.346] C5, B kilidini birakti
+[    3.346] P4, B kilidini aldi
+[    3.346] P4, 637 uretti -> B (3/5)
+[    3.346] P4, B kilidini birakti
+[    3.347] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    3.356] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    3.356] P1, A tamponu DOLU, bekliyor
+[    3.356] P3, B tamponu DOLU, bekliyor
+[    3.356] P4, B tamponu DOLU, bekliyor
+[    3.356] C1, B kilidini aldi
+[    3.356] C1, A tamponundan 933 tuketti, 866 uretti -> B (4/5)
+[    3.356] C1, B kilidini birakti
+[    3.356] C1, A kilidini birakti
+[    3.356] C5, B kilidini bekliyor (kilit sahibi: C1)
+[    3.356] C5, B kilidini aldi
+[    3.356] C5, B tamponundan 594 tuketti (3/5)
+[    3.356] C5, B kilidini birakti
+[    3.356] C3, A kilidini aldi
+[    3.356] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    3.356] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.366] C3, B kilidini aldi
+[    3.366] C3, A tamponundan 676 tuketti, 352 uretti -> B (4/5)
+[    3.366] C3, B kilidini birakti
+[    3.366] C3, A kilidini birakti
+[    3.366] C5, B kilidini aldi
+[    3.366] C5, B tamponundan 474 tuketti (3/5)
+[    3.366] C5, B kilidini birakti
+[    3.366] C4, A kilidini aldi
+[    3.366] C4, A tamponundan 570 tuketti (2/5)
+[    3.366] C4, A kilidini birakti
+[    3.366] C3, B tamponu DOLU, bekliyor
+[    3.366] C3, A kilidini aldi
+[    3.366] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    3.366] C2, B kilidini aldi
+[    3.376] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.376] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.376] C4, A tamponu BOS, bekliyor
+[    3.376] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.407] *** KILITLENME TESPIT EDILDI (#33) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.426] C3, B kilidini beklemekten vazgecti (kurban)
+[    3.426] C3, A kilidini birakti
+[    3.426] C1, A kilidini aldi
+[    3.426] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.426] C3, islemi geri aldi, tekrar deneyecek
+[    3.426] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    3.436] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    3.437] C3, A tamponu BOS, bekliyor
+[    3.507] *** KILITLENME TESPIT EDILDI (#34) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.536] C1, B kilidini beklemekten vazgecti (kurban)
+[    3.536] C1, A kilidini birakti
+[    3.536] C1, islemi geri aldi, tekrar deneyecek
+[    3.537] P2, A kilidini aldi
+[    3.537] P2, 335 uretti -> A (3/5)
+[    3.537] P2, A kilidini birakti
+[    3.537] C3, A kilidini bekliyor (kilit sahibi: P2)
+[    3.537] P1, A kilidini aldi
+[    3.537] P1, 125 uretti -> A (4/5)
+[    3.537] P1, A kilidini birakti
+[    3.537] C2, A kilidini aldi
+[    3.537] C2, B tamponundan 637 tuketti, 274 uretti -> A (5/5)
+[    3.537] C2, A kilidini birakti
+[    3.537] C2, B kilidini birakti
+[    3.537] C4, A kilidini aldi
+[    3.537] C4, A tamponundan 48 tuketti (4/5)
+[    3.537] C4, A kilidini birakti
+[    3.537] C2, A tamponu DOLU, bekliyor
+[    3.537] P4, B kilidini aldi
+[    3.537] P4, 174 uretti -> B (3/5)
+[    3.537] P4, B kilidini birakti
+[    3.537] C5, B kilidini aldi
+[    3.537] C5, B tamponundan 866 tuketti (2/5)
+[    3.537] C2, B kilidini bekliyor (kilit sahibi: C5)
+[    3.537] C5, B kilidini birakti
+[    3.537] C3, A kilidini aldi
+[    3.537] P3, B kilidini aldi
+[    3.537] P3, 136 uretti -> B (3/5)
+[    3.537] P3, B kilidini birakti
+[    3.537] C2, B kilidini aldi
+[    3.542] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    3.547] P2, A tamponu DOLU, bekliyor
+[    3.547] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    3.547] P4, B tamponu DOLU, bekliyor
+[    3.547] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.547] P3, B tamponu DOLU, bekliyor
+[    3.547] P1, A tamponu DOLU, bekliyor
+[    3.547] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.547] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.607] *** KILITLENME TESPIT EDILDI (#35) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.647] C3, B kilidini beklemekten vazgecti (kurban)
+[    3.647] C3, A kilidini birakti
+[    3.647] C3, islemi geri aldi, tekrar deneyecek
+[    3.647] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.647] C4, A kilidini aldi
+[    3.647] C4, A tamponundan 152 tuketti (3/5)
+[    3.647] C4, A kilidini birakti
+[    3.647] P1, A kilidini aldi
+[    3.647] P1, 425 uretti -> A (4/5)
+[    3.647] P1, A kilidini birakti
+[    3.647] C2, A kilidini aldi
+[    3.647] C2, B tamponundan 352 tuketti, 704 uretti -> A (5/5)
+[    3.647] C2, A kilidini birakti
+[    3.647] C2, B kilidini birakti
+[    3.647] C1, A kilidini aldi
+[    3.647] C2, A tamponu DOLU, bekliyor
+[    3.647] P4, B kilidini aldi
+[    3.647] P4, 789 uretti -> B (3/5)
+[    3.647] P4, B kilidini birakti
+[    3.647] C5, B kilidini aldi
+[    3.647] C5, B tamponundan 174 tuketti (2/5)
+[    3.647] C5, B kilidini birakti
+[    3.647] P3, B kilidini aldi
+[    3.647] P3, 549 uretti -> B (3/5)
+[    3.647] P3, B kilidini birakti
+[    3.654] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    3.657] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    3.657] P1, A tamponu DOLU, bekliyor
+[    3.657] C1, B kilidini aldi
+[    3.657] C1, A tamponundan 335 tuketti, 670 uretti -> B (4/5)
+[    3.657] C1, B kilidini birakti
+[    3.657] C1, A kilidini birakti
+[    3.657] P3, B tamponu DOLU, bekliyor
+[    3.657] C5, B kilidini aldi
+[    3.657] C5, B tamponundan 136 tuketti (3/5)
+[    3.657] C5, B kilidini birakti
+[    3.657] C1, B tamponu DOLU, bekliyor
+[    3.657] C1, A kilidini aldi
+[    3.657] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.657] P4, B tamponu DOLU, bekliyor
+[    3.667] C1, B kilidini aldi
+[    3.667] C1, A tamponundan 125 tuketti, 250 uretti -> B (4/5)
+[    3.667] C1, B kilidini birakti
+[    3.667] C1, A kilidini birakti
+[    3.667] C5, B kilidini aldi
+[    3.667] C5, B tamponundan 789 tuketti (3/5)
+[    3.667] C5, B kilidini birakti
+[    3.667] C1, A kilidini aldi
+[    3.667] C2, B kilidini aldi
+[    3.678] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    3.678] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.678] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.707] *** KILITLENME TESPIT EDILDI (#36) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.728] C2, A kilidini beklemekten vazgecti (kurban)
+[    3.728] C2, B kilidini birakti
+[    3.728] C2, islemi geri aldi, tekrar deneyecek
+[    3.728] C5, B kilidini aldi
+[    3.728] C5, B tamponundan 549 tuketti (2/5)
+[    3.728] C5, B kilidini birakti
+[    3.728] C1, B kilidini aldi
+[    3.728] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    3.728] P4, B kilidini bekliyor (kilit sahibi: C1)
+[    3.728] C1, A tamponundan 274 tuketti, 548 uretti -> B (3/5)
+[    3.728] C1, B kilidini birakti
+[    3.728] C1, A kilidini birakti
+[    3.728] C1, A tamponu BOS, bekliyor
+[    3.728] P4, B kilidini aldi
+[    3.728] P4, 161 uretti -> B (4/5)
+[    3.728] P4, B kilidini birakti
+[    3.728] C3, A kilidini aldi
+[    3.738] C2, B kilidini aldi
+[    3.738] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.738] P4, B tamponu DOLU, bekliyor
+[    3.738] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.748] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    3.807] *** KILITLENME TESPIT EDILDI (#37) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.838] C3, B kilidini beklemekten vazgecti (kurban)
+[    3.838] C3, A kilidini birakti
+[    3.838] C3, islemi geri aldi, tekrar deneyecek
+[    3.838] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    3.838] C2, A kilidini aldi
+[    3.838] C2, B tamponundan 670 tuketti, 340 uretti -> A (3/5)
+[    3.838] C2, A kilidini birakti
+[    3.838] C1, B tamponu DOLU, bekliyor
+[    3.838] C4, A kilidini aldi
+[    3.838] C4, A tamponundan 425 tuketti (2/5)
+[    3.838] C4, A kilidini birakti
+[    3.838] C2, B kilidini birakti
+[    3.838] P2, A kilidini aldi
+[    3.838] P2, 789 uretti -> A (3/5)
+[    3.838] P2, A kilidini birakti
+[    3.838] C2, B kilidini aldi
+[    3.838] P1, A kilidini aldi
+[    3.838] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    3.838] P1, 704 uretti -> A (4/5)
+[    3.838] P1, A kilidini birakti
+[    3.844] C3, B tamponu DOLU, bekliyor
+[    3.848] C4, A kilidini aldi
+[    3.848] C4, A tamponundan 704 tuketti (3/5)
+[    3.848] C4, A kilidini birakti
+[    3.848] P2, A kilidini aldi
+[    3.848] P2, 69 uretti -> A (4/5)
+[    3.848] P2, A kilidini birakti
+[    3.848] C2, A kilidini aldi
+[    3.848] C2, B tamponundan 250 tuketti, 500 uretti -> A (5/5)
+[    3.848] C2, A kilidini birakti
+[    3.848] C2, B kilidini birakti
+[    3.848] P3, B kilidini aldi
+[    3.848] P3, 92 uretti -> B (3/5)
+[    3.848] P3, B kilidini birakti
+[    3.848] P1, A tamponu DOLU, bekliyor
+[    3.848] C2, A tamponu DOLU, bekliyor
+[    3.848] C5, B kilidini aldi
+[    3.848] C5, B tamponundan 548 tuketti (2/5)
+[    3.848] C5, B kilidini birakti
+[    3.848] C1, A kilidini aldi
+[    3.849] P4, B kilidini aldi
+[    3.849] P4, 556 uretti -> B (3/5)
+[    3.849] P4, B kilidini birakti
+[    3.849] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    3.858] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    3.859] P2, A tamponu DOLU, bekliyor
+[    3.859] P3, B tamponu DOLU, bekliyor
+[    3.859] C1, B kilidini aldi
+[    3.859] C1, A tamponundan 340 tuketti, 680 uretti -> B (4/5)
+[    3.859] C1, B kilidini birakti
+[    3.859] C1, A kilidini birakti
+[    3.859] C5, B kilidini bekliyor (kilit sahibi: -)
+[    3.859] C5, B kilidini aldi
+[    3.859] C5, B tamponundan 161 tuketti (3/5)
+[    3.859] C5, B kilidini birakti
+[    3.859] C1, A kilidini aldi
+[    3.859] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    3.859] P4, B tamponu DOLU, bekliyor
+[    3.869] C1, B kilidini aldi
+[    3.869] C5, B kilidini bekliyor (kilit sahibi: C1)
+[    3.869] C1, A tamponundan 789 tuketti, 578 uretti -> B (4/5)
+[    3.869] C1, B kilidini birakti
+[    3.869] C1, A kilidini birakti
+[    3.869] C5, B kilidini aldi
+[    3.869] C5, B tamponundan 92 tuketti (3/5)
+[    3.869] C5, B kilidini birakti
+[    3.869] C1, A kilidini aldi
+[    3.869] C2, B kilidini aldi
+[    3.879] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    3.879] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.879] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    3.908] *** KILITLENME TESPIT EDILDI (#38) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.929] C1, B kilidini beklemekten vazgecti (kurban)
+[    3.929] C1, A kilidini birakti
+[    3.929] C1, islemi geri aldi, tekrar deneyecek
+[    3.929] C2, A kilidini aldi
+[    3.929] C2, B tamponundan 556 tuketti, 112 uretti -> A (4/5)
+[    3.929] C2, A kilidini birakti
+[    3.929] C2, B kilidini birakti
+[    3.929] C2, A tamponu DOLU, bekliyor
+[    3.929] P4, B kilidini aldi
+[    3.929] P3, B kilidini bekliyor (kilit sahibi: P4)
+[    3.929] P4, 123 uretti -> B (3/5)
+[    3.929] P4, B kilidini birakti
+[    3.929] C3, A kilidini aldi
+[    3.929] C5, B kilidini aldi
+[    3.929] C5, B tamponundan 680 tuketti (2/5)
+[    3.929] C5, B kilidini birakti
+[    3.929] P3, B kilidini aldi
+[    3.929] P3, 66 uretti -> B (3/5)
+[    3.929] P3, B kilidini birakti
+[    3.933] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    3.939] C3, B kilidini aldi
+[    3.939] C3, A tamponundan 704 tuketti, 408 uretti -> B (4/5)
+[    3.939] C3, B kilidini birakti
+[    3.939] C3, A kilidini birakti
+[    3.939] C3, B tamponu DOLU, bekliyor
+[    3.939] C4, A kilidini aldi
+[    3.939] C4, A tamponundan 69 tuketti (2/5)
+[    3.939] C4, A kilidini birakti
+[    3.939] P2, A kilidini aldi
+[    3.939] P2, 313 uretti -> A (3/5)
+[    3.939] P2, A kilidini birakti
+[    3.939] P1, A kilidini aldi
+[    3.939] P1, 849 uretti -> A (4/5)
+[    3.939] P1, A kilidini birakti
+[    3.939] C5, B kilidini aldi
+[    3.939] C5, B tamponundan 578 tuketti (3/5)
+[    3.939] C1, A kilidini aldi
+[    3.939] C5, B kilidini birakti
+[    3.939] P3, B kilidini aldi
+[    3.939] P3, 924 uretti -> B (4/5)
+[    3.939] P3, B kilidini birakti
+[    3.939] P4, B tamponu DOLU, bekliyor
+[    3.939] C2, B kilidini aldi
+[    3.949] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    3.950] P1, A tamponu DOLU, bekliyor
+[    3.950] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    3.950] P2, A tamponu DOLU, bekliyor
+[    3.950] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    3.950] P3, B tamponu DOLU, bekliyor
+[    3.950] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.008] *** KILITLENME TESPIT EDILDI (#39) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.050] C2, A kilidini beklemekten vazgecti (kurban)
+[    4.050] C2, B kilidini birakti
+[    4.050] C2, islemi geri aldi, tekrar deneyecek
+[    4.050] C5, B kilidini aldi
+[    4.050] C5, B tamponundan 123 tuketti (3/5)
+[    4.050] C5, B kilidini birakti
+[    4.050] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    4.050] C1, B kilidini aldi
+[    4.050] C1, A tamponundan 500 tuketti, 0 uretti -> B (4/5)
+[    4.050] C1, B kilidini birakti
+[    4.050] C1, A kilidini birakti
+[    4.050] C1, A kilidini aldi
+[    4.050] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.060] C2, A tamponu DOLU, bekliyor
+[    4.060] C5, B kilidini aldi
+[    4.060] C5, B tamponundan 66 tuketti (3/5)
+[    4.060] C5, B kilidini birakti
+[    4.060] C1, B kilidini aldi
+[    4.060] C1, A tamponundan 112 tuketti, 224 uretti -> B (4/5)
+[    4.060] C1, B kilidini birakti
+[    4.060] C1, A kilidini birakti
+[    4.060] C1, A tamponu BOS, bekliyor
+[    4.060] P4, B kilidini aldi
+[    4.060] P4, 972 uretti -> B (5/5)
+[    4.060] P4, B kilidini birakti
+[    4.060] C2, B kilidini bekliyor (kilit sahibi: P4)
+[    4.060] P1, A kilidini aldi
+[    4.060] P1, 409 uretti -> A (3/5)
+[    4.060] P1, A kilidini birakti
+[    4.060] C2, B kilidini aldi
+[    4.060] C4, A kilidini aldi
+[    4.060] C4, A tamponundan 313 tuketti (2/5)
+[    4.060] C4, A kilidini birakti
+[    4.060] C1, B tamponu DOLU, bekliyor
+[    4.060] P2, A kilidini aldi
+[    4.060] P2, 956 uretti -> A (3/5)
+[    4.060] P2, A kilidini birakti
+[    4.070] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.070] C2, A kilidini aldi
+[    4.070] C2, B tamponundan 408 tuketti, 816 uretti -> A (4/5)
+[    4.070] C2, A kilidini birakti
+[    4.070] C2, B kilidini birakti
+[    4.070] C2, B kilidini aldi
+[    4.070] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.070] P1, A tamponu DOLU, bekliyor
+[    4.071] P4, B tamponu DOLU, bekliyor
+[    4.071] C4, A kilidini aldi
+[    4.071] C4, A tamponundan 849 tuketti (3/5)
+[    4.071] C4, A kilidini birakti
+[    4.071] P1, A kilidini aldi
+[    4.071] P1, 936 uretti -> A (4/5)
+[    4.071] P1, A kilidini birakti
+[    4.071] P2, A tamponu DOLU, bekliyor
+[    4.080] C2, A kilidini aldi
+[    4.080] C2, B tamponundan 924 tuketti, 848 uretti -> A (5/5)
+[    4.080] C2, A kilidini birakti
+[    4.080] C2, B kilidini birakti
+[    4.080] C2, A tamponu DOLU, bekliyor
+[    4.080] C3, A kilidini aldi
+[    4.080] C5, B kilidini aldi
+[    4.080] C5, B tamponundan 0 tuketti (2/5)
+[    4.080] C5, B kilidini birakti
+[    4.080] P3, B kilidini aldi
+[    4.080] P3, 983 uretti -> B (3/5)
+[    4.080] P3, B kilidini birakti
+[    4.080] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.081] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.081] P1, A tamponu DOLU, bekliyor
+[    4.090] C3, B kilidini aldi
+[    4.090] C3, A tamponundan 409 tuketti, 818 uretti -> B (4/5)
+[    4.090] C3, B kilidini birakti
+[    4.090] C3, A kilidini birakti
+[    4.090] C3, B tamponu DOLU, bekliyor
+[    4.090] P2, A kilidini aldi
+[    4.090] P2, 690 uretti -> A (5/5)
+[    4.090] P2, A kilidini birakti
+[    4.090] C5, B kilidini aldi
+[    4.090] C5, B tamponundan 224 tuketti (3/5)
+[    4.090] C5, B kilidini birakti
+[    4.090] P3, B kilidini aldi
+[    4.090] P3, 524 uretti -> B (4/5)
+[    4.090] P3, B kilidini birakti
+[    4.091] C1, A kilidini aldi
+[    4.101] P2, A tamponu DOLU, bekliyor
+[    4.101] P3, B tamponu DOLU, bekliyor
+[    4.101] C5, B kilidini aldi
+[    4.101] C5, B tamponundan 972 tuketti (3/5)
+[    4.101] C5, B kilidini birakti
+[    4.101] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    4.101] C1, B kilidini aldi
+[    4.101] C1, A tamponundan 956 tuketti, 912 uretti -> B (4/5)
+[    4.101] C1, B kilidini birakti
+[    4.101] C1, A kilidini birakti
+[    4.101] C4, A kilidini aldi
+[    4.101] C4, A tamponundan 816 tuketti (3/5)
+[    4.101] C4, A kilidini birakti
+[    4.101] C1, B tamponu DOLU, bekliyor
+[    4.101] C2, B kilidini aldi
+[    4.101] C3, A kilidini aldi
+[    4.101] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.111] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.111] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    4.111] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.111] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.208] *** KILITLENME TESPIT EDILDI (#40) ***
+            Dongusel bekleme (wait-for): C3 -> C2 -> C3
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.211] C3, B kilidini beklemekten vazgecti (kurban)
+[    4.211] C3, A kilidini birakti
+[    4.211] C3, islemi geri aldi, tekrar deneyecek
+[    4.211] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    4.211] P1, A kilidini aldi
+[    4.211] P1, 200 uretti -> A (4/5)
+[    4.211] P1, A kilidini birakti
+[    4.211] C2, A kilidini aldi
+[    4.211] C2, B tamponundan 983 tuketti, 966 uretti -> A (5/5)
+[    4.211] C2, A kilidini birakti
+[    4.211] C2, B kilidini birakti
+[    4.211] C2, A tamponu DOLU, bekliyor
+[    4.211] C5, B kilidini aldi
+[    4.211] C5, B tamponundan 818 tuketti (2/5)
+[    4.211] C5, B kilidini birakti
+[    4.211] C4, A kilidini aldi
+[    4.211] C4, A tamponundan 936 tuketti (4/5)
+[    4.211] C4, A kilidini birakti
+[    4.211] P3, B kilidini aldi
+[    4.211] P3, 864 uretti -> B (3/5)
+[    4.211] P3, B kilidini birakti
+[    4.211] P2, A kilidini aldi
+[    4.211] P2, 569 uretti -> A (5/5)
+[    4.211] P2, A kilidini birakti
+[    4.211] P4, B kilidini aldi
+[    4.211] P4, 363 uretti -> B (4/5)
+[    4.211] P4, B kilidini birakti
+[    4.211] C1, A kilidini aldi
+[    4.217] C3, B tamponu DOLU, bekliyor
+[    4.221] C5, B kilidini aldi
+[    4.221] C5, B tamponundan 524 tuketti (3/5)
+[    4.221] C5, B kilidini birakti
+[    4.221] P1, A tamponu DOLU, bekliyor
+[    4.221] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    4.221] P2, A tamponu DOLU, bekliyor
+[    4.221] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    4.221] P4, B tamponu DOLU, bekliyor
+[    4.221] C1, B kilidini aldi
+[    4.221] C1, A tamponundan 848 tuketti, 696 uretti -> B (4/5)
+[    4.221] C1, B kilidini birakti
+[    4.221] C1, A kilidini birakti
+[    4.221] P3, B tamponu DOLU, bekliyor
+[    4.221] C1, B tamponu DOLU, bekliyor
+[    4.221] C3, A kilidini aldi
+[    4.221] C2, B kilidini aldi
+[    4.231] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.231] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    4.231] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.308] *** KILITLENME TESPIT EDILDI (#41) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.332] C2, A kilidini beklemekten vazgecti (kurban)
+[    4.332] C2, B kilidini birakti
+[    4.332] C2, islemi geri aldi, tekrar deneyecek
+[    4.332] C3, B kilidini aldi
+[    4.332] C3, A tamponundan 690 tuketti, 380 uretti -> B (5/5)
+[    4.332] C3, B kilidini birakti
+[    4.332] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.332] C5, B kilidini aldi
+[    4.332] C5, B tamponundan 912 tuketti (4/5)
+[    4.332] C5, B kilidini birakti
+[    4.332] C3, A kilidini birakti
+[    4.332] C3, A kilidini aldi
+[    4.332] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    4.341] C2, A tamponu DOLU, bekliyor
+[    4.342] C5, B kilidini aldi
+[    4.342] C5, B tamponundan 864 tuketti (3/5)
+[    4.342] C5, B kilidini birakti
+[    4.342] P4, B kilidini aldi
+[    4.342] P4, 948 uretti -> B (4/5)
+[    4.342] P4, B kilidini birakti
+[    4.342] C3, B kilidini aldi
+[    4.342] C3, A tamponundan 200 tuketti, 400 uretti -> B (5/5)
+[    4.342] C3, B kilidini birakti
+[    4.342] C3, A kilidini birakti
+[    4.342] C3, A tamponu BOS, bekliyor
+[    4.342] C2, B kilidini aldi
+[    4.342] P1, A kilidini aldi
+[    4.342] P1, 240 uretti -> A (3/5)
+[    4.342] P1, A kilidini birakti
+[    4.342] C4, A kilidini aldi
+[    4.342] C3, B tamponu DOLU, bekliyor
+[    4.342] C4, A tamponundan 966 tuketti (2/5)
+[    4.342] C4, A kilidini birakti
+[    4.342] P2, A kilidini aldi
+[    4.342] P2, 151 uretti -> A (3/5)
+[    4.342] P2, A kilidini birakti
+[    4.352] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.352] P4, B tamponu DOLU, bekliyor
+[    4.352] C2, A kilidini aldi
+[    4.352] C2, B tamponundan 363 tuketti, 726 uretti -> A (4/5)
+[    4.352] C2, A kilidini birakti
+[    4.352] C2, B kilidini birakti
+[    4.352] P1, A kilidini bekliyor (kilit sahibi: C2)
+[    4.352] P1, A kilidini aldi
+[    4.352] P1, 476 uretti -> A (5/5)
+[    4.352] P1, A kilidini birakti
+[    4.352] C4, A kilidini aldi
+[    4.352] C4, A tamponundan 569 tuketti (4/5)
+[    4.352] C4, A kilidini birakti
+[    4.352] C2, B kilidini aldi
+[    4.352] P2, A tamponu DOLU, bekliyor
+[    4.352] C1, A kilidini aldi
+[    4.362] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.362] P1, A tamponu DOLU, bekliyor
+[    4.362] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    4.362] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    4.408] *** KILITLENME TESPIT EDILDI (#42) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.412] C1, B kilidini beklemekten vazgecti (kurban)
+[    4.412] C1, A kilidini birakti
+[    4.412] C4, A kilidini aldi
+[    4.412] C4, A tamponundan 240 tuketti (3/5)
+[    4.412] C4, A kilidini birakti
+[    4.412] C1, islemi geri aldi, tekrar deneyecek
+[    4.412] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.412] P2, A kilidini aldi
+[    4.412] P2, 818 uretti -> A (4/5)
+[    4.412] P2, A kilidini birakti
+[    4.412] C2, A kilidini aldi
+[    4.412] C2, B tamponundan 696 tuketti, 392 uretti -> A (5/5)
+[    4.412] C2, A kilidini birakti
+[    4.412] C2, B kilidini birakti
+[    4.412] C2, A tamponu DOLU, bekliyor
+[    4.412] C5, B kilidini aldi
+[    4.412] C5, B tamponundan 380 tuketti (2/5)
+[    4.412] C5, B kilidini birakti
+[    4.412] C3, A kilidini aldi
+[    4.412] P3, B kilidini aldi
+[    4.412] P3, 541 uretti -> B (3/5)
+[    4.412] P3, B kilidini birakti
+[    4.412] P4, B kilidini aldi
+[    4.412] P4, 463 uretti -> B (4/5)
+[    4.412] P4, B kilidini birakti
+[    4.416] C1, B tamponu DOLU, bekliyor
+[    4.422] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.422] P2, A tamponu DOLU, bekliyor
+[    4.422] C3, B kilidini aldi
+[    4.423] C3, A tamponundan 151 tuketti, 302 uretti -> B (5/5)
+[    4.423] C3, B kilidini birakti
+[    4.423] C3, A kilidini birakti
+[    4.423] C3, B tamponu DOLU, bekliyor
+[    4.423] P1, A kilidini aldi
+[    4.423] P1, 255 uretti -> A (5/5)
+[    4.423] P4, B tamponu DOLU, bekliyor
+[    4.423] C5, B kilidini aldi
+[    4.423] C5, B tamponundan 948 tuketti (4/5)
+[    4.423] C5, B kilidini birakti
+[    4.423] P4, B kilidini aldi
+[    4.423] P4, 136 uretti -> B (5/5)
+[    4.423] P4, B kilidini birakti
+[    4.423] P1, A kilidini birakti
+[    4.423] P3, B tamponu DOLU, bekliyor
+[    4.423] C4, A kilidini aldi
+[    4.423] C4, A tamponundan 726 tuketti (4/5)
+[    4.423] C4, A kilidini birakti
+[    4.423] C2, B kilidini aldi
+[    4.433] P1, A tamponu DOLU, bekliyor
+[    4.433] P4, B tamponu DOLU, bekliyor
+[    4.433] C4, A kilidini aldi
+[    4.433] C4, A tamponundan 476 tuketti (3/5)
+[    4.433] C4, A kilidini birakti
+[    4.433] P2, A kilidini aldi
+[    4.433] P2, 216 uretti -> A (4/5)
+[    4.433] C2, A kilidini bekliyor (kilit sahibi: P2)
+[    4.433] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.433] P2, A kilidini birakti
+[    4.433] C2, A kilidini aldi
+[    4.433] C2, B tamponundan 400 tuketti, 800 uretti -> A (5/5)
+[    4.433] C2, A kilidini birakti
+[    4.433] C2, B kilidini birakti
+[    4.433] C5, B kilidini aldi
+[    4.433] C2, A tamponu DOLU, bekliyor
+[    4.433] C5, B tamponundan 541 tuketti (3/5)
+[    4.433] C5, B kilidini birakti
+[    4.433] C3, A kilidini aldi
+[    4.433] P3, B kilidini aldi
+[    4.433] P3, 251 uretti -> B (4/5)
+[    4.433] P3, B kilidini birakti
+[    4.443] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.443] P2, A tamponu DOLU, bekliyor
+[    4.443] P3, B tamponu DOLU, bekliyor
+[    4.443] C5, B kilidini aldi
+[    4.443] C5, B tamponundan 463 tuketti (3/5)
+[    4.443] C5, B kilidini birakti
+[    4.443] C3, B kilidini bekliyor (kilit sahibi: C5)
+[    4.443] C3, B kilidini aldi
+[    4.443] C3, A tamponundan 818 tuketti, 636 uretti -> B (4/5)
+[    4.443] C3, B kilidini birakti
+[    4.443] C3, A kilidini birakti
+[    4.443] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.443] C1, A kilidini aldi
+[    4.443] C3, B tamponu DOLU, bekliyor
+[    4.443] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    4.453] C5, B kilidini aldi
+[    4.453] C5, B tamponundan 302 tuketti (3/5)
+[    4.453] C5, B kilidini birakti
+[    4.453] C1, B kilidini aldi
+[    4.453] P4, B kilidini bekliyor (kilit sahibi: C1)
+[    4.453] C1, A tamponundan 392 tuketti, 784 uretti -> B (4/5)
+[    4.453] C1, B kilidini birakti
+[    4.453] C1, A kilidini birakti
+[    4.453] C1, B tamponu DOLU, bekliyor
+[    4.453] P4, B kilidini aldi
+[    4.453] P4, 362 uretti -> B (5/5)
+[    4.453] P4, B kilidini birakti
+[    4.453] C4, A kilidini aldi
+[    4.453] C4, A tamponundan 255 tuketti (2/5)
+[    4.453] C4, A kilidini birakti
+[    4.453] P1, A kilidini aldi
+[    4.453] P1, 83 uretti -> A (3/5)
+[    4.453] P1, A kilidini birakti
+[    4.453] P2, A kilidini aldi
+[    4.453] P2, 937 uretti -> A (4/5)
+[    4.453] P2, A kilidini birakti
+[    4.453] C2, B kilidini aldi
+[    4.463] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.463] C4, A kilidini aldi
+[    4.463] C4, A tamponundan 216 tuketti (3/5)
+[    4.463] C4, A kilidini birakti
+[    4.463] P4, B tamponu DOLU, bekliyor
+[    4.463] P2, A kilidini aldi
+[    4.463] P2, 283 uretti -> A (4/5)
+[    4.463] P2, A kilidini birakti
+[    4.463] C2, A kilidini aldi
+[    4.463] C2, B tamponundan 136 tuketti, 272 uretti -> A (5/5)
+[    4.463] C2, A kilidini birakti
+[    4.463] C2, B kilidini birakti
+[    4.463] P1, A tamponu DOLU, bekliyor
+[    4.463] C2, A tamponu DOLU, bekliyor
+[    4.463] C5, B kilidini aldi
+[    4.463] C5, B tamponundan 251 tuketti (3/5)
+[    4.463] C5, B kilidini birakti
+[    4.463] P3, B kilidini aldi
+[    4.463] P3, 136 uretti -> B (4/5)
+[    4.463] P3, B kilidini birakti
+[    4.463] C3, A kilidini aldi
+[    4.473] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.473] P2, A tamponu DOLU, bekliyor
+[    4.474] C5, B kilidini aldi
+[    4.474] C5, B tamponundan 636 tuketti (3/5)
+[    4.474] C5, B kilidini birakti
+[    4.474] P3, B kilidini aldi
+[    4.474] P3, 258 uretti -> B (4/5)
+[    4.474] P3, B kilidini birakti
+[    4.474] C3, B kilidini aldi
+[    4.474] C3, A tamponundan 800 tuketti, 600 uretti -> B (5/5)
+[    4.474] C3, B kilidini birakti
+[    4.474] C3, A kilidini birakti
+[    4.474] C3, B tamponu DOLU, bekliyor
+[    4.474] C4, A kilidini aldi
+[    4.474] C4, A tamponundan 83 tuketti (3/5)
+[    4.474] C4, A kilidini birakti
+[    4.474] C2, B kilidini aldi
+[    4.474] P1, A kilidini aldi
+[    4.474] P1, 818 uretti -> A (4/5)
+[    4.474] P1, A kilidini birakti
+[    4.484] P3, B tamponu DOLU, bekliyor
+[    4.484] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.484] C4, A kilidini aldi
+[    4.484] C4, A tamponundan 937 tuketti (3/5)
+[    4.484] C4, A kilidini birakti
+[    4.484] C2, A kilidini aldi
+[    4.484] C2, B tamponundan 784 tuketti, 568 uretti -> A (4/5)
+[    4.484] C2, A kilidini birakti
+[    4.484] C2, B kilidini birakti
+[    4.484] C2, B kilidini aldi
+[    4.484] P1, A tamponu DOLU, bekliyor
+[    4.484] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    4.494] C2, A kilidini aldi
+[    4.494] C2, B tamponundan 362 tuketti, 724 uretti -> A (5/5)
+[    4.494] C2, A kilidini birakti
+[    4.494] C2, B kilidini birakti
+[    4.494] C4, A kilidini aldi
+[    4.494] C4, A tamponundan 283 tuketti (4/5)
+[    4.494] C4, A kilidini birakti
+[    4.494] C2, B kilidini aldi
+[    4.494] C1, A kilidini aldi
+[    4.504] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.504] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    4.504] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    4.508] *** KILITLENME TESPIT EDILDI (#43) ***
+            Dongusel bekleme (wait-for): C2 -> C1 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.554] C2, A kilidini beklemekten vazgecti (kurban)
+[    4.554] C2, B kilidini birakti
+[    4.554] C2, islemi geri aldi, tekrar deneyecek
+[    4.554] C1, B kilidini aldi
+[    4.554] C1, A tamponundan 272 tuketti, 544 uretti -> B (4/5)
+[    4.554] C1, B kilidini birakti
+[    4.554] C1, A kilidini birakti
+[    4.554] C1, B tamponu DOLU, bekliyor
+[    4.554] C4, A kilidini aldi
+[    4.554] C4, A tamponundan 818 tuketti (2/5)
+[    4.554] C4, A kilidini birakti
+[    4.554] P1, A kilidini aldi
+[    4.554] P1, 680 uretti -> A (3/5)
+[    4.554] P1, A kilidini birakti
+[    4.554] C5, B kilidini aldi
+[    4.554] C5, B tamponundan 136 tuketti (3/5)
+[    4.554] C5, B kilidini birakti
+[    4.554] P4, B kilidini aldi
+[    4.554] P4, 158 uretti -> B (4/5)
+[    4.554] P4, B kilidini birakti
+[    4.554] P2, A kilidini aldi
+[    4.554] P2, 488 uretti -> A (4/5)
+[    4.554] C3, A kilidini bekliyor (kilit sahibi: P2)
+[    4.554] P2, A kilidini birakti
+[    4.554] C3, A kilidini aldi
+[    4.560] C2, B kilidini aldi
+[    4.564] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.564] P1, A tamponu DOLU, bekliyor
+[    4.564] P4, B tamponu DOLU, bekliyor
+[    4.564] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.565] P2, A tamponu DOLU, bekliyor
+[    4.565] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.570] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    4.609] *** KILITLENME TESPIT EDILDI (#44) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.615] C3, B kilidini beklemekten vazgecti (kurban)
+[    4.615] C3, A kilidini birakti
+[    4.615] C3, islemi geri aldi, tekrar deneyecek
+[    4.615] C2, A kilidini aldi
+[    4.615] C2, B tamponundan 258 tuketti, 516 uretti -> A (5/5)
+[    4.615] C2, A kilidini birakti
+[    4.615] C2, B kilidini birakti
+[    4.615] C2, A tamponu DOLU, bekliyor
+[    4.615] P4, B kilidini aldi
+[    4.615] P4, 583 uretti -> B (4/5)
+[    4.615] P4, B kilidini birakti
+[    4.615] C5, B kilidini aldi
+[    4.615] C5, B tamponundan 600 tuketti (3/5)
+[    4.615] C5, B kilidini birakti
+[    4.615] P3, B kilidini aldi
+[    4.615] P3, 641 uretti -> B (4/5)
+[    4.615] P3, B kilidini birakti
+[    4.615] C4, A kilidini aldi
+[    4.615] C4, A tamponundan 568 tuketti (4/5)
+[    4.615] C4, A kilidini birakti
+[    4.615] P1, A kilidini aldi
+[    4.615] P1, 561 uretti -> A (5/5)
+[    4.615] P1, A kilidini birakti
+[    4.616] C3, A kilidini aldi
+[    4.625] P4, B tamponu DOLU, bekliyor
+[    4.625] P1, A tamponu DOLU, bekliyor
+[    4.625] P3, B tamponu DOLU, bekliyor
+[    4.625] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.625] C5, B kilidini aldi
+[    4.625] C5, B tamponundan 544 tuketti (3/5)
+[    4.625] C5, B kilidini birakti
+[    4.625] C1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.626] C3, B kilidini aldi
+[    4.626] C3, A tamponundan 724 tuketti, 448 uretti -> B (4/5)
+[    4.626] C3, B kilidini birakti
+[    4.626] C3, A kilidini birakti
+[    4.626] C3, B tamponu DOLU, bekliyor
+[    4.626] C4, A kilidini aldi
+[    4.626] C4, A tamponundan 680 tuketti (3/5)
+[    4.626] C4, A kilidini birakti
+[    4.626] P2, A kilidini aldi
+[    4.626] P2, 774 uretti -> A (4/5)
+[    4.626] P2, A kilidini birakti
+[    4.626] C1, A kilidini aldi
+[    4.626] C2, B kilidini aldi
+[    4.635] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.636] P2, A tamponu DOLU, bekliyor
+[    4.636] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    4.636] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    4.636] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.709] *** KILITLENME TESPIT EDILDI (#45) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.736] C1, B kilidini beklemekten vazgecti (kurban)
+[    4.736] C1, A kilidini birakti
+[    4.736] C1, islemi geri aldi, tekrar deneyecek
+[    4.736] C2, A kilidini aldi
+[    4.736] C2, B tamponundan 158 tuketti, 316 uretti -> A (5/5)
+[    4.736] C2, A kilidini birakti
+[    4.736] C2, B kilidini birakti
+[    4.736] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    4.736] P4, B kilidini aldi
+[    4.736] P4, 354 uretti -> B (4/5)
+[    4.736] C2, A tamponu DOLU, bekliyor
+[    4.736] P4, B kilidini birakti
+[    4.736] C5, B kilidini aldi
+[    4.736] C5, B tamponundan 583 tuketti (3/5)
+[    4.736] C5, B kilidini birakti
+[    4.736] C4, A kilidini aldi
+[    4.736] C4, A tamponundan 488 tuketti (4/5)
+[    4.736] C4, A kilidini birakti
+[    4.736] C3, A kilidini aldi
+[    4.736] P3, B kilidini aldi
+[    4.736] P3, 344 uretti -> B (4/5)
+[    4.736] P3, B kilidini birakti
+[    4.736] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.737] C1, B tamponu DOLU, bekliyor
+[    4.747] P4, B tamponu DOLU, bekliyor
+[    4.747] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    4.747] P3, B tamponu DOLU, bekliyor
+[    4.747] C3, B kilidini aldi
+[    4.747] C3, A tamponundan 516 tuketti, 32 uretti -> B (5/5)
+[    4.747] C3, B kilidini birakti
+[    4.747] C3, A kilidini birakti
+[    4.747] C5, B kilidini aldi
+[    4.747] C5, B tamponundan 641 tuketti (4/5)
+[    4.747] C5, B kilidini birakti
+[    4.747] C3, A kilidini aldi
+[    4.747] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    4.757] C5, B kilidini aldi
+[    4.757] C5, B tamponundan 448 tuketti (3/5)
+[    4.757] C5, B kilidini birakti
+[    4.757] C3, B kilidini bekliyor (kilit sahibi: C5)
+[    4.757] C3, B kilidini aldi
+[    4.757] C3, A tamponundan 561 tuketti, 122 uretti -> B (4/5)
+[    4.757] C3, B kilidini birakti
+[    4.757] C3, A kilidini birakti
+[    4.757] C3, A tamponu BOS, bekliyor
+[    4.757] C2, B kilidini aldi
+[    4.757] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    4.757] C4, A kilidini aldi
+[    4.757] C4, A tamponundan 774 tuketti (1/5)
+[    4.757] C4, A kilidini birakti
+[    4.757] P1, A kilidini aldi
+[    4.757] P1, 762 uretti -> A (2/5)
+[    4.757] P1, A kilidini birakti
+[    4.757] P2, A kilidini aldi
+[    4.757] P2, 94 uretti -> A (3/5)
+[    4.757] P2, A kilidini birakti
+[    4.757] C3, B tamponu DOLU, bekliyor
+[    4.767] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.767] C2, A kilidini aldi
+[    4.767] C2, B tamponundan 354 tuketti, 708 uretti -> A (4/5)
+[    4.767] C2, A kilidini birakti
+[    4.767] C2, B kilidini birakti
+[    4.767] C4, A kilidini aldi
+[    4.767] C4, A tamponundan 316 tuketti (3/5)
+[    4.767] C4, A kilidini birakti
+[    4.767] C2, B kilidini aldi
+[    4.767] P2, A kilidini aldi
+[    4.767] P2, 496 uretti -> A (4/5)
+[    4.767] P2, A kilidini birakti
+[    4.767] P1, A tamponu DOLU, bekliyor
+[    4.767] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.777] C4, A kilidini aldi
+[    4.777] C4, A tamponundan 762 tuketti (3/5)
+[    4.777] C4, A kilidini birakti
+[    4.777] C2, A kilidini aldi
+[    4.777] C2, B tamponundan 344 tuketti, 688 uretti -> A (4/5)
+[    4.777] C2, A kilidini birakti
+[    4.777] C2, B kilidini birakti
+[    4.777] P2, A kilidini aldi
+[    4.777] C2, A tamponu DOLU, bekliyor
+[    4.777] P2, 308 uretti -> A (5/5)
+[    4.777] P2, A kilidini birakti
+[    4.777] C1, A kilidini aldi
+[    4.777] C5, B kilidini aldi
+[    4.777] C5, B tamponundan 32 tuketti (1/5)
+[    4.777] C5, B kilidini birakti
+[    4.777] P4, B kilidini aldi
+[    4.777] P4, 132 uretti -> B (2/5)
+[    4.777] P4, B kilidini birakti
+[    4.777] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    4.777] P3, B kilidini aldi
+[    4.777] P3, 264 uretti -> B (3/5)
+[    4.777] P3, B kilidini birakti
+[    4.787] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    4.787] C5, B kilidini aldi
+[    4.787] C5, B tamponundan 122 tuketti (2/5)
+[    4.787] C5, B kilidini birakti
+[    4.787] C1, B kilidini aldi
+[    4.787] C1, A tamponundan 94 tuketti, 188 uretti -> B (3/5)
+[    4.787] C1, B kilidini birakti
+[    4.787] C1, A kilidini birakti
+[    4.787] C1, A kilidini aldi
+[    4.787] C2, B kilidini aldi
+[    4.787] P4, B tamponu DOLU, bekliyor
+[    4.787] P2, A tamponu DOLU, bekliyor
+[    4.787] P3, B tamponu DOLU, bekliyor
+[    4.797] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.797] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    4.797] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.809] *** KILITLENME TESPIT EDILDI (#46) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.848] C1, B kilidini beklemekten vazgecti (kurban)
+[    4.848] C1, A kilidini birakti
+[    4.848] C1, islemi geri aldi, tekrar deneyecek
+[    4.848] C3, A kilidini aldi
+[    4.848] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    4.850] C1, B tamponu DOLU, bekliyor
+[    4.858] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    4.909] *** KILITLENME TESPIT EDILDI (#47) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.948] C2, A kilidini beklemekten vazgecti (kurban)
+[    4.948] C2, B kilidini birakti
+[    4.948] C2, islemi geri aldi, tekrar deneyecek
+[    4.948] P4, B kilidini aldi
+[    4.948] P4, 128 uretti -> B (4/5)
+[    4.948] P4, B kilidini birakti
+[    4.948] P1, A kilidini bekliyor (kilit sahibi: C3)
+[    4.948] C5, B kilidini aldi
+[    4.948] C5, B tamponundan 132 tuketti (3/5)
+[    4.948] C5, B kilidini birakti
+[    4.948] C3, B kilidini aldi
+[    4.948] C3, A tamponundan 708 tuketti, 416 uretti -> B (4/5)
+[    4.948] C3, B kilidini birakti
+[    4.948] C3, A kilidini birakti
+[    4.948] C1, A kilidini aldi
+[    4.948] C3, B tamponu DOLU, bekliyor
+[    4.948] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    4.958] P4, B tamponu DOLU, bekliyor
+[    4.958] C5, B kilidini aldi
+[    4.958] C5, B tamponundan 264 tuketti (3/5)
+[    4.958] C5, B kilidini birakti
+[    4.958] C1, B kilidini aldi
+[    4.958] C1, A tamponundan 496 tuketti, 992 uretti -> B (4/5)
+[    4.958] C1, B kilidini birakti
+[    4.958] C1, A kilidini birakti
+[    4.958] C1, A tamponu BOS, bekliyor
+[    4.958] P1, A kilidini aldi
+[    4.958] P1, 873 uretti -> A (3/5)
+[    4.958] P1, A kilidini birakti
+[    4.958] C4, A kilidini aldi
+[    4.958] C4, A tamponundan 688 tuketti (2/5)
+[    4.958] C4, A kilidini birakti
+[    4.958] C1, A kilidini aldi
+[    4.959] C2, B kilidini aldi
+[    4.968] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    4.968] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    4.968] C4, A tamponu BOS, bekliyor
+[    4.968] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    4.969] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    5.009] *** KILITLENME TESPIT EDILDI (#48) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.018] C1, B kilidini beklemekten vazgecti (kurban)
+[    5.018] C1, A kilidini birakti
+[    5.018] C1, islemi geri aldi, tekrar deneyecek
+[    5.018] P1, A kilidini aldi
+[    5.018] P1, 930 uretti -> A (3/5)
+[    5.018] P1, A kilidini birakti
+[    5.018] C4, A kilidini aldi
+[    5.018] C4, A tamponundan 308 tuketti (2/5)
+[    5.018] C4, A kilidini birakti
+[    5.018] C2, A kilidini aldi
+[    5.018] C2, B tamponundan 188 tuketti, 376 uretti -> A (3/5)
+[    5.018] C2, A kilidini birakti
+[    5.018] C2, B kilidini birakti
+[    5.018] C2, B kilidini aldi
+[    5.018] P2, A kilidini aldi
+[    5.018] P2, 228 uretti -> A (4/5)
+[    5.018] P2, A kilidini birakti
+[    5.018] C3, A kilidini aldi
+[    5.018] P4, B kilidini bekliyor (kilit sahibi: C2)
+[    5.021] C1, B tamponu DOLU, bekliyor
+[    5.028] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    5.028] P1, A tamponu DOLU, bekliyor
+[    5.029] C2, A kilidini bekliyor (kilit sahibi: C3)
+[    5.029] P2, A tamponu DOLU, bekliyor
+[    5.029] C3, B kilidini bekliyor (kilit sahibi: C2)
+[    5.009] DURUM: A 4/5 (eklenen 152, alinan 148, kilit bekleyen 3) | B ?/5 (kilit mesgul, bekleyen 2) | bekleyen is parcacigi=9, kilitlenme=48
+[    5.139] *** KILITLENME TESPIT EDILDI (#49) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C3)
+            C3   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.179] C3, B kilidini beklemekten vazgecti (kurban)
+[    5.179] C3, A kilidini birakti
+[    5.179] C4, A kilidini aldi
+[    5.179] C4, A tamponundan 873 tuketti (3/5)
+[    5.179] C4, A kilidini birakti
+[    5.179] C3, islemi geri aldi, tekrar deneyecek
+[    5.179] C2, A kilidini aldi
+[    5.179] C2, B tamponundan 128 tuketti, 256 uretti -> A (4/5)
+[    5.179] C2, A kilidini birakti
+[    5.179] C2, B kilidini birakti
+[    5.179] P1, A kilidini aldi
+[    5.179] P1, 560 uretti -> A (5/5)
+[    5.179] P1, A kilidini birakti
+[    5.179] C5, B kilidini aldi
+[    5.179] C5, B tamponundan 416 tuketti (1/5)
+[    5.179] C5, B kilidini birakti
+[    5.179] C2, A tamponu DOLU, bekliyor
+[    5.179] C1, A kilidini aldi
+[    5.179] P4, B kilidini aldi
+[    5.179] P4, 603 uretti -> B (2/5)
+[    5.179] P4, B kilidini birakti
+[    5.179] P3, B kilidini aldi
+[    5.179] P3, 746 uretti -> B (3/5)
+[    5.179] P3, B kilidini birakti
+[    5.187] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    5.189] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    5.189] C5, B kilidini aldi
+[    5.189] C5, B tamponundan 992 tuketti (2/5)
+[    5.189] C5, B kilidini birakti
+[    5.189] P4, B kilidini aldi
+[    5.189] P4, 424 uretti -> B (3/5)
+[    5.189] P4, B kilidini birakti
+[    5.189] P1, A tamponu DOLU, bekliyor
+[    5.189] P3, B tamponu DOLU, bekliyor
+[    5.189] C1, B kilidini aldi
+[    5.189] C1, A tamponundan 930 tuketti, 860 uretti -> B (4/5)
+[    5.189] C1, B kilidini birakti
+[    5.189] C1, A kilidini birakti
+[    5.189] C3, A kilidini aldi
+[    5.189] C1, B tamponu DOLU, bekliyor
+[    5.189] P2, A kilidini bekliyor (kilit sahibi: C3)
+[    5.199] C5, B kilidini aldi
+[    5.199] C5, B tamponundan 603 tuketti (3/5)
+[    5.199] C5, B kilidini birakti
+[    5.199] P4, B kilidini aldi
+[    5.199] P4, 177 uretti -> B (4/5)
+[    5.199] P4, B kilidini birakti
+[    5.199] C3, B kilidini aldi
+[    5.199] C3, A tamponundan 376 tuketti, 752 uretti -> B (5/5)
+[    5.199] C3, B kilidini birakti
+[    5.199] C3, A kilidini birakti
+[    5.199] C3, B tamponu DOLU, bekliyor
+[    5.199] C4, A kilidini aldi
+[    5.199] C4, A tamponundan 228 tuketti (2/5)
+[    5.199] C4, A kilidini birakti
+[    5.199] C2, B kilidini aldi
+[    5.199] P1, A kilidini aldi
+[    5.199] P1, 988 uretti -> A (3/5)
+[    5.199] P1, A kilidini birakti
+[    5.199] P2, A kilidini aldi
+[    5.199] P2, 305 uretti -> A (4/5)
+[    5.199] P2, A kilidini birakti
+[    5.209] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    5.209] P4, B tamponu DOLU, bekliyor
+[    5.210] C2, A kilidini aldi
+[    5.210] C2, B tamponundan 746 tuketti, 492 uretti -> A (5/5)
+[    5.210] C2, A kilidini birakti
+[    5.210] C2, B kilidini birakti
+[    5.210] C4, A kilidini aldi
+[    5.210] C4, A tamponundan 256 tuketti (4/5)
+[    5.210] C4, A kilidini birakti
+[    5.210] C2, B kilidini aldi
+[    5.210] C1, A kilidini aldi
+[    5.210] P2, A tamponu DOLU, bekliyor
+[    5.210] P1, A tamponu DOLU, bekliyor
+[    5.220] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    5.220] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    5.220] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    5.239] *** KILITLENME TESPIT EDILDI (#50) ***
+            Dongusel bekleme (wait-for): C1 -> C2 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.270] C2, A kilidini beklemekten vazgecti (kurban)
+[    5.270] C2, B kilidini birakti
+[    5.270] C2, islemi geri aldi, tekrar deneyecek
+[    5.270] C1, B kilidini aldi
+[    5.270] C1, A tamponundan 560 tuketti, 120 uretti -> B (5/5)
+[    5.270] C1, B kilidini birakti
+[    5.270] P2, A kilidini bekliyor (kilit sahibi: C1)
+[    5.270] C1, A kilidini birakti
+[    5.270] C1, B tamponu DOLU, bekliyor
+[    5.270] C5, B kilidini aldi
+[    5.270] C5, B tamponundan 424 tuketti (4/5)
+[    5.270] C5, B kilidini birakti
+[    5.270] P1, A kilidini aldi
+[    5.270] P1, 897 uretti -> A (4/5)
+[    5.270] P1, A kilidini birakti
+[    5.270] C4, A kilidini aldi
+[    5.270] C4, A tamponundan 988 tuketti (3/5)
+[    5.270] C4, A kilidini birakti
+[    5.270] P3, B kilidini aldi
+[    5.270] P3, 288 uretti -> B (5/5)
+[    5.270] P3, B kilidini birakti
+[    5.270] P2, A kilidini aldi
+[    5.270] P2, 85 uretti -> A (4/5)
+[    5.270] P2, A kilidini birakti
+[    5.277] C2, B kilidini aldi
+[    5.280] P3, B tamponu DOLU, bekliyor
+[    5.280] P1, A tamponu DOLU, bekliyor
+[    5.280] P2, A tamponu DOLU, bekliyor
+[    5.280] C4, A kilidini aldi
+[    5.280] C4, A tamponundan 305 tuketti (3/5)
+[    5.280] C4, A kilidini birakti
+[    5.280] P1, A kilidini aldi
+[    5.280] P1, 814 uretti -> A (4/5)
+[    5.280] P1, A kilidini birakti
+[    5.280] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    5.287] C2, A kilidini aldi
+[    5.287] C2, B tamponundan 860 tuketti, 720 uretti -> A (5/5)
+[    5.287] C2, A kilidini birakti
+[    5.287] C2, B kilidini birakti
+[    5.287] C5, B kilidini aldi
+[    5.287] C5, B tamponundan 177 tuketti (3/5)
+[    5.287] C5, B kilidini birakti
+[    5.287] C2, A tamponu DOLU, bekliyor
+[    5.287] P4, B kilidini aldi
+[    5.287] P4, 955 uretti -> B (4/5)
+[    5.287] P4, B kilidini birakti
+[    5.287] C3, A kilidini aldi
+[    5.290] C4, A kilidini bekliyor (kilit sahibi: C3)
+[    5.290] P1, A tamponu DOLU, bekliyor
+[    5.297] C5, B kilidini aldi
+[    5.297] C5, B tamponundan 752 tuketti (3/5)
+[    5.297] C5, B kilidini birakti
+[    5.297] P4, B kilidini aldi
+[    5.297] P4, 423 uretti -> B (4/5)
+[    5.297] P4, B kilidini birakti
+[    5.297] C3, B kilidini aldi
+[    5.297] C3, A tamponundan 492 tuketti, 984 uretti -> B (5/5)
+[    5.297] C3, B kilidini birakti
+[    5.297] C3, A kilidini birakti
+[    5.297] C3, B tamponu DOLU, bekliyor
+[    5.297] C4, A kilidini aldi
+[    5.297] C4, A tamponundan 897 tuketti (3/5)
+[    5.297] P2, A kilidini bekliyor (kilit sahibi: C4)
+[    5.297] C4, A kilidini birakti
+[    5.297] P2, A kilidini aldi
+[    5.297] P2, 255 uretti -> A (4/5)
+[    5.297] P2, A kilidini birakti
+[    5.297] C2, B kilidini aldi
+[    5.307] C5, B kilidini bekliyor (kilit sahibi: C2)
+[    5.307] P4, B tamponu DOLU, bekliyor
+[    5.307] C4, A kilidini aldi
+[    5.307] C4, A tamponundan 85 tuketti (3/5)
+[    5.307] C4, A kilidini birakti
+[    5.308] C2, A kilidini aldi
+[    5.308] C2, B tamponundan 120 tuketti, 240 uretti -> A (4/5)
+[    5.308] C2, A kilidini birakti
+[    5.308] C2, B kilidini birakti
+[    5.308] C2, B kilidini aldi
+[    5.308] P2, A tamponu DOLU, bekliyor
+[    5.308] P3, B kilidini bekliyor (kilit sahibi: C2)
+[    5.318] C4, A kilidini aldi
+[    5.318] C4, A tamponundan 814 tuketti (3/5)
+[    5.318] C4, A kilidini birakti
+[    5.318] C2, A kilidini aldi
+[    5.318] C2, B tamponundan 288 tuketti, 576 uretti -> A (4/5)
+[    5.318] C2, A kilidini birakti
+[    5.318] C2, B kilidini birakti
+[    5.318] C2, B kilidini aldi
+[    5.318] C1, A kilidini aldi
+[    5.328] C4, A kilidini bekliyor (kilit sahibi: C1)
+[    5.328] C1, B kilidini bekliyor (kilit sahibi: C2)
+[    5.328] C2, A kilidini bekliyor (kilit sahibi: C1)
+[    5.339] *** KILITLENME TESPIT EDILDI (#51) ***
+            Dongusel bekleme (wait-for): C2 -> C1 -> C2
+            C2   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.378] C2, A kilidini beklemekten vazgecti (kurban)
+[    5.378] C2, B kilidini birakti
+[    5.378] C2, islemi geri aldi, tekrar deneyecek
+[    5.378] P1, A kilidini bekliyor (kilit sahibi: C1)
+[    5.378] C5, B kilidini aldi
+[    5.378] C5, B tamponundan 955 tuketti (2/5)
+[    5.378] C5, B kilidini birakti
+[    5.378] P3, B kilidini aldi
+[    5.378] P3, 7 uretti -> B (3/5)
+[    5.378] P3, B kilidini birakti
+[    5.378] C3, A kilidini bekliyor (kilit sahibi: C1)
+[    5.378] C1, B kilidini aldi
+[    5.378] C1, A tamponundan 720 tuketti, 440 uretti -> B (4/5)
+[    5.378] C1, B kilidini birakti
+[    5.378] C1, A kilidini birakti
+[    5.378] C4, A kilidini aldi
+[    5.378] C4, A tamponundan 255 tuketti (2/5)
+[    5.378] C4, A kilidini birakti
+[    5.378] C1, B tamponu DOLU, bekliyor
+[    5.378] P2, A kilidini aldi
+[    5.378] P2, 695 uretti -> A (3/5)
+[    5.378] P2, A kilidini birakti
+[    5.378] P1, A kilidini aldi
+[    5.378] P1, 577 uretti -> A (4/5)
+[    5.378] P1, A kilidini birakti
+[    5.378] C3, A kilidini aldi
+[    5.380] C2, B kilidini aldi

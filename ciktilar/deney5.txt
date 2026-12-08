@@ -1,0 +1,126 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 5
+Tampon B       : boyut 5
+P1    uretici           -> A       her 100 ms
+P2    uretici           -> A       her 100 ms
+C1    tuketici+uretici  A -> B     her 10 ms
+C2    tuketici+uretici  A -> B     her 10 ms
+C3    tuketici+uretici  B -> A     her 10 ms
+C4    tuketici+uretici  B -> A     her 10 ms
+C5    tuketici+uretici  B -> A     her 10 ms
+C6    tuketici+uretici  B -> A     her 10 ms
+C7    tuketici+uretici  B -> A     her 10 ms
+C8    tuketici+uretici  B -> A     her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney5.log
+[    2.004] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 2.0 sn) C6(B tampon bos, 2.0 sn) C7(B tampon bos, 2.0 sn) C8(B tampon bos, 2.0 sn)
+[    3.006] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 3.0 sn) C6(B tampon bos, 3.0 sn) C7(B tampon bos, 3.0 sn) C8(B tampon bos, 3.0 sn)
+[    4.007] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 4.0 sn) C6(B tampon bos, 4.0 sn) C7(B tampon bos, 4.0 sn) C8(B tampon bos, 4.0 sn)
+[    5.009] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 5.0 sn) C6(B tampon bos, 5.0 sn) C7(B tampon bos, 5.0 sn) C8(B tampon bos, 5.0 sn)
+[    5.009] DURUM: A 0/5 (eklenen 196, alinan 196, kilit bekleyen 0) | B 0/5 (eklenen 98, alinan 98, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[    6.010] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 6.0 sn) C6(B tampon bos, 6.0 sn) C7(B tampon bos, 6.0 sn) C8(B tampon bos, 6.0 sn)
+[    7.012] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 7.0 sn) C6(B tampon bos, 7.0 sn) C7(B tampon bos, 7.0 sn) C8(B tampon bos, 7.0 sn)
+[    8.013] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 8.0 sn) C6(B tampon bos, 8.0 sn) C7(B tampon bos, 8.0 sn) C8(B tampon bos, 8.0 sn)
+[    9.015] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 9.0 sn) C6(B tampon bos, 9.0 sn) C7(B tampon bos, 9.0 sn) C8(B tampon bos, 9.0 sn)
+[   10.016] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 10.0 sn) C6(B tampon bos, 10.0 sn) C7(B tampon bos, 10.0 sn) C8(B tampon bos, 10.0 sn)
+[   10.016] DURUM: A 0/5 (eklenen 396, alinan 396, kilit bekleyen 0) | B 0/5 (eklenen 198, alinan 198, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   11.017] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 11.0 sn) C6(B tampon bos, 11.0 sn) C7(B tampon bos, 11.0 sn) C8(B tampon bos, 11.0 sn)
+[   12.019] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 12.0 sn) C6(B tampon bos, 12.0 sn) C7(B tampon bos, 12.0 sn) C8(B tampon bos, 12.0 sn)
+[   13.020] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 13.0 sn) C6(B tampon bos, 13.0 sn) C7(B tampon bos, 13.0 sn) C8(B tampon bos, 13.0 sn)
+[   14.021] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 14.0 sn) C6(B tampon bos, 14.0 sn) C7(B tampon bos, 14.0 sn) C8(B tampon bos, 14.0 sn)
+[   15.022] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 15.0 sn) C6(B tampon bos, 15.0 sn) C7(B tampon bos, 15.0 sn) C8(B tampon bos, 15.0 sn)
+[   15.022] DURUM: A 1/5 (eklenen 597, alinan 596, kilit bekleyen 0) | B 0/5 (eklenen 298, alinan 298, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   16.024] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 16.0 sn) C6(B tampon bos, 16.0 sn) C7(B tampon bos, 16.0 sn) C8(B tampon bos, 16.0 sn)
+[   17.025] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 17.0 sn) C6(B tampon bos, 17.0 sn) C7(B tampon bos, 17.0 sn) C8(B tampon bos, 17.0 sn)
+[   18.027] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 18.0 sn) C6(B tampon bos, 18.0 sn) C7(B tampon bos, 18.0 sn) C8(B tampon bos, 18.0 sn)
+[   19.029] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 19.0 sn) C6(B tampon bos, 19.0 sn) C7(B tampon bos, 19.0 sn) C8(B tampon bos, 19.0 sn)
+[   20.030] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 20.0 sn) C6(B tampon bos, 20.0 sn) C7(B tampon bos, 20.0 sn) C8(B tampon bos, 20.0 sn)
+[   20.030] DURUM: A 0/5 (eklenen 796, alinan 796, kilit bekleyen 0) | B 0/5 (eklenen 398, alinan 398, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   21.031] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 21.0 sn) C6(B tampon bos, 21.0 sn) C7(B tampon bos, 21.0 sn) C8(B tampon bos, 21.0 sn)
+[   22.032] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 22.0 sn) C6(B tampon bos, 22.0 sn) C7(B tampon bos, 22.0 sn) C8(B tampon bos, 22.0 sn)
+[   23.034] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 23.0 sn) C6(B tampon bos, 23.0 sn) C7(B tampon bos, 23.0 sn) C8(B tampon bos, 23.0 sn)
+[   24.035] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 24.0 sn) C6(B tampon bos, 24.0 sn) C7(B tampon bos, 24.0 sn) C8(B tampon bos, 24.0 sn)
+[   25.036] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 25.0 sn) C6(B tampon bos, 25.0 sn) C7(B tampon bos, 25.0 sn) C8(B tampon bos, 25.0 sn)
+[   25.036] DURUM: A 0/5 (eklenen 996, alinan 996, kilit bekleyen 0) | B 0/5 (eklenen 498, alinan 498, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   26.038] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 26.0 sn) C6(B tampon bos, 26.0 sn) C7(B tampon bos, 26.0 sn) C8(B tampon bos, 26.0 sn)
+[   27.039] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 27.0 sn) C6(B tampon bos, 27.0 sn) C7(B tampon bos, 27.0 sn) C8(B tampon bos, 27.0 sn)
+[   28.041] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 28.0 sn) C6(B tampon bos, 28.0 sn) C7(B tampon bos, 28.0 sn) C8(B tampon bos, 28.0 sn)
+[   29.042] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 29.0 sn) C6(B tampon bos, 29.0 sn) C7(B tampon bos, 29.0 sn) C8(B tampon bos, 29.0 sn)
+[   30.044] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 30.0 sn) C6(B tampon bos, 30.0 sn) C7(B tampon bos, 30.0 sn) C8(B tampon bos, 30.0 sn)
+[   30.044] DURUM: A 0/5 (eklenen 1196, alinan 1196, kilit bekleyen 0) | B 0/5 (eklenen 598, alinan 598, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   31.045] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 31.0 sn) C6(B tampon bos, 31.0 sn) C7(B tampon bos, 31.0 sn) C8(B tampon bos, 31.0 sn)
+[   32.047] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 32.0 sn) C6(B tampon bos, 32.0 sn) C7(B tampon bos, 32.0 sn) C8(B tampon bos, 32.0 sn)
+[   33.050] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 33.0 sn) C6(B tampon bos, 33.0 sn) C7(B tampon bos, 33.0 sn) C8(B tampon bos, 33.0 sn)
+[   34.051] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 34.1 sn) C6(B tampon bos, 34.1 sn) C7(B tampon bos, 34.1 sn) C8(B tampon bos, 34.1 sn)
+[   35.052] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 35.1 sn) C6(B tampon bos, 35.1 sn) C7(B tampon bos, 35.1 sn) C8(B tampon bos, 35.1 sn)
+[   35.052] DURUM: A 0/5 (eklenen 1396, alinan 1396, kilit bekleyen 0) | B 0/5 (eklenen 698, alinan 698, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   36.053] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 36.1 sn) C6(B tampon bos, 36.1 sn) C7(B tampon bos, 36.1 sn) C8(B tampon bos, 36.1 sn)
+[   37.055] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 37.1 sn) C6(B tampon bos, 37.1 sn) C7(B tampon bos, 37.1 sn) C8(B tampon bos, 37.1 sn)
+[   38.056] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 38.1 sn) C6(B tampon bos, 38.1 sn) C7(B tampon bos, 38.1 sn) C8(B tampon bos, 38.1 sn)
+[   39.057] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 39.1 sn) C6(B tampon bos, 39.1 sn) C7(B tampon bos, 39.1 sn) C8(B tampon bos, 39.1 sn)
+[   40.060] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 40.1 sn) C6(B tampon bos, 40.1 sn) C7(B tampon bos, 40.1 sn) C8(B tampon bos, 40.1 sn)
+[   40.060] DURUM: A 0/5 (eklenen 1596, alinan 1596, kilit bekleyen 0) | B 0/5 (eklenen 798, alinan 798, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   41.062] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 41.1 sn) C6(B tampon bos, 41.1 sn) C7(B tampon bos, 41.1 sn) C8(B tampon bos, 41.1 sn)
+[   42.063] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 42.1 sn) C6(B tampon bos, 42.1 sn) C7(B tampon bos, 42.1 sn) C8(B tampon bos, 42.1 sn)
+[   43.065] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 43.1 sn) C6(B tampon bos, 43.1 sn) C7(B tampon bos, 43.1 sn) C8(B tampon bos, 43.1 sn)
+[   44.066] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 44.1 sn) C6(B tampon bos, 44.1 sn) C7(B tampon bos, 44.1 sn) C8(B tampon bos, 44.1 sn)
+[   45.067] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 45.1 sn) C6(B tampon bos, 45.1 sn) C7(B tampon bos, 45.1 sn) C8(B tampon bos, 45.1 sn)
+[   45.067] DURUM: A 0/5 (eklenen 1796, alinan 1796, kilit bekleyen 0) | B 0/5 (eklenen 898, alinan 898, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   46.068] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 46.1 sn) C6(B tampon bos, 46.1 sn) C7(B tampon bos, 46.1 sn) C8(B tampon bos, 46.1 sn)
+[   47.069] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 47.1 sn) C6(B tampon bos, 47.1 sn) C7(B tampon bos, 47.1 sn) C8(B tampon bos, 47.1 sn)
+[   48.070] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 48.1 sn) C6(B tampon bos, 48.1 sn) C7(B tampon bos, 48.1 sn) C8(B tampon bos, 48.1 sn)
+[   49.072] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 49.1 sn) C6(B tampon bos, 49.1 sn) C7(B tampon bos, 49.1 sn) C8(B tampon bos, 49.1 sn)
+[   50.073] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 50.1 sn) C6(B tampon bos, 50.1 sn) C7(B tampon bos, 50.1 sn) C8(B tampon bos, 50.1 sn)
+[   50.073] DURUM: A 0/5 (eklenen 1996, alinan 1996, kilit bekleyen 0) | B 0/5 (eklenen 998, alinan 998, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   51.075] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 51.1 sn) C6(B tampon bos, 51.1 sn) C7(B tampon bos, 51.1 sn) C8(B tampon bos, 51.1 sn)
+[   52.078] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 52.1 sn) C6(B tampon bos, 52.1 sn) C7(B tampon bos, 52.1 sn) C8(B tampon bos, 52.1 sn)
+[   53.081] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 53.1 sn) C6(B tampon bos, 53.1 sn) C7(B tampon bos, 53.1 sn) C8(B tampon bos, 53.1 sn)
+[   54.082] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 54.1 sn) C6(B tampon bos, 54.1 sn) C7(B tampon bos, 54.1 sn) C8(B tampon bos, 54.1 sn)
+[   55.084] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 55.1 sn) C6(B tampon bos, 55.1 sn) C7(B tampon bos, 55.1 sn) C8(B tampon bos, 55.1 sn)
+[   55.084] DURUM: A 0/5 (eklenen 2197, alinan 2197, kilit bekleyen 0) | B 0/5 (eklenen 1098, alinan 1098, kilit bekleyen 0) | bekleyen is parcacigi=9, kilitlenme=0
+[   56.085] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 56.1 sn) C6(B tampon bos, 56.1 sn) C7(B tampon bos, 56.1 sn) C8(B tampon bos, 56.1 sn)
+[   57.086] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 57.1 sn) C6(B tampon bos, 57.1 sn) C7(B tampon bos, 57.1 sn) C8(B tampon bos, 57.1 sn)
+[   58.087] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 58.1 sn) C6(B tampon bos, 58.1 sn) C7(B tampon bos, 58.1 sn) C8(B tampon bos, 58.1 sn)
+[   59.088] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C5(B tampon bos, 59.1 sn) C6(B tampon bos, 59.1 sn) C7(B tampon bos, 59.1 sn) C8(B tampon bos, 59.1 sn)
+[   60.009] Sure doldu, is parcaciklari durduruluyor...
+[   60.089] DURUM: A 1/5 (eklenen 2397, alinan 2396, kilit bekleyen 0) | B 0/5 (eklenen 1198, alinan 1198, kilit bekleyen 0) | bekleyen is parcacigi=2, kilitlenme=0
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.11 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      600       0          0.00       0.0      0.02             0
+  P2    uretici      600       0          0.00       0.0      0.02             0
+  C1    donusturucu  600       600        54.00      89.8     88.38            0
+  C2    donusturucu  600       600        54.01      89.9     87.83            0
+  C3    donusturucu  599       599        53.92      89.7     87.68            0
+  C4    donusturucu  599       599        53.92      89.7     88.69            0
+  C5    donusturucu  0         0          60.09      100.0    60087.74         0
+  C6    donusturucu  0         0          60.09      100.0    60087.76         0
+  C7    donusturucu  0         0          60.09      100.0    60087.60         0
+  C8    donusturucu  0         0          60.09      100.0    60087.61         0
+  C9    tuketici     0         599        53.96      89.8     89.48            0
+  C10   tuketici     0         599        53.95      89.8     89.46            0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     5      2398      2398       0      0.07                   0
+  B     5      1200      1198       2      0.08                   0
+
+Kaynak cekismesi (kilit istekleri):
+  Kilit   Istek     Beklemeli   Oran
+  A       4796      52          %1.1
+  B       2398      30          %1.3
+
+Performans ozeti:
+  Verim (throughput)          : 59.8 tuketim/sn  (59.9 uretim/sn)
+  Ort. bloke suresi / is parc.: 47.01 sn  (calisma suresinin %78.2'i)
+  CPU kullanimi               : 0.43 sn CPU, %0.7 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

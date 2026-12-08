@@ -1,0 +1,85 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 5
+P1    uretici           -> A       her 50 ms
+P2    uretici           -> A       her 50 ms
+P3    uretici           -> A       her 50 ms
+P4    uretici           -> A       her 50 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+C3    tuketici          A ->       her 10 ms
+C4    tuketici          A ->       her 10 ms
+C5    tuketici          A ->       her 10 ms
+C6    tuketici          A ->       her 10 ms
+C7    tuketici          A ->       her 10 ms
+C8    tuketici          A ->       her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney4.log
+[    2.004] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 2.0 sn) C9(A tampon bos, 2.0 sn)
+[    3.005] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 3.0 sn) C9(A tampon bos, 3.0 sn)
+[    4.007] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 4.0 sn) C9(A tampon bos, 4.0 sn)
+[    5.009] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 5.0 sn) C9(A tampon bos, 5.0 sn)
+[    5.009] DURUM: A 0/5 (eklenen 396, alinan 396, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[    6.010] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 6.0 sn) C9(A tampon bos, 6.0 sn)
+[    7.012] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 7.0 sn) C9(A tampon bos, 7.0 sn)
+[    8.013] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 8.0 sn) C9(A tampon bos, 8.0 sn)
+[    9.015] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 9.0 sn) C9(A tampon bos, 9.0 sn)
+[   10.016] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 10.0 sn) C9(A tampon bos, 10.0 sn)
+[   10.016] DURUM: A 0/5 (eklenen 796, alinan 796, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   11.017] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 11.0 sn) C9(A tampon bos, 11.0 sn)
+[   12.019] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 12.0 sn) C9(A tampon bos, 12.0 sn)
+[   13.020] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 13.0 sn) C9(A tampon bos, 13.0 sn)
+[   14.022] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 14.0 sn) C9(A tampon bos, 14.0 sn)
+[   15.023] UYARI: 2 is parcacigi 2 sn'den uzun suredir bloke: C5(A tampon bos, 15.0 sn) C9(A tampon bos, 15.0 sn)
+[   15.023] DURUM: A 0/5 (eklenen 1196, alinan 1196, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   20.028] DURUM: A 0/5 (eklenen 1592, alinan 1592, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   23.033] UYARI: 1 is parcacigi 2 sn'den uzun suredir bloke: C1(A tampon bos, 2.1 sn)
+[   24.035] UYARI: 1 is parcacigi 2 sn'den uzun suredir bloke: C1(A tampon bos, 3.1 sn)
+[   25.036] DURUM: A 0/5 (eklenen 1992, alinan 1992, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   30.043] DURUM: A 0/5 (eklenen 2392, alinan 2392, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   35.050] DURUM: A 0/5 (eklenen 2792, alinan 2792, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   40.056] DURUM: A 0/5 (eklenen 3192, alinan 3192, kilit bekleyen 0) | bekleyen is parcacigi=6, kilitlenme=0
+[   45.064] DURUM: A 0/5 (eklenen 3588, alinan 3588, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   50.073] DURUM: A 0/5 (eklenen 3988, alinan 3988, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   55.079] DURUM: A 0/5 (eklenen 4388, alinan 4388, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=0
+[   60.009] Sure doldu, is parcaciklari durduruluyor...
+[   60.084] DURUM: A 0/5 (eklenen 4784, alinan 4784, kilit bekleyen 0) | bekleyen is parcacigi=6, kilitlenme=0
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.09 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      1196      0          0.01       0.0      0.05             0
+  P2    uretici      1196      0          0.01       0.0      0.04             0
+  P3    uretici      1196      0          0.01       0.0      0.04             0
+  P4    uretici      1196      0          0.01       0.0      0.04             0
+  C1    tuketici     0         423        55.78      92.8     114.07           0
+  C2    tuketici     0         441        55.62      92.6     105.14           0
+  C3    tuketici     0         461        55.41      92.2     103.77           0
+  C4    tuketici     0         472        55.31      92.0     98.94            0
+  C5    tuketici     0         308        56.97      94.8     158.25           0
+  C6    tuketici     0         598        53.97      89.8     77.99            0
+  C7    tuketici     0         598        53.97      89.8     78.45            0
+  C8    tuketici     0         598        53.97      89.8     76.44            0
+  C9    tuketici     0         287        57.18      95.2     160.62           0
+  C10   tuketici     0         598        53.96      89.8     77.19            0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     5      4784      4784       0      0.08                   0
+
+Kaynak cekismesi (kilit istekleri):
+  Kilit   Istek     Beklemeli   Oran
+  A       9568      1713        %17.9
+
+Performans ozeti:
+  Verim (throughput)          : 79.6 tuketim/sn  (79.6 uretim/sn)
+  Ort. bloke suresi / is parc.: 39.44 sn  (calisma suresinin %65.6'i)
+  CPU kullanimi               : 0.64 sn CPU, %1.1 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

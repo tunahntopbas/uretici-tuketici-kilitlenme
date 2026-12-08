@@ -1,0 +1,62 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 5
+Tampon B       : boyut 5
+P1    uretici           -> A       her 10 ms
+P2    uretici           -> A       her 10 ms
+P3    uretici           -> B       her 10 ms
+P4    uretici           -> B       her 10 ms
+C1    tuketici+uretici  A -> B     her 10 ms
+C2    tuketici+uretici  B -> A     her 10 ms
+C3    tuketici+uretici  A -> B     her 10 ms
+C4    tuketici          A ->       her 10 ms
+C5    tuketici          B ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney3_guvenli.log
+[    5.008] DURUM: A 5/5 (eklenen 857, alinan 852, kilit bekleyen 0) | B 5/5 (eklenen 750, alinan 745, kilit bekleyen 0) | bekleyen is parcacigi=3, kilitlenme=0
+[   10.014] DURUM: A 5/5 (eklenen 1710, alinan 1705, kilit bekleyen 0) | B 5/5 (eklenen 1499, alinan 1494, kilit bekleyen 0) | bekleyen is parcacigi=5, kilitlenme=0
+[   15.019] DURUM: A 5/5 (eklenen 2576, alinan 2571, kilit bekleyen 0) | B 5/5 (eklenen 2255, alinan 2250, kilit bekleyen 0) | bekleyen is parcacigi=4, kilitlenme=0
+[   20.025] DURUM: A 5/5 (eklenen 3432, alinan 3427, kilit bekleyen 0) | B 5/5 (eklenen 2999, alinan 2994, kilit bekleyen 0) | bekleyen is parcacigi=5, kilitlenme=0
+[   25.032] DURUM: A 5/5 (eklenen 4288, alinan 4283, kilit bekleyen 0) | B 5/5 (eklenen 3760, alinan 3755, kilit bekleyen 0) | bekleyen is parcacigi=4, kilitlenme=0
+[   30.038] DURUM: A 5/5 (eklenen 5137, alinan 5132, kilit bekleyen 0) | B 5/5 (eklenen 4516, alinan 4511, kilit bekleyen 0) | bekleyen is parcacigi=3, kilitlenme=0
+[   35.043] DURUM: A 5/5 (eklenen 5982, alinan 5977, kilit bekleyen 0) | B 5/5 (eklenen 5260, alinan 5255, kilit bekleyen 0) | bekleyen is parcacigi=5, kilitlenme=0
+[   40.048] DURUM: A 5/5 (eklenen 6848, alinan 6843, kilit bekleyen 0) | B 5/5 (eklenen 6015, alinan 6010, kilit bekleyen 0) | bekleyen is parcacigi=5, kilitlenme=0
+[   45.053] DURUM: A 5/5 (eklenen 7699, alinan 7694, kilit bekleyen 0) | B 5/5 (eklenen 6751, alinan 6746, kilit bekleyen 0) | bekleyen is parcacigi=4, kilitlenme=0
+[   50.059] DURUM: A 5/5 (eklenen 8541, alinan 8536, kilit bekleyen 0) | B 5/5 (eklenen 7501, alinan 7496, kilit bekleyen 0) | bekleyen is parcacigi=5, kilitlenme=0
+[   55.065] DURUM: A 5/5 (eklenen 9408, alinan 9403, kilit bekleyen 0) | B 5/5 (eklenen 8266, alinan 8261, kilit bekleyen 0) | bekleyen is parcacigi=3, kilitlenme=0
+[   60.007] Sure doldu, is parcaciklari durduruluyor...
+[   60.072] DURUM: A 5/5 (eklenen 10239, alinan 10234, kilit bekleyen 0) | B 5/5 (eklenen 8999, alinan 8994, kilit bekleyen 0) | bekleyen is parcacigi=3, kilitlenme=0
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.11 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      3518      0          24.27      40.4     10.07            0
+  P2    uretici      3635      0          23.18      38.6     9.77             0
+  P3    uretici      2335      0          36.31      60.4     22.09            0
+  P4    uretici      2342      0          36.35      60.5     21.95            0
+  C1    donusturucu  2212      2213       37.52      62.4     23.57            0
+  C2    donusturucu  3086      3087       28.62      47.6     13.65            0
+  C3    donusturucu  2110      2111       38.63      64.3     24.45            0
+  C4    tuketici     0         5910       0.02       0.0      0.86             0
+  C5    tuketici     0         5907       0.01       0.0      0.80             0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     5      10239     10234      5      29.20                  0
+  B     5      8999      8994       5      33.28                  0
+
+Kaynak cekismesi (kilit istekleri):
+  Kilit   Istek     Beklemeli   Oran
+  A       20473     155         %0.8
+  B       17993     105         %0.6
+
+Performans ozeti:
+  Verim (throughput)          : 319.9 tuketim/sn  (320.1 uretim/sn)
+  Ort. bloke suresi / is parc.: 24.99 sn  (calisma suresinin %41.6'i)
+  CPU kullanimi               : 1.51 sn CPU, %2.5 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

@@ -1,0 +1,49 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 6
+P1    uretici           -> A       her 10 ms
+P2    uretici           -> A       her 10 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney1.log
+[    5.007] DURUM: A 1/6 (eklenen 985, alinan 984, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   10.013] DURUM: A 0/6 (eklenen 1970, alinan 1970, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   15.020] DURUM: A 1/6 (eklenen 2957, alinan 2956, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   20.026] DURUM: A 1/6 (eklenen 3944, alinan 3943, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   25.033] DURUM: A 1/6 (eklenen 4930, alinan 4929, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   30.039] DURUM: A 2/6 (eklenen 5917, alinan 5915, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   35.044] DURUM: A 4/6 (eklenen 6905, alinan 6901, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   40.052] DURUM: A 4/6 (eklenen 7894, alinan 7890, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   45.059] DURUM: A 4/6 (eklenen 8881, alinan 8877, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   50.067] DURUM: A 4/6 (eklenen 9868, alinan 9864, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   55.072] DURUM: A 6/6 (eklenen 10857, alinan 10851, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+[   60.009] Sure doldu, is parcaciklari durduruluyor...
+[   60.080] DURUM: A 5/6 (eklenen 11830, alinan 11825, kilit bekleyen 0) | bekleyen is parcacigi=0, kilitlenme=0
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.08 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      5914      0          0.00       0.0      0.05             0
+  P2    uretici      5916      0          0.00       0.0      0.02             0
+  C1    tuketici     0         5913       0.04       0.1      0.12             0
+  C2    tuketici     0         5912       0.03       0.1      0.15             0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     6      11830     11825      5      13.09                  0
+
+Kaynak cekismesi (kilit istekleri):
+  Kilit   Istek     Beklemeli   Oran
+  A       23655     138         %0.6
+
+Performans ozeti:
+  Verim (throughput)          : 196.8 tuketim/sn  (196.9 uretim/sn)
+  Ort. bloke suresi / is parc.: 0.02 sn  (calisma suresinin %0.0'i)
+  CPU kullanimi               : 0.90 sn CPU, %1.5 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

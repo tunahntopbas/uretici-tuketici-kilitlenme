@@ -1,0 +1,3000 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 6
+P1    uretici           -> A       her 10 ms
+P2    uretici           -> A       her 10 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney1.log
+[    0.002] C2, A tamponu BOS, bekliyor
+[    0.002] C1, A tamponu BOS, bekliyor
+[    0.012] P1, A kilidini aldi
+[    0.012] P1, 666 uretti -> A (1/6)
+[    0.012] P2, A kilidini bekliyor (kilit sahibi: P1)
+[    0.012] P1, A kilidini birakti
+[    0.012] C2, A kilidini aldi
+[    0.012] C2, A tamponundan 666 tuketti (0/6)
+[    0.012] C2, A kilidini birakti
+[    0.012] P2, A kilidini aldi
+[    0.012] P2, 443 uretti -> A (1/6)
+[    0.012] P2, A kilidini birakti
+[    0.012] C1, A kilidini aldi
+[    0.012] C1, A tamponundan 443 tuketti (0/6)
+[    0.012] C1, A kilidini birakti
+[    0.022] P1, A kilidini aldi
+[    0.022] P1, 995 uretti -> A (1/6)
+[    0.022] P1, A kilidini birakti
+[    0.022] C2, A kilidini aldi
+[    0.022] C2, A tamponundan 995 tuketti (0/6)
+[    0.022] C2, A kilidini birakti
+[    0.022] P2, A kilidini aldi
+[    0.022] P2, 640 uretti -> A (1/6)
+[    0.022] P2, A kilidini birakti
+[    0.022] C1, A tamponu BOS, bekliyor
+[    0.022] C1, A kilidini aldi
+[    0.022] C1, A tamponundan 640 tuketti (0/6)
+[    0.022] C1, A kilidini birakti
+[    0.032] P1, A kilidini aldi
+[    0.032] P1, 940 uretti -> A (1/6)
+[    0.032] P1, A kilidini birakti
+[    0.032] C2, A kilidini aldi
+[    0.032] C2, A tamponundan 940 tuketti (0/6)
+[    0.032] C2, A kilidini birakti
+[    0.032] P2, A kilidini aldi
+[    0.032] P2, 316 uretti -> A (1/6)
+[    0.032] P2, A kilidini birakti
+[    0.032] C1, A kilidini aldi
+[    0.032] C1, A tamponundan 316 tuketti (0/6)
+[    0.032] C1, A kilidini birakti
+[    0.042] P1, A kilidini aldi
+[    0.042] P1, 519 uretti -> A (1/6)
+[    0.042] P1, A kilidini birakti
+[    0.042] C2, A kilidini aldi
+[    0.042] C2, A tamponundan 519 tuketti (0/6)
+[    0.042] C2, A kilidini birakti
+[    0.042] P2, A kilidini aldi
+[    0.042] P2, 47 uretti -> A (1/6)
+[    0.042] P2, A kilidini birakti
+[    0.042] C1, A kilidini aldi
+[    0.042] C1, A tamponundan 47 tuketti (0/6)
+[    0.042] C1, A kilidini birakti
+[    0.052] P1, A kilidini aldi
+[    0.052] P1, 156 uretti -> A (1/6)
+[    0.052] P1, A kilidini birakti
+[    0.052] P2, A kilidini bekliyor (kilit sahibi: C2)
+[    0.052] C2, A kilidini aldi
+[    0.052] C2, A tamponundan 156 tuketti (0/6)
+[    0.052] C2, A kilidini birakti
+[    0.052] P2, A kilidini aldi
+[    0.052] P2, 671 uretti -> A (1/6)
+[    0.052] P2, A kilidini birakti
+[    0.052] C1, A kilidini aldi
+[    0.052] C1, A tamponundan 671 tuketti (0/6)
+[    0.052] C1, A kilidini birakti
+[    0.062] P1, A kilidini aldi
+[    0.062] P1, 384 uretti -> A (1/6)
+[    0.062] P1, A kilidini birakti
+[    0.063] P2, A kilidini aldi
+[    0.063] P2, 711 uretti -> A (2/6)
+[    0.063] P2, A kilidini birakti
+[    0.063] C2, A tamponu BOS, bekliyor
+[    0.063] C2, A kilidini aldi
+[    0.063] C2, A tamponundan 384 tuketti (1/6)
+[    0.063] C2, A kilidini birakti
+[    0.063] C1, A kilidini bekliyor (kilit sahibi: P2)
+[    0.063] C1, A kilidini aldi
+[    0.063] C1, A tamponundan 711 tuketti (0/6)
+[    0.063] C1, A kilidini birakti
+[    0.072] P1, A kilidini aldi
+[    0.072] P1, 409 uretti -> A (1/6)
+[    0.072] P1, A kilidini birakti
+[    0.073] P2, A kilidini aldi
+[    0.073] P2, 188 uretti -> A (2/6)
+[    0.073] P2, A kilidini birakti
+[    0.073] C2, A kilidini aldi
+[    0.073] C2, A tamponundan 409 tuketti (1/6)
+[    0.073] C2, A kilidini birakti
+[    0.073] C1, A kilidini aldi
+[    0.073] C1, A tamponundan 188 tuketti (0/6)
+[    0.073] C1, A kilidini birakti
+[    0.083] P1, A kilidini aldi
+[    0.083] P1, 454 uretti -> A (1/6)
+[    0.083] P1, A kilidini birakti
+[    0.083] P2, A kilidini aldi
+[    0.083] P2, 738 uretti -> A (2/6)
+[    0.083] P2, A kilidini birakti
+[    0.083] C2, A kilidini aldi
+[    0.083] C2, A tamponundan 454 tuketti (1/6)
+[    0.083] C2, A kilidini birakti
+[    0.083] C1, A kilidini bekliyor (kilit sahibi: C2)
+[    0.083] C1, A kilidini aldi
+[    0.083] C1, A tamponundan 738 tuketti (0/6)
+[    0.083] C1, A kilidini birakti
+[    0.093] P1, A kilidini aldi
+[    0.093] P1, 2 uretti -> A (1/6)
+[    0.093] P1, A kilidini birakti
+[    0.093] P2, A kilidini aldi
+[    0.093] P2, 209 uretti -> A (2/6)
+[    0.093] P2, A kilidini birakti
+[    0.093] C1, A kilidini aldi
+[    0.093] C1, A tamponundan 2 tuketti (1/6)
+[    0.093] C1, A kilidini birakti
+[    0.093] C2, A kilidini aldi
+[    0.093] C2, A tamponundan 209 tuketti (0/6)
+[    0.093] C2, A kilidini birakti
+[    0.103] P1, A kilidini aldi
+[    0.103] P1, 345 uretti -> A (1/6)
+[    0.103] P1, A kilidini birakti
+[    0.103] P2, A kilidini aldi
+[    0.103] P2, 860 uretti -> A (2/6)
+[    0.103] P2, A kilidini birakti
+[    0.103] C2, A kilidini aldi
+[    0.103] C2, A tamponundan 345 tuketti (1/6)
+[    0.103] C2, A kilidini birakti
+[    0.105] C1, A kilidini aldi
+[    0.105] C1, A tamponundan 860 tuketti (0/6)
+[    0.105] C1, A kilidini birakti
+[    0.113] P1, A kilidini aldi
+[    0.113] P1, 686 uretti -> A (1/6)
+[    0.113] P1, A kilidini birakti
+[    0.113] P2, A kilidini aldi
+[    0.113] P2, 334 uretti -> A (2/6)
+[    0.113] P2, A kilidini birakti
+[    0.114] C2, A kilidini aldi
+[    0.114] C2, A tamponundan 686 tuketti (1/6)
+[    0.114] C2, A kilidini birakti
+[    0.115] C1, A kilidini aldi
+[    0.115] C1, A tamponundan 334 tuketti (0/6)
+[    0.115] C1, A kilidini birakti
+[    0.123] P1, A kilidini aldi
+[    0.123] P1, 541 uretti -> A (1/6)
+[    0.123] P1, A kilidini birakti
+[    0.124] P2, A kilidini aldi
+[    0.124] P2, 85 uretti -> A (2/6)
+[    0.124] P2, A kilidini birakti
+[    0.124] C2, A kilidini aldi
+[    0.124] C2, A tamponundan 541 tuketti (1/6)
+[    0.124] C2, A kilidini birakti
+[    0.125] C1, A kilidini aldi
+[    0.125] C1, A tamponundan 85 tuketti (0/6)
+[    0.125] C1, A kilidini birakti
+[    0.133] P1, A kilidini aldi
+[    0.133] P1, 554 uretti -> A (1/6)
+[    0.133] P1, A kilidini birakti
+[    0.134] P2, A kilidini aldi
+[    0.134] P2, 572 uretti -> A (2/6)
+[    0.134] P2, A kilidini birakti
+[    0.134] C2, A kilidini aldi
+[    0.134] C2, A tamponundan 554 tuketti (1/6)
+[    0.134] C2, A kilidini birakti
+[    0.136] C1, A kilidini aldi
+[    0.136] C1, A tamponundan 572 tuketti (0/6)
+[    0.136] C1, A kilidini birakti
+[    0.143] P1, A kilidini aldi
+[    0.144] P1, 280 uretti -> A (1/6)
+[    0.144] P1, A kilidini birakti
+[    0.144] P2, A kilidini aldi
+[    0.144] P2, 848 uretti -> A (2/6)
+[    0.144] P2, A kilidini birakti
+[    0.144] C2, A kilidini aldi
+[    0.144] C2, A tamponundan 280 tuketti (1/6)
+[    0.144] C2, A kilidini birakti
+[    0.146] C1, A kilidini aldi
+[    0.146] C1, A tamponundan 848 tuketti (0/6)
+[    0.146] C1, A kilidini birakti
+[    0.154] P1, A kilidini aldi
+[    0.154] P1, 914 uretti -> A (1/6)
+[    0.154] P1, A kilidini birakti
+[    0.154] P2, A kilidini aldi
+[    0.154] P2, 252 uretti -> A (2/6)
+[    0.154] P2, A kilidini birakti
+[    0.154] C2, A kilidini aldi
+[    0.154] C2, A tamponundan 914 tuketti (1/6)
+[    0.154] C2, A kilidini birakti
+[    0.156] C1, A kilidini aldi
+[    0.156] C1, A tamponundan 252 tuketti (0/6)
+[    0.156] C1, A kilidini birakti
+[    0.164] P1, A kilidini aldi
+[    0.164] P1, 76 uretti -> A (1/6)
+[    0.164] P1, A kilidini birakti
+[    0.164] P2, A kilidini aldi
+[    0.164] P2, 913 uretti -> A (2/6)
+[    0.164] P2, A kilidini birakti
+[    0.164] C2, A kilidini aldi
+[    0.164] C2, A tamponundan 76 tuketti (1/6)
+[    0.164] C2, A kilidini birakti
+[    0.166] C1, A kilidini aldi
+[    0.166] C1, A tamponundan 913 tuketti (0/6)
+[    0.166] C1, A kilidini birakti
+[    0.174] P1, A kilidini aldi
+[    0.174] P1, 355 uretti -> A (1/6)
+[    0.174] P1, A kilidini birakti
+[    0.174] P2, A kilidini aldi
+[    0.174] P2, 20 uretti -> A (2/6)
+[    0.174] P2, A kilidini birakti
+[    0.174] C2, A kilidini aldi
+[    0.174] C2, A tamponundan 355 tuketti (1/6)
+[    0.174] C2, A kilidini birakti
+[    0.176] C1, A kilidini aldi
+[    0.176] C1, A tamponundan 20 tuketti (0/6)
+[    0.176] C1, A kilidini birakti
+[    0.184] P1, A kilidini aldi
+[    0.184] P1, 497 uretti -> A (1/6)
+[    0.184] P1, A kilidini birakti
+[    0.184] P2, A kilidini aldi
+[    0.184] P2, 160 uretti -> A (2/6)
+[    0.184] P2, A kilidini birakti
+[    0.184] C2, A kilidini aldi
+[    0.184] C2, A tamponundan 497 tuketti (1/6)
+[    0.184] C2, A kilidini birakti
+[    0.186] C1, A kilidini aldi
+[    0.186] C1, A tamponundan 160 tuketti (0/6)
+[    0.186] C1, A kilidini birakti
+[    0.194] P1, A kilidini aldi
+[    0.194] P1, 512 uretti -> A (1/6)
+[    0.194] P1, A kilidini birakti
+[    0.195] P2, A kilidini aldi
+[    0.195] P2, 177 uretti -> A (2/6)
+[    0.195] P2, A kilidini birakti
+[    0.195] C2, A kilidini aldi
+[    0.195] C2, A tamponundan 512 tuketti (1/6)
+[    0.195] C2, A kilidini birakti
+[    0.196] C1, A kilidini aldi
+[    0.196] C1, A tamponundan 177 tuketti (0/6)
+[    0.196] C1, A kilidini birakti
+[    0.204] P1, A kilidini aldi
+[    0.204] P1, 687 uretti -> A (1/6)
+[    0.204] P1, A kilidini birakti
+[    0.205] C2, A kilidini aldi
+[    0.205] C2, A tamponundan 687 tuketti (0/6)
+[    0.205] C2, A kilidini birakti
+[    0.205] P2, A kilidini aldi
+[    0.205] P2, 917 uretti -> A (1/6)
+[    0.205] P2, A kilidini birakti
+[    0.207] C1, A kilidini aldi
+[    0.207] C1, A tamponundan 917 tuketti (0/6)
+[    0.207] C1, A kilidini birakti
+[    0.215] P1, A kilidini aldi
+[    0.215] P1, 294 uretti -> A (1/6)
+[    0.215] P1, A kilidini birakti
+[    0.215] C2, A kilidini aldi
+[    0.215] C2, A tamponundan 294 tuketti (0/6)
+[    0.215] C2, A kilidini birakti
+[    0.215] P2, A kilidini aldi
+[    0.215] P2, 447 uretti -> A (1/6)
+[    0.215] P2, A kilidini birakti
+[    0.217] C1, A kilidini aldi
+[    0.217] C1, A tamponundan 447 tuketti (0/6)
+[    0.217] C1, A kilidini birakti
+[    0.225] P1, A kilidini aldi
+[    0.225] P1, 85 uretti -> A (1/6)
+[    0.225] P1, A kilidini birakti
+[    0.225] C2, A kilidini aldi
+[    0.225] C2, A tamponundan 85 tuketti (0/6)
+[    0.225] C2, A kilidini birakti
+[    0.225] P2, A kilidini aldi
+[    0.225] P2, 436 uretti -> A (1/6)
+[    0.225] P2, A kilidini birakti
+[    0.227] C1, A kilidini aldi
+[    0.227] C1, A tamponundan 436 tuketti (0/6)
+[    0.227] C1, A kilidini birakti
+[    0.235] P1, A kilidini aldi
+[    0.235] P1, 357 uretti -> A (1/6)
+[    0.235] P1, A kilidini birakti
+[    0.235] C2, A kilidini aldi
+[    0.235] C2, A tamponundan 357 tuketti (0/6)
+[    0.235] C2, A kilidini birakti
+[    0.235] P2, A kilidini aldi
+[    0.235] P2, 344 uretti -> A (1/6)
+[    0.235] P2, A kilidini birakti
+[    0.237] C1, A kilidini aldi
+[    0.237] C1, A tamponundan 344 tuketti (0/6)
+[    0.237] C1, A kilidini birakti
+[    0.245] P1, A kilidini aldi
+[    0.245] P1, 898 uretti -> A (1/6)
+[    0.245] P1, A kilidini birakti
+[    0.245] C2, A kilidini aldi
+[    0.245] C2, A tamponundan 898 tuketti (0/6)
+[    0.245] C2, A kilidini birakti
+[    0.245] P2, A kilidini aldi
+[    0.245] P2, 149 uretti -> A (1/6)
+[    0.245] P2, A kilidini birakti
+[    0.247] C1, A kilidini aldi
+[    0.247] C1, A tamponundan 149 tuketti (0/6)
+[    0.247] C1, A kilidini birakti
+[    0.255] P1, A kilidini aldi
+[    0.255] P1, 5 uretti -> A (1/6)
+[    0.255] P1, A kilidini birakti
+[    0.255] C2, A kilidini aldi
+[    0.255] C2, A tamponundan 5 tuketti (0/6)
+[    0.255] C2, A kilidini birakti
+[    0.256] P2, A kilidini aldi
+[    0.256] P2, 326 uretti -> A (1/6)
+[    0.256] P2, A kilidini birakti
+[    0.257] C1, A kilidini aldi
+[    0.257] C1, A tamponundan 326 tuketti (0/6)
+[    0.257] C1, A kilidini birakti
+[    0.265] P1, A kilidini aldi
+[    0.265] P1, 265 uretti -> A (1/6)
+[    0.265] P1, A kilidini birakti
+[    0.265] C2, A kilidini aldi
+[    0.265] C2, A tamponundan 265 tuketti (0/6)
+[    0.265] C2, A kilidini birakti
+[    0.266] P2, A kilidini aldi
+[    0.266] P2, 294 uretti -> A (1/6)
+[    0.266] P2, A kilidini birakti
+[    0.267] C1, A kilidini aldi
+[    0.267] C1, A tamponundan 294 tuketti (0/6)
+[    0.267] C1, A kilidini birakti
+[    0.276] C2, A tamponu BOS, bekliyor
+[    0.276] P1, A kilidini aldi
+[    0.276] P1, 377 uretti -> A (1/6)
+[    0.276] P1, A kilidini birakti
+[    0.276] C2, A kilidini aldi
+[    0.276] C2, A tamponundan 377 tuketti (0/6)
+[    0.276] C2, A kilidini birakti
+[    0.276] P2, A kilidini aldi
+[    0.276] P2, 951 uretti -> A (1/6)
+[    0.276] P2, A kilidini birakti
+[    0.277] C1, A kilidini aldi
+[    0.277] C1, A tamponundan 951 tuketti (0/6)
+[    0.277] C1, A kilidini birakti
+[    0.286] P1, A kilidini aldi
+[    0.286] P1, 310 uretti -> A (1/6)
+[    0.286] P1, A kilidini birakti
+[    0.286] C2, A kilidini aldi
+[    0.286] C2, A tamponundan 310 tuketti (0/6)
+[    0.286] C2, A kilidini birakti
+[    0.286] P2, A kilidini aldi
+[    0.286] P2, 833 uretti -> A (1/6)
+[    0.286] P2, A kilidini birakti
+[    0.287] C1, A kilidini aldi
+[    0.287] C1, A tamponundan 833 tuketti (0/6)
+[    0.287] C1, A kilidini birakti
+[    0.296] P1, A kilidini aldi
+[    0.296] C2, A tamponu BOS, bekliyor
+[    0.296] P1, 969 uretti -> A (1/6)
+[    0.296] P1, A kilidini birakti
+[    0.296] P2, A kilidini aldi
+[    0.296] P2, 263 uretti -> A (2/6)
+[    0.296] P2, A kilidini birakti
+[    0.296] C2, A kilidini aldi
+[    0.296] C2, A tamponundan 969 tuketti (1/6)
+[    0.296] C2, A kilidini birakti
+[    0.297] C1, A kilidini aldi
+[    0.297] C1, A tamponundan 263 tuketti (0/6)
+[    0.297] C1, A kilidini birakti
+[    0.306] C2, A tamponu BOS, bekliyor
+[    0.306] P1, A kilidini aldi
+[    0.306] P1, 125 uretti -> A (1/6)
+[    0.306] P1, A kilidini birakti
+[    0.306] P2, A kilidini aldi
+[    0.306] P2, 620 uretti -> A (2/6)
+[    0.306] P2, A kilidini birakti
+[    0.306] C2, A kilidini aldi
+[    0.306] C2, A tamponundan 125 tuketti (1/6)
+[    0.306] C2, A kilidini birakti
+[    0.308] C1, A kilidini aldi
+[    0.308] C1, A tamponundan 620 tuketti (0/6)
+[    0.308] C1, A kilidini birakti
+[    0.316] P2, A kilidini aldi
+[    0.316] P2, 583 uretti -> A (1/6)
+[    0.316] P2, A kilidini birakti
+[    0.316] C2, A kilidini aldi
+[    0.316] C2, A tamponundan 583 tuketti (0/6)
+[    0.316] C2, A kilidini birakti
+[    0.316] P1, A kilidini aldi
+[    0.316] P1, 311 uretti -> A (1/6)
+[    0.316] P1, A kilidini birakti
+[    0.318] C1, A kilidini aldi
+[    0.318] C1, A tamponundan 311 tuketti (0/6)
+[    0.318] C1, A kilidini birakti
+[    0.326] P2, A kilidini aldi
+[    0.326] P2, 365 uretti -> A (1/6)
+[    0.326] P2, A kilidini birakti
+[    0.326] C2, A kilidini aldi
+[    0.326] C2, A tamponundan 365 tuketti (0/6)
+[    0.326] C2, A kilidini birakti
+[    0.326] P1, A kilidini aldi
+[    0.326] P1, 330 uretti -> A (1/6)
+[    0.326] P1, A kilidini birakti
+[    0.328] C1, A kilidini aldi
+[    0.328] C1, A tamponundan 330 tuketti (0/6)
+[    0.328] C1, A kilidini birakti
+[    0.336] P2, A kilidini aldi
+[    0.336] P2, 395 uretti -> A (1/6)
+[    0.336] P2, A kilidini birakti
+[    0.337] C2, A kilidini aldi
+[    0.337] C2, A tamponundan 395 tuketti (0/6)
+[    0.337] C2, A kilidini birakti
+[    0.337] P1, A kilidini aldi
+[    0.337] P1, 581 uretti -> A (1/6)
+[    0.337] P1, A kilidini birakti
+[    0.339] C1, A kilidini aldi
+[    0.339] C1, A tamponundan 581 tuketti (0/6)
+[    0.339] C1, A kilidini birakti
+[    0.347] C2, A tamponu BOS, bekliyor
+[    0.347] P2, A kilidini aldi
+[    0.347] P2, 819 uretti -> A (1/6)
+[    0.347] P2, A kilidini birakti
+[    0.347] C2, A kilidini aldi
+[    0.347] C2, A tamponundan 819 tuketti (0/6)
+[    0.347] C2, A kilidini birakti
+[    0.347] P1, A kilidini aldi
+[    0.347] P1, 540 uretti -> A (1/6)
+[    0.347] P1, A kilidini birakti
+[    0.349] C1, A kilidini aldi
+[    0.349] C1, A tamponundan 540 tuketti (0/6)
+[    0.349] C1, A kilidini birakti
+[    0.357] P2, A kilidini aldi
+[    0.357] P2, 489 uretti -> A (1/6)
+[    0.357] P2, A kilidini birakti
+[    0.357] C2, A kilidini aldi
+[    0.357] C2, A tamponundan 489 tuketti (0/6)
+[    0.357] C2, A kilidini birakti
+[    0.357] P1, A kilidini aldi
+[    0.357] P1, 468 uretti -> A (1/6)
+[    0.357] P1, A kilidini birakti
+[    0.359] C1, A kilidini aldi
+[    0.359] C1, A tamponundan 468 tuketti (0/6)
+[    0.359] C1, A kilidini birakti
+[    0.367] P2, A kilidini aldi
+[    0.367] P2, 604 uretti -> A (1/6)
+[    0.367] P2, A kilidini birakti
+[    0.367] P1, A kilidini aldi
+[    0.367] P1, 992 uretti -> A (2/6)
+[    0.367] P1, A kilidini birakti
+[    0.367] C2, A tamponu BOS, bekliyor
+[    0.367] C2, A kilidini aldi
+[    0.367] C2, A tamponundan 604 tuketti (1/6)
+[    0.367] C2, A kilidini birakti
+[    0.369] C1, A kilidini aldi
+[    0.369] C1, A tamponundan 992 tuketti (0/6)
+[    0.369] C1, A kilidini birakti
+[    0.377] P2, A kilidini aldi
+[    0.377] C2, A tamponu BOS, bekliyor
+[    0.377] P1, A kilidini bekliyor (kilit sahibi: P2)
+[    0.377] P2, 623 uretti -> A (1/6)
+[    0.377] P2, A kilidini birakti
+[    0.377] P1, A kilidini aldi
+[    0.377] P1, 668 uretti -> A (2/6)
+[    0.377] P1, A kilidini birakti
+[    0.377] C2, A kilidini aldi
+[    0.377] C2, A tamponundan 623 tuketti (1/6)
+[    0.377] C2, A kilidini birakti
+[    0.379] C1, A kilidini aldi
+[    0.379] C1, A tamponundan 668 tuketti (0/6)
+[    0.379] C1, A kilidini birakti
+[    0.387] C2, A tamponu BOS, bekliyor
+[    0.387] P2, A kilidini aldi
+[    0.387] P2, 177 uretti -> A (1/6)
+[    0.387] P2, A kilidini birakti
+[    0.387] P1, A kilidini aldi
+[    0.387] P1, 191 uretti -> A (2/6)
+[    0.387] P1, A kilidini birakti
+[    0.387] C2, A kilidini aldi
+[    0.387] C2, A tamponundan 177 tuketti (1/6)
+[    0.387] C2, A kilidini birakti
+[    0.389] C1, A kilidini aldi
+[    0.389] C1, A tamponundan 191 tuketti (0/6)
+[    0.389] C1, A kilidini birakti
+[    0.397] P2, A kilidini aldi
+[    0.397] P2, 833 uretti -> A (1/6)
+[    0.397] P2, A kilidini birakti
+[    0.397] C2, A tamponu BOS, bekliyor
+[    0.398] C2, A kilidini aldi
+[    0.398] C2, A tamponundan 833 tuketti (0/6)
+[    0.398] C2, A kilidini birakti
+[    0.398] P1, A kilidini aldi
+[    0.398] P1, 137 uretti -> A (1/6)
+[    0.398] P1, A kilidini birakti
+[    0.399] C1, A kilidini aldi
+[    0.399] C1, A tamponundan 137 tuketti (0/6)
+[    0.399] C1, A kilidini birakti
+[    0.408] C2, A tamponu BOS, bekliyor
+[    0.408] P2, A kilidini aldi
+[    0.408] P2, 43 uretti -> A (1/6)
+[    0.408] P2, A kilidini birakti
+[    0.408] C2, A kilidini aldi
+[    0.408] C2, A tamponundan 43 tuketti (0/6)
+[    0.408] C2, A kilidini birakti
+[    0.408] P1, A kilidini aldi
+[    0.408] P1, 77 uretti -> A (1/6)
+[    0.408] P1, A kilidini birakti
+[    0.409] C1, A kilidini aldi
+[    0.409] C1, A tamponundan 77 tuketti (0/6)
+[    0.409] C1, A kilidini birakti
+[    0.418] P2, A kilidini aldi
+[    0.418] P1, A kilidini bekliyor (kilit sahibi: P2)
+[    0.418] C2, A tamponu BOS, bekliyor
+[    0.418] P2, 235 uretti -> A (1/6)
+[    0.418] P2, A kilidini birakti
+[    0.418] P1, A kilidini aldi
+[    0.418] P1, 802 uretti -> A (2/6)
+[    0.418] P1, A kilidini birakti
+[    0.418] C2, A kilidini aldi
+[    0.418] C2, A tamponundan 235 tuketti (1/6)
+[    0.418] C2, A kilidini birakti
+[    0.419] C1, A kilidini aldi
+[    0.419] C1, A tamponundan 802 tuketti (0/6)
+[    0.419] C1, A kilidini birakti
+[    0.428] P2, A kilidini aldi
+[    0.428] P2, 601 uretti -> A (1/6)
+[    0.428] P2, A kilidini birakti
+[    0.428] P1, A kilidini aldi
+[    0.428] P1, 584 uretti -> A (2/6)
+[    0.428] P1, A kilidini birakti
+[    0.428] C2, A kilidini aldi
+[    0.428] C2, A tamponundan 601 tuketti (1/6)
+[    0.428] C2, A kilidini birakti
+[    0.430] C1, A kilidini aldi
+[    0.430] C1, A tamponundan 584 tuketti (0/6)
+[    0.430] C1, A kilidini birakti
+[    0.438] P2, A kilidini aldi
+[    0.438] P2, 338 uretti -> A (1/6)
+[    0.438] P2, A kilidini birakti
+[    0.438] C2, A kilidini aldi
+[    0.438] C2, A tamponundan 338 tuketti (0/6)
+[    0.438] C2, A kilidini birakti
+[    0.438] P1, A kilidini aldi
+[    0.438] P1, 665 uretti -> A (1/6)
+[    0.438] P1, A kilidini birakti
+[    0.440] C1, A kilidini aldi
+[    0.440] C1, A tamponundan 665 tuketti (0/6)
+[    0.440] C1, A kilidini birakti
+[    0.448] P2, A kilidini aldi
+[    0.448] P2, 878 uretti -> A (1/6)
+[    0.448] P2, A kilidini birakti
+[    0.448] C2, A kilidini aldi
+[    0.448] C2, A tamponundan 878 tuketti (0/6)
+[    0.448] C2, A kilidini birakti
+[    0.448] P1, A kilidini aldi
+[    0.448] P1, 495 uretti -> A (1/6)
+[    0.448] P1, A kilidini birakti
+[    0.450] C1, A kilidini aldi
+[    0.450] C1, A tamponundan 495 tuketti (0/6)
+[    0.450] C1, A kilidini birakti
+[    0.458] P2, A kilidini aldi
+[    0.458] P2, 221 uretti -> A (1/6)
+[    0.458] P2, A kilidini birakti
+[    0.459] P1, A kilidini aldi
+[    0.459] P1, 36 uretti -> A (2/6)
+[    0.459] P1, A kilidini birakti
+[    0.459] C2, A kilidini aldi
+[    0.459] C2, A tamponundan 221 tuketti (1/6)
+[    0.459] C2, A kilidini birakti
+[    0.460] C1, A kilidini aldi
+[    0.460] C1, A tamponundan 36 tuketti (0/6)
+[    0.460] C1, A kilidini birakti
+[    0.468] P2, A kilidini aldi
+[    0.468] P2, 331 uretti -> A (1/6)
+[    0.468] P2, A kilidini birakti
+[    0.469] P1, A kilidini aldi
+[    0.469] P1, 617 uretti -> A (2/6)
+[    0.469] P1, A kilidini birakti
+[    0.469] C2, A kilidini aldi
+[    0.469] C2, A tamponundan 331 tuketti (1/6)
+[    0.469] C2, A kilidini birakti
+[    0.470] C1, A kilidini aldi
+[    0.470] C1, A tamponundan 617 tuketti (0/6)
+[    0.470] C1, A kilidini birakti
+[    0.478] P2, A kilidini aldi
+[    0.478] P2, 750 uretti -> A (1/6)
+[    0.478] P2, A kilidini birakti
+[    0.479] C2, A kilidini aldi
+[    0.479] C2, A tamponundan 750 tuketti (0/6)
+[    0.479] C2, A kilidini birakti
+[    0.479] P1, A kilidini aldi
+[    0.479] P1, 73 uretti -> A (1/6)
+[    0.479] P1, A kilidini birakti
+[    0.480] C1, A kilidini aldi
+[    0.480] C1, A tamponundan 73 tuketti (0/6)
+[    0.480] C1, A kilidini birakti
+[    0.489] P2, A kilidini aldi
+[    0.489] P2, 596 uretti -> A (1/6)
+[    0.489] P2, A kilidini birakti
+[    0.489] C2, A kilidini aldi
+[    0.489] C2, A tamponundan 596 tuketti (0/6)
+[    0.489] C2, A kilidini birakti
+[    0.489] P1, A kilidini aldi
+[    0.489] P1, 805 uretti -> A (1/6)
+[    0.489] P1, A kilidini birakti
+[    0.490] C1, A kilidini aldi
+[    0.490] C1, A tamponundan 805 tuketti (0/6)
+[    0.490] C1, A kilidini birakti
+[    0.499] P2, A kilidini aldi
+[    0.499] P2, 380 uretti -> A (1/6)
+[    0.499] P2, A kilidini birakti
+[    0.499] C2, A kilidini aldi
+[    0.499] C2, A tamponundan 380 tuketti (0/6)
+[    0.499] C2, A kilidini birakti
+[    0.499] P1, A kilidini aldi
+[    0.499] P1, 705 uretti -> A (1/6)
+[    0.499] P1, A kilidini birakti
+[    0.500] C1, A kilidini aldi
+[    0.500] C1, A tamponundan 705 tuketti (0/6)
+[    0.500] C1, A kilidini birakti
+[    0.509] P2, A kilidini aldi
+[    0.509] P2, 707 uretti -> A (1/6)
+[    0.509] P2, A kilidini birakti
+[    0.509] C2, A kilidini aldi
+[    0.509] C2, A tamponundan 707 tuketti (0/6)
+[    0.509] C2, A kilidini birakti
+[    0.510] P1, A kilidini aldi
+[    0.510] P1, 617 uretti -> A (1/6)
+[    0.510] P1, A kilidini birakti
+[    0.510] C1, A kilidini aldi
+[    0.510] C1, A tamponundan 617 tuketti (0/6)
+[    0.510] C1, A kilidini birakti
+[    0.519] P2, A kilidini aldi
+[    0.519] P2, 770 uretti -> A (1/6)
+[    0.519] P2, A kilidini birakti
+[    0.519] C2, A kilidini aldi
+[    0.519] C2, A tamponundan 770 tuketti (0/6)
+[    0.519] C2, A kilidini birakti
+[    0.520] P1, A kilidini aldi
+[    0.520] P1, 563 uretti -> A (1/6)
+[    0.520] P1, A kilidini birakti
+[    0.520] C1, A kilidini aldi
+[    0.520] C1, A tamponundan 563 tuketti (0/6)
+[    0.520] C1, A kilidini birakti
+[    0.529] P2, A kilidini aldi
+[    0.529] P2, 187 uretti -> A (1/6)
+[    0.529] P2, A kilidini birakti
+[    0.530] C2, A kilidini aldi
+[    0.530] C2, A tamponundan 187 tuketti (0/6)
+[    0.530] C2, A kilidini birakti
+[    0.530] P1, A kilidini aldi
+[    0.530] P1, 232 uretti -> A (1/6)
+[    0.530] P1, A kilidini birakti
+[    0.530] C1, A kilidini aldi
+[    0.530] C1, A tamponundan 232 tuketti (0/6)
+[    0.531] C1, A kilidini birakti
+[    0.539] P2, A kilidini aldi
+[    0.539] P2, 404 uretti -> A (1/6)
+[    0.539] P2, A kilidini birakti
+[    0.540] C2, A kilidini aldi
+[    0.540] C2, A tamponundan 404 tuketti (0/6)
+[    0.540] C2, A kilidini birakti
+[    0.540] P1, A kilidini aldi
+[    0.540] P1, 709 uretti -> A (1/6)
+[    0.540] P1, A kilidini birakti
+[    0.541] C1, A kilidini aldi
+[    0.541] C1, A tamponundan 709 tuketti (0/6)
+[    0.541] C1, A kilidini birakti
+[    0.549] P2, A kilidini aldi
+[    0.549] P2, 862 uretti -> A (1/6)
+[    0.549] P2, A kilidini birakti
+[    0.550] C2, A kilidini aldi
+[    0.550] C2, A tamponundan 862 tuketti (0/6)
+[    0.550] C2, A kilidini birakti
+[    0.550] P1, A kilidini aldi
+[    0.550] P1, 154 uretti -> A (1/6)
+[    0.550] P1, A kilidini birakti
+[    0.551] C1, A kilidini aldi
+[    0.551] C1, A tamponundan 154 tuketti (0/6)
+[    0.551] C1, A kilidini birakti
+[    0.560] P2, A kilidini aldi
+[    0.560] P2, 427 uretti -> A (1/6)
+[    0.560] P2, A kilidini birakti
+[    0.560] C2, A kilidini aldi
+[    0.560] C2, A tamponundan 427 tuketti (0/6)
+[    0.560] C2, A kilidini birakti
+[    0.560] P1, A kilidini aldi
+[    0.560] P1, 672 uretti -> A (1/6)
+[    0.560] P1, A kilidini birakti
+[    0.561] C1, A kilidini aldi
+[    0.561] C1, A tamponundan 672 tuketti (0/6)
+[    0.561] C1, A kilidini birakti
+[    0.570] P2, A kilidini aldi
+[    0.570] P2, 412 uretti -> A (1/6)
+[    0.570] P2, A kilidini birakti
+[    0.570] C2, A kilidini aldi
+[    0.570] C2, A tamponundan 412 tuketti (0/6)
+[    0.570] C2, A kilidini birakti
+[    0.570] P1, A kilidini aldi
+[    0.570] P1, 132 uretti -> A (1/6)
+[    0.570] P1, A kilidini birakti
+[    0.571] C1, A kilidini aldi
+[    0.571] C1, A tamponundan 132 tuketti (0/6)
+[    0.571] C1, A kilidini birakti
+[    0.580] P2, A kilidini aldi
+[    0.580] P2, 933 uretti -> A (1/6)
+[    0.580] P2, A kilidini birakti
+[    0.580] C2, A kilidini aldi
+[    0.580] C2, A tamponundan 933 tuketti (0/6)
+[    0.580] C2, A kilidini birakti
+[    0.581] P1, A kilidini aldi
+[    0.581] P1, 545 uretti -> A (1/6)
+[    0.581] P1, A kilidini birakti
+[    0.581] C1, A kilidini aldi
+[    0.581] C1, A tamponundan 545 tuketti (0/6)
+[    0.581] C1, A kilidini birakti
+[    0.590] P2, A kilidini aldi
+[    0.590] P2, 932 uretti -> A (1/6)
+[    0.590] P2, A kilidini birakti
+[    0.590] C2, A kilidini aldi
+[    0.590] C2, A tamponundan 932 tuketti (0/6)
+[    0.590] C2, A kilidini birakti
+[    0.591] P1, A kilidini aldi
+[    0.591] P1, 541 uretti -> A (1/6)
+[    0.591] P1, A kilidini birakti
+[    0.591] C1, A kilidini aldi
+[    0.591] C1, A tamponundan 541 tuketti (0/6)
+[    0.591] C1, A kilidini birakti
+[    0.600] P2, A kilidini aldi
+[    0.600] P2, 892 uretti -> A (1/6)
+[    0.600] P2, A kilidini birakti
+[    0.600] C2, A kilidini aldi
+[    0.600] C2, A tamponundan 892 tuketti (0/6)
+[    0.600] C2, A kilidini birakti
+[    0.601] P1, A kilidini aldi
+[    0.601] P1, 576 uretti -> A (1/6)
+[    0.601] P1, A kilidini birakti
+[    0.601] C1, A kilidini aldi
+[    0.601] C1, A tamponundan 576 tuketti (0/6)
+[    0.601] C1, A kilidini birakti
+[    0.611] P2, A kilidini aldi
+[    0.611] P2, 556 uretti -> A (1/6)
+[    0.611] P2, A kilidini birakti
+[    0.611] C2, A tamponu BOS, bekliyor
+[    0.611] C2, A kilidini aldi
+[    0.611] C2, A tamponundan 556 tuketti (0/6)
+[    0.611] C2, A kilidini birakti
+[    0.611] P1, A kilidini aldi
+[    0.611] P1, 613 uretti -> A (1/6)
+[    0.611] P1, A kilidini birakti
+[    0.611] C1, A kilidini aldi
+[    0.611] C1, A tamponundan 613 tuketti (0/6)
+[    0.611] C1, A kilidini birakti
+[    0.621] C2, A tamponu BOS, bekliyor
+[    0.621] P2, A kilidini aldi
+[    0.621] P2, 275 uretti -> A (1/6)
+[    0.621] P2, A kilidini birakti
+[    0.621] C2, A kilidini aldi
+[    0.621] C2, A tamponundan 275 tuketti (0/6)
+[    0.621] C2, A kilidini birakti
+[    0.621] P1, A kilidini aldi
+[    0.621] P1, 36 uretti -> A (1/6)
+[    0.621] P1, A kilidini birakti
+[    0.621] C1, A kilidini aldi
+[    0.621] C1, A tamponundan 36 tuketti (0/6)
+[    0.621] C1, A kilidini birakti
+[    0.631] C2, A tamponu BOS, bekliyor
+[    0.631] P2, A kilidini aldi
+[    0.631] P2, 584 uretti -> A (1/6)
+[    0.631] P2, A kilidini birakti
+[    0.631] C2, A kilidini aldi
+[    0.631] C2, A tamponundan 584 tuketti (0/6)
+[    0.631] C2, A kilidini birakti
+[    0.631] C1, A tamponu BOS, bekliyor
+[    0.632] P1, A kilidini aldi
+[    0.632] P1, 993 uretti -> A (1/6)
+[    0.632] P1, A kilidini birakti
+[    0.632] C1, A kilidini aldi
+[    0.632] C1, A tamponundan 993 tuketti (0/6)
+[    0.632] C1, A kilidini birakti
+[    0.641] P2, A kilidini aldi
+[    0.641] P2, 556 uretti -> A (1/6)
+[    0.641] P2, A kilidini birakti
+[    0.641] C2, A kilidini aldi
+[    0.641] C2, A tamponundan 556 tuketti (0/6)
+[    0.641] C2, A kilidini birakti
+[    0.642] P1, A kilidini aldi
+[    0.642] P1, 626 uretti -> A (1/6)
+[    0.642] P1, A kilidini birakti
+[    0.642] C1, A kilidini aldi
+[    0.642] C1, A tamponundan 626 tuketti (0/6)
+[    0.642] C1, A kilidini birakti
+[    0.651] P2, A kilidini aldi
+[    0.651] P2, 247 uretti -> A (1/6)
+[    0.651] P2, A kilidini birakti
+[    0.651] C2, A tamponu BOS, bekliyor
+[    0.651] C2, A kilidini aldi
+[    0.651] C2, A tamponundan 247 tuketti (0/6)
+[    0.651] C2, A kilidini birakti
+[    0.652] P1, A kilidini aldi
+[    0.652] P1, 226 uretti -> A (1/6)
+[    0.652] P1, A kilidini birakti
+[    0.652] C1, A kilidini aldi
+[    0.652] C1, A tamponundan 226 tuketti (0/6)
+[    0.652] C1, A kilidini birakti
+[    0.661] P2, A kilidini aldi
+[    0.661] C2, A tamponu BOS, bekliyor
+[    0.661] P2, 780 uretti -> A (1/6)
+[    0.662] P2, A kilidini birakti
+[    0.662] C2, A kilidini aldi
+[    0.662] C2, A tamponundan 780 tuketti (0/6)
+[    0.662] C2, A kilidini birakti
+[    0.662] P1, A kilidini aldi
+[    0.662] P1, 248 uretti -> A (1/6)
+[    0.662] P1, A kilidini birakti
+[    0.662] C1, A kilidini aldi
+[    0.662] C1, A tamponundan 248 tuketti (0/6)
+[    0.662] C1, A kilidini birakti
+[    0.672] P2, A kilidini aldi
+[    0.672] P2, 952 uretti -> A (1/6)
+[    0.672] P2, A kilidini birakti
+[    0.672] C2, A kilidini aldi
+[    0.672] C2, A tamponundan 952 tuketti (0/6)
+[    0.672] C2, A kilidini birakti
+[    0.672] C1, A tamponu BOS, bekliyor
+[    0.672] P1, A kilidini aldi
+[    0.673] P1, 14 uretti -> A (1/6)
+[    0.673] P1, A kilidini birakti
+[    0.673] C1, A kilidini aldi
+[    0.673] C1, A tamponundan 14 tuketti (0/6)
+[    0.673] C1, A kilidini birakti
+[    0.682] P2, A kilidini aldi
+[    0.682] P2, 936 uretti -> A (1/6)
+[    0.682] P2, A kilidini birakti
+[    0.682] C2, A kilidini aldi
+[    0.682] C2, A tamponundan 936 tuketti (0/6)
+[    0.682] C2, A kilidini birakti
+[    0.683] C1, A tamponu BOS, bekliyor
+[    0.683] P1, A kilidini aldi
+[    0.683] P1, 412 uretti -> A (1/6)
+[    0.683] P1, A kilidini birakti
+[    0.683] C1, A kilidini aldi
+[    0.683] C1, A tamponundan 412 tuketti (0/6)
+[    0.683] C1, A kilidini birakti
+[    0.692] P2, A kilidini aldi
+[    0.692] P2, 973 uretti -> A (1/6)
+[    0.692] P2, A kilidini birakti
+[    0.692] C2, A kilidini aldi
+[    0.692] C2, A tamponundan 973 tuketti (0/6)
+[    0.692] C2, A kilidini birakti
+[    0.693] C1, A tamponu BOS, bekliyor
+[    0.693] P1, A kilidini aldi
+[    0.693] P1, 956 uretti -> A (1/6)
+[    0.693] P1, A kilidini birakti
+[    0.693] C1, A kilidini aldi
+[    0.693] C1, A tamponundan 956 tuketti (0/6)
+[    0.693] C1, A kilidini birakti
+[    0.702] P2, A kilidini aldi
+[    0.702] P2, 428 uretti -> A (1/6)
+[    0.702] P2, A kilidini birakti
+[    0.702] C2, A kilidini aldi
+[    0.702] C2, A tamponundan 428 tuketti (0/6)
+[    0.702] C2, A kilidini birakti
+[    0.703] C1, A tamponu BOS, bekliyor
+[    0.703] P1, A kilidini aldi
+[    0.703] P1, 252 uretti -> A (1/6)
+[    0.703] P1, A kilidini birakti
+[    0.703] C1, A kilidini aldi
+[    0.703] C1, A tamponundan 252 tuketti (0/6)
+[    0.703] C1, A kilidini birakti
+[    0.712] P2, A kilidini aldi
+[    0.712] P2, 381 uretti -> A (1/6)
+[    0.712] P2, A kilidini birakti
+[    0.712] C2, A kilidini aldi
+[    0.712] C2, A tamponundan 381 tuketti (0/6)
+[    0.712] C2, A kilidini birakti
+[    0.713] P1, A kilidini aldi
+[    0.713] P1, 637 uretti -> A (1/6)
+[    0.713] P1, A kilidini birakti
+[    0.713] C1, A kilidini aldi
+[    0.713] C1, A tamponundan 637 tuketti (0/6)
+[    0.713] C1, A kilidini birakti
+[    0.722] P2, A kilidini aldi
+[    0.722] P2, 940 uretti -> A (1/6)
+[    0.722] P2, A kilidini birakti
+[    0.722] C2, A kilidini aldi
+[    0.722] C2, A tamponundan 940 tuketti (0/6)
+[    0.722] C2, A kilidini birakti
+[    0.723] P1, A kilidini aldi
+[    0.723] P1, 169 uretti -> A (1/6)
+[    0.723] P1, A kilidini birakti
+[    0.723] C1, A tamponu BOS, bekliyor
+[    0.723] C1, A kilidini aldi
+[    0.723] C1, A tamponundan 169 tuketti (0/6)
+[    0.723] C1, A kilidini birakti
+[    0.733] C2, A tamponu BOS, bekliyor
+[    0.733] P2, A kilidini aldi
+[    0.733] P2, 977 uretti -> A (1/6)
+[    0.733] P2, A kilidini birakti
+[    0.733] C2, A kilidini aldi
+[    0.733] C2, A tamponundan 977 tuketti (0/6)
+[    0.733] C2, A kilidini birakti
+[    0.733] C1, A tamponu BOS, bekliyor
+[    0.733] P1, A kilidini aldi
+[    0.734] P1, 515 uretti -> A (1/6)
+[    0.734] P1, A kilidini birakti
+[    0.734] C1, A kilidini aldi
+[    0.734] C1, A tamponundan 515 tuketti (0/6)
+[    0.734] C1, A kilidini birakti
+[    0.743] C2, A tamponu BOS, bekliyor
+[    0.743] P2, A kilidini aldi
+[    0.743] P2, 633 uretti -> A (1/6)
+[    0.743] P2, A kilidini birakti
+[    0.743] C2, A kilidini aldi
+[    0.743] C2, A tamponundan 633 tuketti (0/6)
+[    0.743] C2, A kilidini birakti
+[    0.744] C1, A tamponu BOS, bekliyor
+[    0.744] P1, A kilidini aldi
+[    0.744] P1, 812 uretti -> A (1/6)
+[    0.744] P1, A kilidini birakti
+[    0.744] C1, A kilidini aldi
+[    0.744] C1, A tamponundan 812 tuketti (0/6)
+[    0.744] C1, A kilidini birakti
+[    0.753] C2, A tamponu BOS, bekliyor
+[    0.753] P2, A kilidini aldi
+[    0.753] P2, 561 uretti -> A (1/6)
+[    0.753] P2, A kilidini birakti
+[    0.753] C2, A kilidini aldi
+[    0.753] C2, A tamponundan 561 tuketti (0/6)
+[    0.753] C2, A kilidini birakti
+[    0.754] C1, A tamponu BOS, bekliyor
+[    0.754] P1, A kilidini aldi
+[    0.754] P1, 316 uretti -> A (1/6)
+[    0.754] P1, A kilidini birakti
+[    0.754] C1, A kilidini aldi
+[    0.754] C1, A tamponundan 316 tuketti (0/6)
+[    0.754] C1, A kilidini birakti
+[    0.763] P2, A kilidini aldi
+[    0.763] P2, 522 uretti -> A (1/6)
+[    0.763] P2, A kilidini birakti
+[    0.763] C2, A kilidini aldi
+[    0.763] C2, A tamponundan 522 tuketti (0/6)
+[    0.763] C2, A kilidini birakti
+[    0.764] C1, A tamponu BOS, bekliyor
+[    0.764] P1, A kilidini aldi
+[    0.764] P1, 709 uretti -> A (1/6)
+[    0.764] P1, A kilidini birakti
+[    0.764] C1, A kilidini aldi
+[    0.764] C1, A tamponundan 709 tuketti (0/6)
+[    0.764] C1, A kilidini birakti
+[    0.773] P2, A kilidini aldi
+[    0.773] P2, 365 uretti -> A (1/6)
+[    0.773] P2, A kilidini birakti
+[    0.773] C2, A kilidini aldi
+[    0.773] C2, A tamponundan 365 tuketti (0/6)
+[    0.773] C2, A kilidini birakti
+[    0.774] C1, A tamponu BOS, bekliyor
+[    0.774] P1, A kilidini aldi
+[    0.774] P1, 126 uretti -> A (1/6)
+[    0.774] P1, A kilidini birakti
+[    0.774] C1, A kilidini aldi
+[    0.774] C1, A tamponundan 126 tuketti (0/6)
+[    0.774] C1, A kilidini birakti
+[    0.783] P2, A kilidini aldi
+[    0.783] P2, 101 uretti -> A (1/6)
+[    0.783] P2, A kilidini birakti
+[    0.783] C2, A kilidini aldi
+[    0.783] C2, A tamponundan 101 tuketti (0/6)
+[    0.783] C2, A kilidini birakti
+[    0.784] C1, A tamponu BOS, bekliyor
+[    0.784] P1, A kilidini aldi
+[    0.784] P1, 946 uretti -> A (1/6)
+[    0.784] P1, A kilidini birakti
+[    0.784] C1, A kilidini aldi
+[    0.784] C1, A tamponundan 946 tuketti (0/6)
+[    0.784] C1, A kilidini birakti
+[    0.794] P2, A kilidini aldi
+[    0.794] P2, 483 uretti -> A (1/6)
+[    0.794] P2, A kilidini birakti
+[    0.794] C2, A kilidini aldi
+[    0.794] C2, A tamponundan 483 tuketti (0/6)
+[    0.794] C2, A kilidini birakti
+[    0.795] C1, A tamponu BOS, bekliyor
+[    0.795] P1, A kilidini aldi
+[    0.795] P1, 978 uretti -> A (1/6)
+[    0.795] P1, A kilidini birakti
+[    0.795] C1, A kilidini aldi
+[    0.795] C1, A tamponundan 978 tuketti (0/6)
+[    0.795] C1, A kilidini birakti
+[    0.804] P2, A kilidini aldi
+[    0.804] P2, 863 uretti -> A (1/6)
+[    0.804] P2, A kilidini birakti
+[    0.804] C2, A kilidini aldi
+[    0.804] C2, A tamponundan 863 tuketti (0/6)
+[    0.804] C2, A kilidini birakti
+[    0.805] C1, A tamponu BOS, bekliyor
+[    0.805] P1, A kilidini aldi
+[    0.805] P1, 331 uretti -> A (1/6)
+[    0.805] P1, A kilidini birakti
+[    0.805] C1, A kilidini aldi
+[    0.805] C1, A tamponundan 331 tuketti (0/6)
+[    0.805] C1, A kilidini birakti
+[    0.814] P2, A kilidini aldi
+[    0.814] P2, 263 uretti -> A (1/6)
+[    0.814] P2, A kilidini birakti
+[    0.814] C2, A kilidini aldi
+[    0.814] C2, A tamponundan 263 tuketti (0/6)
+[    0.814] C2, A kilidini birakti
+[    0.815] P1, A kilidini aldi
+[    0.815] P1, 119 uretti -> A (1/6)
+[    0.815] P1, A kilidini birakti
+[    0.815] C1, A kilidini aldi
+[    0.815] C1, A tamponundan 119 tuketti (0/6)
+[    0.815] C1, A kilidini birakti
+[    0.824] P2, A kilidini aldi
+[    0.824] P2, 240 uretti -> A (1/6)
+[    0.824] P2, A kilidini birakti
+[    0.824] C2, A kilidini aldi
+[    0.824] C2, A tamponundan 240 tuketti (0/6)
+[    0.824] C2, A kilidini birakti
+[    0.825] C1, A tamponu BOS, bekliyor
+[    0.825] P1, A kilidini aldi
+[    0.825] P1, 147 uretti -> A (1/6)
+[    0.825] P1, A kilidini birakti
+[    0.825] C1, A kilidini aldi
+[    0.825] C1, A tamponundan 147 tuketti (0/6)
+[    0.825] C1, A kilidini birakti
+[    0.834] P2, A kilidini aldi
+[    0.834] P2, 292 uretti -> A (1/6)
+[    0.834] P2, A kilidini birakti
+[    0.834] C2, A kilidini aldi
+[    0.834] C2, A tamponundan 292 tuketti (0/6)
+[    0.834] C2, A kilidini birakti
+[    0.835] C1, A tamponu BOS, bekliyor
+[    0.835] P1, A kilidini aldi
+[    0.835] P1, 760 uretti -> A (1/6)
+[    0.835] P1, A kilidini birakti
+[    0.835] C1, A kilidini aldi
+[    0.835] C1, A tamponundan 760 tuketti (0/6)
+[    0.835] C1, A kilidini birakti
+[    0.844] P2, A kilidini aldi
+[    0.844] P2, 33 uretti -> A (1/6)
+[    0.844] P2, A kilidini birakti
+[    0.844] C2, A kilidini aldi
+[    0.844] C2, A tamponundan 33 tuketti (0/6)
+[    0.844] C2, A kilidini birakti
+[    0.845] C1, A tamponu BOS, bekliyor
+[    0.846] P1, A kilidini aldi
+[    0.846] P1, 160 uretti -> A (1/6)
+[    0.846] P1, A kilidini birakti
+[    0.846] C1, A kilidini aldi
+[    0.846] C1, A tamponundan 160 tuketti (0/6)
+[    0.846] C1, A kilidini birakti
+[    0.854] P2, A kilidini aldi
+[    0.854] P2, 937 uretti -> A (1/6)
+[    0.854] P2, A kilidini birakti
+[    0.854] C2, A kilidini aldi
+[    0.854] C2, A tamponundan 937 tuketti (0/6)
+[    0.854] C2, A kilidini birakti
+[    0.856] C1, A tamponu BOS, bekliyor
+[    0.856] P1, A kilidini aldi
+[    0.856] P1, 720 uretti -> A (1/6)
+[    0.856] P1, A kilidini birakti
+[    0.856] C1, A kilidini aldi
+[    0.856] C1, A tamponundan 720 tuketti (0/6)
+[    0.856] C1, A kilidini birakti
+[    0.864] P2, A kilidini aldi
+[    0.864] P2, 115 uretti -> A (1/6)
+[    0.864] P2, A kilidini birakti
+[    0.864] C2, A kilidini aldi
+[    0.864] C2, A tamponundan 115 tuketti (0/6)
+[    0.864] C2, A kilidini birakti
+[    0.866] C1, A tamponu BOS, bekliyor
+[    0.866] P1, A kilidini aldi
+[    0.866] P1, 473 uretti -> A (1/6)
+[    0.866] P1, A kilidini birakti
+[    0.866] C1, A kilidini aldi
+[    0.866] C1, A tamponundan 473 tuketti (0/6)
+[    0.866] C1, A kilidini birakti
+[    0.874] P2, A kilidini aldi
+[    0.874] P2, 135 uretti -> A (1/6)
+[    0.874] P2, A kilidini birakti
+[    0.875] C2, A kilidini aldi
+[    0.875] C2, A tamponundan 135 tuketti (0/6)
+[    0.875] C2, A kilidini birakti
+[    0.876] C1, A tamponu BOS, bekliyor
+[    0.876] P1, A kilidini aldi
+[    0.876] P1, 3 uretti -> A (1/6)
+[    0.876] P1, A kilidini birakti
+[    0.876] C1, A kilidini aldi
+[    0.876] C1, A tamponundan 3 tuketti (0/6)
+[    0.876] C1, A kilidini birakti
+[    0.884] P2, A kilidini aldi
+[    0.884] P2, 281 uretti -> A (1/6)
+[    0.884] P2, A kilidini birakti
+[    0.885] C2, A kilidini aldi
+[    0.885] C2, A tamponundan 281 tuketti (0/6)
+[    0.885] C2, A kilidini birakti
+[    0.886] C1, A tamponu BOS, bekliyor
+[    0.886] P1, A kilidini aldi
+[    0.886] P1, 543 uretti -> A (1/6)
+[    0.886] P1, A kilidini birakti
+[    0.886] C1, A kilidini aldi
+[    0.886] C1, A tamponundan 543 tuketti (0/6)
+[    0.886] C1, A kilidini birakti
+[    0.895] P2, A kilidini aldi
+[    0.895] P2, 612 uretti -> A (1/6)
+[    0.895] P2, A kilidini birakti
+[    0.895] C2, A kilidini aldi
+[    0.895] C2, A tamponundan 612 tuketti (0/6)
+[    0.895] C2, A kilidini birakti
+[    0.896] C1, A tamponu BOS, bekliyor
+[    0.896] P1, A kilidini aldi
+[    0.896] P1, 329 uretti -> A (1/6)
+[    0.896] P1, A kilidini birakti
+[    0.896] C1, A kilidini aldi
+[    0.896] C1, A tamponundan 329 tuketti (0/6)
+[    0.896] C1, A kilidini birakti
+[    0.905] P2, A kilidini aldi
+[    0.905] P2, 963 uretti -> A (1/6)
+[    0.905] P2, A kilidini birakti
+[    0.905] C2, A kilidini aldi
+[    0.905] C2, A tamponundan 963 tuketti (0/6)
+[    0.905] C2, A kilidini birakti
+[    0.906] C1, A tamponu BOS, bekliyor
+[    0.906] P1, A kilidini aldi
+[    0.906] P1, 684 uretti -> A (1/6)
+[    0.906] P1, A kilidini birakti
+[    0.907] C1, A kilidini aldi
+[    0.907] C1, A tamponundan 684 tuketti (0/6)
+[    0.907] C1, A kilidini birakti
+[    0.915] P2, A kilidini aldi
+[    0.915] P2, 193 uretti -> A (1/6)
+[    0.915] P2, A kilidini birakti
+[    0.915] C2, A kilidini aldi
+[    0.915] C2, A tamponundan 193 tuketti (0/6)
+[    0.915] C2, A kilidini birakti
+[    0.917] C1, A tamponu BOS, bekliyor
+[    0.917] P1, A kilidini aldi
+[    0.917] P1, 562 uretti -> A (1/6)
+[    0.917] P1, A kilidini birakti
+[    0.917] C1, A kilidini aldi
+[    0.917] C1, A tamponundan 562 tuketti (0/6)
+[    0.917] C1, A kilidini birakti
+[    0.925] P2, A kilidini aldi
+[    0.925] P2, 465 uretti -> A (1/6)
+[    0.925] P2, A kilidini birakti
+[    0.925] C2, A kilidini aldi
+[    0.925] C2, A tamponundan 465 tuketti (0/6)
+[    0.925] C2, A kilidini birakti
+[    0.927] C1, A tamponu BOS, bekliyor
+[    0.927] P1, A kilidini aldi
+[    0.927] P1, 587 uretti -> A (1/6)
+[    0.927] P1, A kilidini birakti
+[    0.927] C1, A kilidini aldi
+[    0.927] C1, A tamponundan 587 tuketti (0/6)
+[    0.927] C1, A kilidini birakti
+[    0.935] P2, A kilidini aldi
+[    0.935] P2, 417 uretti -> A (1/6)
+[    0.935] P2, A kilidini birakti
+[    0.935] C2, A kilidini aldi
+[    0.935] C2, A tamponundan 417 tuketti (0/6)
+[    0.935] C2, A kilidini birakti
+[    0.937] C1, A tamponu BOS, bekliyor
+[    0.937] P1, A kilidini aldi
+[    0.937] P1, 309 uretti -> A (1/6)
+[    0.937] P1, A kilidini birakti
+[    0.937] C1, A kilidini aldi
+[    0.937] C1, A tamponundan 309 tuketti (0/6)
+[    0.937] C1, A kilidini birakti
+[    0.945] P2, A kilidini aldi
+[    0.945] P2, 450 uretti -> A (1/6)
+[    0.945] P2, A kilidini birakti
+[    0.946] C2, A kilidini aldi
+[    0.946] C2, A tamponundan 450 tuketti (0/6)
+[    0.946] C2, A kilidini birakti
+[    0.947] C1, A tamponu BOS, bekliyor
+[    0.947] P1, A kilidini aldi
+[    0.947] P1, 847 uretti -> A (1/6)
+[    0.947] P1, A kilidini birakti
+[    0.947] C1, A kilidini aldi
+[    0.947] C1, A tamponundan 847 tuketti (0/6)
+[    0.947] C1, A kilidini birakti
+[    0.955] P2, A kilidini aldi
+[    0.955] P2, 22 uretti -> A (1/6)
+[    0.955] P2, A kilidini birakti
+[    0.956] C2, A kilidini aldi
+[    0.956] C2, A tamponundan 22 tuketti (0/6)
+[    0.956] C2, A kilidini birakti
+[    0.957] C1, A tamponu BOS, bekliyor
+[    0.957] P1, A kilidini aldi
+[    0.957] P1, 570 uretti -> A (1/6)
+[    0.957] P1, A kilidini birakti
+[    0.957] C1, A kilidini aldi
+[    0.957] C1, A tamponundan 570 tuketti (0/6)
+[    0.957] C1, A kilidini birakti
+[    0.965] P2, A kilidini aldi
+[    0.965] P2, 260 uretti -> A (1/6)
+[    0.965] P2, A kilidini birakti
+[    0.966] C2, A kilidini aldi
+[    0.966] C2, A tamponundan 260 tuketti (0/6)
+[    0.966] C2, A kilidini birakti
+[    0.967] C1, A tamponu BOS, bekliyor
+[    0.967] P1, A kilidini aldi
+[    0.967] P1, 387 uretti -> A (1/6)
+[    0.967] P1, A kilidini birakti
+[    0.968] C1, A kilidini aldi
+[    0.968] C1, A tamponundan 387 tuketti (0/6)
+[    0.968] C1, A kilidini birakti
+[    0.975] P2, A kilidini aldi
+[    0.975] P2, 389 uretti -> A (1/6)
+[    0.975] P2, A kilidini birakti
+[    0.976] C2, A kilidini aldi
+[    0.976] C2, A tamponundan 389 tuketti (0/6)
+[    0.976] C2, A kilidini birakti
+[    0.978] C1, A tamponu BOS, bekliyor
+[    0.978] P1, A kilidini aldi
+[    0.978] P1, 992 uretti -> A (1/6)
+[    0.978] P1, A kilidini birakti
+[    0.978] C1, A kilidini aldi
+[    0.978] C1, A tamponundan 992 tuketti (0/6)
+[    0.978] C1, A kilidini birakti
+[    0.986] P2, A kilidini aldi
+[    0.986] P2, 878 uretti -> A (1/6)
+[    0.986] P2, A kilidini birakti
+[    0.986] C2, A kilidini aldi
+[    0.986] C2, A tamponundan 878 tuketti (0/6)
+[    0.986] C2, A kilidini birakti
+[    0.988] C1, A tamponu BOS, bekliyor
+[    0.988] P1, A kilidini aldi
+[    0.988] P1, 491 uretti -> A (1/6)
+[    0.988] P1, A kilidini birakti
+[    0.988] C1, A kilidini aldi
+[    0.988] C1, A tamponundan 491 tuketti (0/6)
+[    0.988] C1, A kilidini birakti
+[    0.996] P2, A kilidini aldi
+[    0.996] P2, 455 uretti -> A (1/6)
+[    0.996] P2, A kilidini birakti
+[    0.996] C2, A kilidini aldi
+[    0.996] C2, A tamponundan 455 tuketti (0/6)
+[    0.996] C2, A kilidini birakti
+[    0.998] C1, A tamponu BOS, bekliyor
+[    0.998] P1, A kilidini aldi
+[    0.998] P1, 99 uretti -> A (1/6)
+[    0.998] P1, A kilidini birakti
+[    0.998] C1, A kilidini aldi
+[    0.998] C1, A tamponundan 99 tuketti (0/6)
+[    0.998] C1, A kilidini birakti
+[    1.006] P2, A kilidini aldi
+[    1.006] P2, 937 uretti -> A (1/6)
+[    1.006] P2, A kilidini birakti
+[    1.006] C2, A kilidini aldi
+[    1.006] C2, A tamponundan 937 tuketti (0/6)
+[    1.006] C2, A kilidini birakti
+[    1.008] C1, A tamponu BOS, bekliyor
+[    1.008] P1, A kilidini aldi
+[    1.008] P1, 522 uretti -> A (1/6)
+[    1.008] P1, A kilidini birakti
+[    1.008] C1, A kilidini aldi
+[    1.008] C1, A tamponundan 522 tuketti (0/6)
+[    1.008] C1, A kilidini birakti
+[    1.016] P2, A kilidini aldi
+[    1.016] P2, 458 uretti -> A (1/6)
+[    1.016] P2, A kilidini birakti
+[    1.016] C2, A kilidini aldi
+[    1.016] C2, A tamponundan 458 tuketti (0/6)
+[    1.016] C2, A kilidini birakti
+[    1.018] C1, A tamponu BOS, bekliyor
+[    1.018] P1, A kilidini aldi
+[    1.018] P1, 514 uretti -> A (1/6)
+[    1.018] P1, A kilidini birakti
+[    1.018] C1, A kilidini aldi
+[    1.018] C1, A tamponundan 514 tuketti (0/6)
+[    1.018] C1, A kilidini birakti
+[    1.026] P2, A kilidini aldi
+[    1.026] P2, 407 uretti -> A (1/6)
+[    1.026] P2, A kilidini birakti
+[    1.027] C2, A kilidini aldi
+[    1.027] C2, A tamponundan 407 tuketti (0/6)
+[    1.027] C2, A kilidini birakti
+[    1.028] C1, A tamponu BOS, bekliyor
+[    1.028] P1, A kilidini aldi
+[    1.028] P1, 678 uretti -> A (1/6)
+[    1.028] P1, A kilidini birakti
+[    1.028] C1, A kilidini aldi
+[    1.028] C1, A tamponundan 678 tuketti (0/6)
+[    1.028] C1, A kilidini birakti
+[    1.036] P2, A kilidini aldi
+[    1.036] P2, 340 uretti -> A (1/6)
+[    1.036] P2, A kilidini birakti
+[    1.037] C2, A kilidini aldi
+[    1.037] C2, A tamponundan 340 tuketti (0/6)
+[    1.037] C2, A kilidini birakti
+[    1.039] C1, A tamponu BOS, bekliyor
+[    1.039] P1, A kilidini aldi
+[    1.039] P1, 33 uretti -> A (1/6)
+[    1.039] P1, A kilidini birakti
+[    1.039] C1, A kilidini aldi
+[    1.039] C1, A tamponundan 33 tuketti (0/6)
+[    1.039] C1, A kilidini birakti
+[    1.046] P2, A kilidini aldi
+[    1.046] P2, 470 uretti -> A (1/6)
+[    1.046] P2, A kilidini birakti
+[    1.047] C2, A kilidini aldi
+[    1.047] C2, A tamponundan 470 tuketti (0/6)
+[    1.047] C2, A kilidini birakti
+[    1.049] C1, A tamponu BOS, bekliyor
+[    1.049] P1, A kilidini aldi
+[    1.049] P1, 977 uretti -> A (1/6)
+[    1.049] P1, A kilidini birakti
+[    1.049] C1, A kilidini aldi
+[    1.049] C1, A tamponundan 977 tuketti (0/6)
+[    1.049] C1, A kilidini birakti
+[    1.056] P2, A kilidini aldi
+[    1.056] P2, 276 uretti -> A (1/6)
+[    1.056] P2, A kilidini birakti
+[    1.057] C2, A kilidini aldi
+[    1.057] C2, A tamponundan 276 tuketti (0/6)
+[    1.057] C2, A kilidini birakti
+[    1.059] C1, A tamponu BOS, bekliyor
+[    1.060] P1, A kilidini aldi
+[    1.060] P1, 681 uretti -> A (1/6)
+[    1.060] P1, A kilidini birakti
+[    1.060] C1, A kilidini aldi
+[    1.060] C1, A tamponundan 681 tuketti (0/6)
+[    1.060] C1, A kilidini birakti
+[    1.066] P2, A kilidini aldi
+[    1.066] P2, 849 uretti -> A (1/6)
+[    1.066] P2, A kilidini birakti
+[    1.067] C2, A kilidini aldi
+[    1.067] C2, A tamponundan 849 tuketti (0/6)
+[    1.067] C2, A kilidini birakti
+[    1.070] C1, A tamponu BOS, bekliyor
+[    1.070] P1, A kilidini aldi
+[    1.070] P1, 153 uretti -> A (1/6)
+[    1.070] P1, A kilidini birakti
+[    1.070] C1, A kilidini aldi
+[    1.070] C1, A tamponundan 153 tuketti (0/6)
+[    1.070] C1, A kilidini birakti
+[    1.077] P2, A kilidini aldi
+[    1.077] P2, 525 uretti -> A (1/6)
+[    1.077] P2, A kilidini birakti
+[    1.077] C2, A kilidini aldi
+[    1.077] C2, A tamponundan 525 tuketti (0/6)
+[    1.077] C2, A kilidini birakti
+[    1.080] C1, A tamponu BOS, bekliyor
+[    1.080] P1, A kilidini aldi
+[    1.080] P1, 763 uretti -> A (1/6)
+[    1.080] P1, A kilidini birakti
+[    1.080] C1, A kilidini aldi
+[    1.080] C1, A tamponundan 763 tuketti (0/6)
+[    1.080] C1, A kilidini birakti
+[    1.087] P2, A kilidini aldi
+[    1.087] P2, 261 uretti -> A (1/6)
+[    1.087] P2, A kilidini birakti
+[    1.087] C2, A kilidini aldi
+[    1.087] C2, A tamponundan 261 tuketti (0/6)
+[    1.087] C2, A kilidini birakti
+[    1.090] C1, A tamponu BOS, bekliyor
+[    1.090] P1, A kilidini aldi
+[    1.090] P1, 362 uretti -> A (1/6)
+[    1.090] P1, A kilidini birakti
+[    1.090] C1, A kilidini aldi
+[    1.090] C1, A tamponundan 362 tuketti (0/6)
+[    1.090] C1, A kilidini birakti
+[    1.097] P2, A kilidini aldi
+[    1.097] P2, 450 uretti -> A (1/6)
+[    1.097] P2, A kilidini birakti
+[    1.097] C2, A kilidini aldi
+[    1.097] C2, A tamponundan 450 tuketti (0/6)
+[    1.097] C2, A kilidini birakti
+[    1.101] C1, A tamponu BOS, bekliyor
+[    1.101] P1, A kilidini aldi
+[    1.101] P1, 704 uretti -> A (1/6)
+[    1.101] P1, A kilidini birakti
+[    1.101] C1, A kilidini aldi
+[    1.101] C1, A tamponundan 704 tuketti (0/6)
+[    1.101] C1, A kilidini birakti
+[    1.107] P2, A kilidini aldi
+[    1.107] P2, 430 uretti -> A (1/6)
+[    1.107] P2, A kilidini birakti
+[    1.107] C2, A kilidini aldi
+[    1.107] C2, A tamponundan 430 tuketti (0/6)
+[    1.107] C2, A kilidini birakti
+[    1.111] C1, A tamponu BOS, bekliyor
+[    1.111] P1, A kilidini aldi
+[    1.111] P1, 915 uretti -> A (1/6)
+[    1.111] P1, A kilidini birakti
+[    1.111] C1, A kilidini aldi
+[    1.111] C1, A tamponundan 915 tuketti (0/6)
+[    1.111] C1, A kilidini birakti
+[    1.117] P2, A kilidini aldi
+[    1.117] P2, 328 uretti -> A (1/6)
+[    1.117] P2, A kilidini birakti
+[    1.118] C2, A kilidini aldi
+[    1.118] C2, A tamponundan 328 tuketti (0/6)
+[    1.118] C2, A kilidini birakti
+[    1.121] C1, A tamponu BOS, bekliyor
+[    1.121] P1, A kilidini aldi
+[    1.121] P1, 749 uretti -> A (1/6)
+[    1.121] P1, A kilidini birakti
+[    1.121] C1, A kilidini aldi
+[    1.121] C1, A tamponundan 749 tuketti (0/6)
+[    1.121] C1, A kilidini birakti
+[    1.127] P2, A kilidini aldi
+[    1.127] P2, 297 uretti -> A (1/6)
+[    1.127] P2, A kilidini birakti
+[    1.128] C2, A kilidini aldi
+[    1.128] C2, A tamponundan 297 tuketti (0/6)
+[    1.128] C2, A kilidini birakti
+[    1.131] P1, A kilidini aldi
+[    1.131] P1, 854 uretti -> A (1/6)
+[    1.131] P1, A kilidini birakti
+[    1.131] C1, A kilidini aldi
+[    1.131] C1, A tamponundan 854 tuketti (0/6)
+[    1.131] C1, A kilidini birakti
+[    1.137] P2, A kilidini aldi
+[    1.137] P2, 465 uretti -> A (1/6)
+[    1.137] P2, A kilidini birakti
+[    1.138] C2, A kilidini aldi
+[    1.138] C2, A tamponundan 465 tuketti (0/6)
+[    1.138] C2, A kilidini birakti
+[    1.141] P1, A kilidini aldi
+[    1.141] P1, 699 uretti -> A (1/6)
+[    1.141] P1, A kilidini birakti
+[    1.141] C1, A kilidini aldi
+[    1.141] C1, A tamponundan 699 tuketti (0/6)
+[    1.141] C1, A kilidini birakti
+[    1.147] P2, A kilidini aldi
+[    1.147] P2, 722 uretti -> A (1/6)
+[    1.147] P2, A kilidini birakti
+[    1.148] C2, A kilidini aldi
+[    1.148] C2, A tamponundan 722 tuketti (0/6)
+[    1.148] C2, A kilidini birakti
+[    1.151] C1, A tamponu BOS, bekliyor
+[    1.151] P1, A kilidini aldi
+[    1.151] P1, 713 uretti -> A (1/6)
+[    1.151] P1, A kilidini birakti
+[    1.151] C1, A kilidini aldi
+[    1.151] C1, A tamponundan 713 tuketti (0/6)
+[    1.151] C1, A kilidini birakti
+[    1.157] P2, A kilidini aldi
+[    1.157] P2, 122 uretti -> A (1/6)
+[    1.157] P2, A kilidini birakti
+[    1.158] C2, A kilidini aldi
+[    1.158] C2, A tamponundan 122 tuketti (0/6)
+[    1.158] C2, A kilidini birakti
+[    1.161] C1, A tamponu BOS, bekliyor
+[    1.161] P1, A kilidini aldi
+[    1.161] P1, 693 uretti -> A (1/6)
+[    1.161] P1, A kilidini birakti
+[    1.161] C1, A kilidini aldi
+[    1.161] C1, A tamponundan 693 tuketti (0/6)
+[    1.161] C1, A kilidini birakti
+[    1.167] P2, A kilidini aldi
+[    1.167] P2, 5 uretti -> A (1/6)
+[    1.167] P2, A kilidini birakti
+[    1.168] C2, A kilidini aldi
+[    1.168] C2, A tamponundan 5 tuketti (0/6)
+[    1.168] C2, A kilidini birakti
+[    1.172] P1, A kilidini aldi
+[    1.172] C1, A tamponu BOS, bekliyor
+[    1.172] P1, 193 uretti -> A (1/6)
+[    1.172] P1, A kilidini birakti
+[    1.172] C1, A kilidini aldi
+[    1.172] C1, A tamponundan 193 tuketti (0/6)
+[    1.172] C1, A kilidini birakti
+[    1.178] P2, A kilidini aldi
+[    1.178] P2, 863 uretti -> A (1/6)
+[    1.178] P2, A kilidini birakti
+[    1.178] C2, A kilidini aldi
+[    1.178] C2, A tamponundan 863 tuketti (0/6)
+[    1.178] C2, A kilidini birakti
+[    1.182] C1, A tamponu BOS, bekliyor
+[    1.182] P1, A kilidini aldi
+[    1.182] P1, 574 uretti -> A (1/6)
+[    1.182] P1, A kilidini birakti
+[    1.182] C1, A kilidini aldi
+[    1.182] C1, A tamponundan 574 tuketti (0/6)
+[    1.182] C1, A kilidini birakti
+[    1.188] P2, A kilidini aldi
+[    1.188] P2, 636 uretti -> A (1/6)
+[    1.188] P2, A kilidini birakti
+[    1.188] C2, A kilidini aldi
+[    1.188] C2, A tamponundan 636 tuketti (0/6)
+[    1.188] C2, A kilidini birakti
+[    1.192] C1, A tamponu BOS, bekliyor
+[    1.192] P1, A kilidini aldi
+[    1.192] P1, 666 uretti -> A (1/6)
+[    1.192] P1, A kilidini birakti
+[    1.192] C1, A kilidini aldi
+[    1.192] C1, A tamponundan 666 tuketti (0/6)
+[    1.192] C1, A kilidini birakti
+[    1.198] P2, A kilidini aldi
+[    1.198] P2, 62 uretti -> A (1/6)
+[    1.198] P2, A kilidini birakti
+[    1.198] C2, A kilidini aldi
+[    1.198] C2, A tamponundan 62 tuketti (0/6)
+[    1.198] C2, A kilidini birakti
+[    1.202] C1, A tamponu BOS, bekliyor
+[    1.202] P1, A kilidini aldi
+[    1.202] P1, 366 uretti -> A (1/6)
+[    1.202] P1, A kilidini birakti
+[    1.202] C1, A kilidini aldi
+[    1.202] C1, A tamponundan 366 tuketti (0/6)
+[    1.202] C1, A kilidini birakti
+[    1.208] P2, A kilidini aldi
+[    1.208] P2, 633 uretti -> A (1/6)
+[    1.208] P2, A kilidini birakti
+[    1.209] C2, A kilidini aldi
+[    1.209] C2, A tamponundan 633 tuketti (0/6)
+[    1.209] C2, A kilidini birakti
+[    1.212] C1, A tamponu BOS, bekliyor
+[    1.212] P1, A kilidini aldi
+[    1.212] P1, 858 uretti -> A (1/6)
+[    1.212] P1, A kilidini birakti
+[    1.212] C1, A kilidini aldi
+[    1.212] C1, A tamponundan 858 tuketti (0/6)
+[    1.212] C1, A kilidini birakti
+[    1.218] P2, A kilidini aldi
+[    1.218] P2, 116 uretti -> A (1/6)
+[    1.218] P2, A kilidini birakti
+[    1.219] C2, A kilidini aldi
+[    1.219] C2, A tamponundan 116 tuketti (0/6)
+[    1.219] C2, A kilidini birakti
+[    1.222] C1, A tamponu BOS, bekliyor
+[    1.222] P1, A kilidini aldi
+[    1.222] P1, 985 uretti -> A (1/6)
+[    1.222] P1, A kilidini birakti
+[    1.222] C1, A kilidini aldi
+[    1.222] C1, A tamponundan 985 tuketti (0/6)
+[    1.222] C1, A kilidini birakti
+[    1.228] P2, A kilidini aldi
+[    1.228] P2, 56 uretti -> A (1/6)
+[    1.228] P2, A kilidini birakti
+[    1.229] C2, A kilidini aldi
+[    1.229] C2, A tamponundan 56 tuketti (0/6)
+[    1.229] C2, A kilidini birakti
+[    1.233] C1, A tamponu BOS, bekliyor
+[    1.233] P1, A kilidini aldi
+[    1.233] P1, 220 uretti -> A (1/6)
+[    1.233] P1, A kilidini birakti
+[    1.233] C1, A kilidini aldi
+[    1.233] C1, A tamponundan 220 tuketti (0/6)
+[    1.233] C1, A kilidini birakti
+[    1.238] P2, A kilidini aldi
+[    1.238] P2, 702 uretti -> A (1/6)
+[    1.238] P2, A kilidini birakti
+[    1.239] C2, A kilidini aldi
+[    1.239] C2, A tamponundan 702 tuketti (0/6)
+[    1.239] C2, A kilidini birakti
+[    1.243] C1, A tamponu BOS, bekliyor
+[    1.243] P1, A kilidini aldi
+[    1.243] P1, 134 uretti -> A (1/6)
+[    1.243] P1, A kilidini birakti
+[    1.243] C1, A kilidini aldi
+[    1.243] C1, A tamponundan 134 tuketti (0/6)
+[    1.243] C1, A kilidini birakti
+[    1.248] P2, A kilidini aldi
+[    1.248] P2, 509 uretti -> A (1/6)
+[    1.248] P2, A kilidini birakti
+[    1.249] C2, A kilidini aldi
+[    1.249] C2, A tamponundan 509 tuketti (0/6)
+[    1.249] C2, A kilidini birakti
+[    1.253] C1, A tamponu BOS, bekliyor
+[    1.253] P1, A kilidini aldi
+[    1.253] P1, 172 uretti -> A (1/6)
+[    1.253] P1, A kilidini birakti
+[    1.253] C1, A kilidini aldi
+[    1.253] C1, A tamponundan 172 tuketti (0/6)
+[    1.253] C1, A kilidini birakti
+[    1.258] P2, A kilidini aldi
+[    1.258] P2, 881 uretti -> A (1/6)
+[    1.258] P2, A kilidini birakti
+[    1.259] C2, A kilidini aldi
+[    1.259] C2, A tamponundan 881 tuketti (0/6)
+[    1.259] C2, A kilidini birakti
+[    1.263] C1, A tamponu BOS, bekliyor
+[    1.263] P1, A kilidini aldi
+[    1.263] P1, 477 uretti -> A (1/6)
+[    1.263] P1, A kilidini birakti
+[    1.263] C1, A kilidini aldi
+[    1.263] C1, A tamponundan 477 tuketti (0/6)
+[    1.263] C1, A kilidini birakti
+[    1.269] P2, A kilidini aldi
+[    1.269] P2, 166 uretti -> A (1/6)
+[    1.269] P2, A kilidini birakti
+[    1.269] C2, A kilidini aldi
+[    1.269] C2, A tamponundan 166 tuketti (0/6)
+[    1.269] C2, A kilidini birakti
+[    1.273] C1, A tamponu BOS, bekliyor
+[    1.273] P1, A kilidini aldi
+[    1.273] P1, 529 uretti -> A (1/6)
+[    1.273] P1, A kilidini birakti
+[    1.273] C1, A kilidini aldi
+[    1.273] C1, A tamponundan 529 tuketti (0/6)
+[    1.273] C1, A kilidini birakti
+[    1.279] P2, A kilidini aldi
+[    1.279] P2, 324 uretti -> A (1/6)
+[    1.279] P2, A kilidini birakti
+[    1.279] C2, A kilidini aldi
+[    1.279] C2, A tamponundan 324 tuketti (0/6)
+[    1.279] C2, A kilidini birakti
+[    1.283] C1, A tamponu BOS, bekliyor
+[    1.283] P1, A kilidini aldi
+[    1.283] P1, 624 uretti -> A (1/6)
+[    1.283] P1, A kilidini birakti
+[    1.283] C1, A kilidini aldi
+[    1.283] C1, A tamponundan 624 tuketti (0/6)
+[    1.283] C1, A kilidini birakti
+[    1.289] P2, A kilidini aldi
+[    1.289] P2, 922 uretti -> A (1/6)
+[    1.289] P2, A kilidini birakti
+[    1.289] C2, A kilidini aldi
+[    1.289] C2, A tamponundan 922 tuketti (0/6)
+[    1.289] C2, A kilidini birakti
+[    1.293] C1, A tamponu BOS, bekliyor
+[    1.294] P1, A kilidini aldi
+[    1.294] P1, 626 uretti -> A (1/6)
+[    1.294] P1, A kilidini birakti
+[    1.294] C1, A kilidini aldi
+[    1.294] C1, A tamponundan 626 tuketti (0/6)
+[    1.294] C1, A kilidini birakti
+[    1.299] P2, A kilidini aldi
+[    1.299] P2, 157 uretti -> A (1/6)
+[    1.299] P2, A kilidini birakti
+[    1.300] C2, A kilidini aldi
+[    1.300] C2, A tamponundan 157 tuketti (0/6)
+[    1.300] C2, A kilidini birakti
+[    1.304] C1, A tamponu BOS, bekliyor
+[    1.304] P1, A kilidini aldi
+[    1.304] P1, 716 uretti -> A (1/6)
+[    1.304] P1, A kilidini birakti
+[    1.304] C1, A kilidini aldi
+[    1.304] C1, A tamponundan 716 tuketti (0/6)
+[    1.304] C1, A kilidini birakti
+[    1.309] P2, A kilidini aldi
+[    1.309] P2, 921 uretti -> A (1/6)
+[    1.309] P2, A kilidini birakti
+[    1.310] C2, A kilidini aldi
+[    1.310] C2, A tamponundan 921 tuketti (0/6)
+[    1.310] C2, A kilidini birakti
+[    1.314] C1, A tamponu BOS, bekliyor
+[    1.314] P1, A kilidini aldi
+[    1.314] P1, 678 uretti -> A (1/6)
+[    1.314] P1, A kilidini birakti
+[    1.314] C1, A kilidini aldi
+[    1.314] C1, A tamponundan 678 tuketti (0/6)
+[    1.314] C1, A kilidini birakti
+[    1.319] P2, A kilidini aldi
+[    1.319] P2, 543 uretti -> A (1/6)
+[    1.319] P2, A kilidini birakti
+[    1.320] C2, A kilidini aldi
+[    1.320] C2, A tamponundan 543 tuketti (0/6)
+[    1.320] C2, A kilidini birakti
+[    1.324] C1, A tamponu BOS, bekliyor
+[    1.324] P1, A kilidini aldi
+[    1.324] P1, 370 uretti -> A (1/6)
+[    1.324] P1, A kilidini birakti
+[    1.324] C1, A kilidini aldi
+[    1.324] C1, A tamponundan 370 tuketti (0/6)
+[    1.324] C1, A kilidini birakti
+[    1.329] P2, A kilidini aldi
+[    1.329] P2, 323 uretti -> A (1/6)
+[    1.329] P2, A kilidini birakti
+[    1.330] C2, A kilidini aldi
+[    1.330] C2, A tamponundan 323 tuketti (0/6)
+[    1.330] C2, A kilidini birakti
+[    1.334] P1, A kilidini aldi
+[    1.334] P1, 926 uretti -> A (1/6)
+[    1.334] P1, A kilidini birakti
+[    1.334] C1, A kilidini aldi
+[    1.334] C1, A tamponundan 926 tuketti (0/6)
+[    1.334] C1, A kilidini birakti
+[    1.339] P2, A kilidini aldi
+[    1.339] P2, 675 uretti -> A (1/6)
+[    1.339] P2, A kilidini birakti
+[    1.340] C2, A kilidini aldi
+[    1.340] C2, A tamponundan 675 tuketti (0/6)
+[    1.340] C2, A kilidini birakti
+[    1.344] P1, A kilidini aldi
+[    1.344] P1, 90 uretti -> A (1/6)
+[    1.344] P1, A kilidini birakti
+[    1.344] C1, A kilidini aldi
+[    1.344] C1, A tamponundan 90 tuketti (0/6)
+[    1.344] C1, A kilidini birakti
+[    1.349] P2, A kilidini aldi
+[    1.349] P2, 472 uretti -> A (1/6)
+[    1.349] P2, A kilidini birakti
+[    1.350] C2, A kilidini aldi
+[    1.350] C2, A tamponundan 472 tuketti (0/6)
+[    1.350] C2, A kilidini birakti
+[    1.354] P1, A kilidini aldi
+[    1.354] P1, 736 uretti -> A (1/6)
+[    1.354] P1, A kilidini birakti
+[    1.354] C1, A kilidini aldi
+[    1.354] C1, A tamponundan 736 tuketti (0/6)
+[    1.354] C1, A kilidini birakti
+[    1.360] P2, A kilidini aldi
+[    1.361] P2, 565 uretti -> A (1/6)
+[    1.361] P2, A kilidini birakti
+[    1.360] C2, A tamponu BOS, bekliyor
+[    1.361] C2, A kilidini aldi
+[    1.361] C2, A tamponundan 565 tuketti (0/6)
+[    1.361] C2, A kilidini birakti
+[    1.364] P1, A kilidini aldi
+[    1.364] P1, 365 uretti -> A (1/6)
+[    1.364] P1, A kilidini birakti
+[    1.365] C1, A kilidini aldi
+[    1.365] C1, A tamponundan 365 tuketti (0/6)
+[    1.365] C1, A kilidini birakti
+[    1.371] P2, A kilidini aldi
+[    1.371] P2, 695 uretti -> A (1/6)
+[    1.371] P2, A kilidini birakti
+[    1.371] C2, A kilidini aldi
+[    1.371] C2, A tamponundan 695 tuketti (0/6)
+[    1.371] C2, A kilidini birakti
+[    1.375] P1, A kilidini aldi
+[    1.375] P1, 985 uretti -> A (1/6)
+[    1.375] P1, A kilidini birakti
+[    1.375] C1, A kilidini aldi
+[    1.375] C1, A tamponundan 985 tuketti (0/6)
+[    1.375] C1, A kilidini birakti
+[    1.381] P2, A kilidini aldi
+[    1.381] P2, 69 uretti -> A (1/6)
+[    1.381] P2, A kilidini birakti
+[    1.381] C2, A kilidini aldi
+[    1.381] C2, A tamponundan 69 tuketti (0/6)
+[    1.381] C2, A kilidini birakti
+[    1.385] P1, A kilidini aldi
+[    1.385] P1, 334 uretti -> A (1/6)
+[    1.385] P1, A kilidini birakti
+[    1.385] C1, A kilidini aldi
+[    1.385] C1, A tamponundan 334 tuketti (0/6)
+[    1.385] C1, A kilidini birakti
+[    1.391] P2, A kilidini aldi
+[    1.391] P2, 989 uretti -> A (1/6)
+[    1.391] P2, A kilidini birakti
+[    1.391] C2, A kilidini aldi
+[    1.391] C2, A tamponundan 989 tuketti (0/6)
+[    1.391] C2, A kilidini birakti
+[    1.395] P1, A kilidini aldi
+[    1.395] P1, 655 uretti -> A (1/6)
+[    1.395] P1, A kilidini birakti
+[    1.395] C1, A kilidini aldi
+[    1.395] C1, A tamponundan 655 tuketti (0/6)
+[    1.395] C1, A kilidini birakti
+[    1.401] P2, A kilidini aldi
+[    1.401] P2, 701 uretti -> A (1/6)
+[    1.401] P2, A kilidini birakti
+[    1.401] C2, A kilidini aldi
+[    1.401] C2, A tamponundan 701 tuketti (0/6)
+[    1.401] C2, A kilidini birakti
+[    1.405] P1, A kilidini aldi
+[    1.405] P1, 423 uretti -> A (1/6)
+[    1.405] P1, A kilidini birakti
+[    1.405] C1, A kilidini aldi
+[    1.405] C1, A tamponundan 423 tuketti (0/6)
+[    1.405] C1, A kilidini birakti
+[    1.411] P2, A kilidini aldi
+[    1.412] P2, 156 uretti -> A (1/6)
+[    1.412] P2, A kilidini birakti
+[    1.412] C2, A tamponu BOS, bekliyor
+[    1.412] C2, A kilidini aldi
+[    1.412] C2, A tamponundan 156 tuketti (0/6)
+[    1.412] C2, A kilidini birakti
+[    1.415] P1, A kilidini aldi
+[    1.415] P1, 640 uretti -> A (1/6)
+[    1.415] P1, A kilidini birakti
+[    1.415] C1, A kilidini aldi
+[    1.415] C1, A tamponundan 640 tuketti (0/6)
+[    1.415] C1, A kilidini birakti
+[    1.422] P2, A kilidini aldi
+[    1.422] P2, 942 uretti -> A (1/6)
+[    1.422] P2, A kilidini birakti
+[    1.422] C2, A kilidini aldi
+[    1.422] C2, A tamponundan 942 tuketti (0/6)
+[    1.422] C2, A kilidini birakti
+[    1.425] P1, A kilidini aldi
+[    1.425] P1, 504 uretti -> A (1/6)
+[    1.425] P1, A kilidini birakti
+[    1.425] C1, A kilidini aldi
+[    1.425] C1, A tamponundan 504 tuketti (0/6)
+[    1.425] C1, A kilidini birakti
+[    1.432] P2, A kilidini aldi
+[    1.432] P2, 159 uretti -> A (1/6)
+[    1.432] P2, A kilidini birakti
+[    1.432] C2, A kilidini aldi
+[    1.432] C2, A tamponundan 159 tuketti (0/6)
+[    1.432] C2, A kilidini birakti
+[    1.435] P1, A kilidini aldi
+[    1.435] P1, 408 uretti -> A (1/6)
+[    1.435] P1, A kilidini birakti
+[    1.436] C1, A kilidini aldi
+[    1.436] C1, A tamponundan 408 tuketti (0/6)
+[    1.436] C1, A kilidini birakti
+[    1.442] P2, A kilidini aldi
+[    1.442] P2, 306 uretti -> A (1/6)
+[    1.442] P2, A kilidini birakti
+[    1.444] C2, A kilidini aldi
+[    1.444] C2, A tamponundan 306 tuketti (0/6)
+[    1.444] C2, A kilidini birakti
+[    1.445] P1, A kilidini aldi
+[    1.445] P1, 937 uretti -> A (1/6)
+[    1.445] P1, A kilidini birakti
+[    1.446] C1, A kilidini aldi
+[    1.446] C1, A tamponundan 937 tuketti (0/6)
+[    1.446] C1, A kilidini birakti
+[    1.453] P2, A kilidini aldi
+[    1.453] P2, 187 uretti -> A (1/6)
+[    1.453] P2, A kilidini birakti
+[    1.454] C2, A kilidini aldi
+[    1.454] C2, A tamponundan 187 tuketti (0/6)
+[    1.454] C2, A kilidini birakti
+[    1.455] P1, A kilidini aldi
+[    1.455] P1, 962 uretti -> A (1/6)
+[    1.455] P1, A kilidini birakti
+[    1.456] C1, A kilidini aldi
+[    1.456] C1, A tamponundan 962 tuketti (0/6)
+[    1.456] C1, A kilidini birakti
+[    1.463] P2, A kilidini aldi
+[    1.463] P2, 754 uretti -> A (1/6)
+[    1.463] P2, A kilidini birakti
+[    1.464] C2, A kilidini aldi
+[    1.464] C2, A tamponundan 754 tuketti (0/6)
+[    1.464] C2, A kilidini birakti
+[    1.466] P1, A kilidini aldi
+[    1.466] P1, 328 uretti -> A (1/6)
+[    1.466] P1, A kilidini birakti
+[    1.466] C1, A kilidini aldi
+[    1.466] C1, A tamponundan 328 tuketti (0/6)
+[    1.466] C1, A kilidini birakti
+[    1.473] P2, A kilidini aldi
+[    1.473] P2, 192 uretti -> A (1/6)
+[    1.473] P2, A kilidini birakti
+[    1.474] C2, A kilidini aldi
+[    1.474] C2, A tamponundan 192 tuketti (0/6)
+[    1.474] C2, A kilidini birakti
+[    1.476] P1, A kilidini aldi
+[    1.476] P1, 891 uretti -> A (1/6)
+[    1.476] P1, A kilidini birakti
+[    1.476] C1, A kilidini aldi
+[    1.476] C1, A tamponundan 891 tuketti (0/6)
+[    1.476] C1, A kilidini birakti
+[    1.483] P2, A kilidini aldi
+[    1.483] P2, 526 uretti -> A (1/6)
+[    1.483] P2, A kilidini birakti
+[    1.486] P1, A kilidini aldi
+[    1.486] P1, 903 uretti -> A (2/6)
+[    1.486] P1, A kilidini birakti
+[    1.486] C2, A kilidini aldi
+[    1.486] C2, A tamponundan 526 tuketti (1/6)
+[    1.486] C2, A kilidini birakti
+[    1.486] C1, A kilidini aldi
+[    1.486] C1, A tamponundan 903 tuketti (0/6)
+[    1.486] C1, A kilidini birakti
+[    1.493] P2, A kilidini aldi
+[    1.493] P2, 503 uretti -> A (1/6)
+[    1.493] P2, A kilidini birakti
+[    1.496] C2, A kilidini aldi
+[    1.496] C2, A tamponundan 503 tuketti (0/6)
+[    1.496] C2, A kilidini birakti
+[    1.496] P1, A kilidini aldi
+[    1.496] P1, 820 uretti -> A (1/6)
+[    1.496] P1, A kilidini birakti
+[    1.497] C1, A kilidini aldi
+[    1.497] C1, A tamponundan 820 tuketti (0/6)
+[    1.497] C1, A kilidini birakti
+[    1.504] P2, A kilidini aldi
+[    1.504] P2, 814 uretti -> A (1/6)
+[    1.504] P2, A kilidini birakti
+[    1.506] P1, A kilidini aldi
+[    1.506] P1, 195 uretti -> A (2/6)
+[    1.506] P1, A kilidini birakti
+[    1.506] C2, A kilidini bekliyor (kilit sahibi: -)
+[    1.506] C2, A kilidini aldi
+[    1.506] C2, A tamponundan 814 tuketti (1/6)
+[    1.506] C2, A kilidini birakti
+[    1.507] C1, A kilidini aldi
+[    1.507] C1, A tamponundan 195 tuketti (0/6)
+[    1.507] C1, A kilidini birakti
+[    1.514] P2, A kilidini aldi
+[    1.514] P2, 239 uretti -> A (1/6)
+[    1.514] P2, A kilidini birakti
+[    1.516] C2, A kilidini aldi
+[    1.516] C2, A tamponundan 239 tuketti (0/6)
+[    1.516] C2, A kilidini birakti
+[    1.516] P1, A kilidini aldi
+[    1.516] P1, 817 uretti -> A (1/6)
+[    1.516] P1, A kilidini birakti
+[    1.517] C1, A kilidini aldi
+[    1.517] C1, A tamponundan 817 tuketti (0/6)
+[    1.517] C1, A kilidini birakti
+[    1.524] P2, A kilidini aldi
+[    1.524] P2, 116 uretti -> A (1/6)
+[    1.524] P2, A kilidini birakti
+[    1.526] C2, A kilidini aldi
+[    1.526] C2, A tamponundan 116 tuketti (0/6)
+[    1.526] C2, A kilidini birakti
+[    1.527] P1, A kilidini aldi
+[    1.527] P1, 460 uretti -> A (1/6)
+[    1.527] P1, A kilidini birakti
+[    1.527] C1, A kilidini aldi
+[    1.527] C1, A tamponundan 460 tuketti (0/6)
+[    1.527] C1, A kilidini birakti
+[    1.534] P2, A kilidini aldi
+[    1.534] P2, 812 uretti -> A (1/6)
+[    1.534] P2, A kilidini birakti
+[    1.537] C2, A kilidini aldi
+[    1.537] C2, A tamponundan 812 tuketti (0/6)
+[    1.537] C2, A kilidini birakti
+[    1.537] P1, A kilidini aldi
+[    1.537] P1, 248 uretti -> A (1/6)
+[    1.537] P1, A kilidini birakti
+[    1.537] C1, A kilidini aldi
+[    1.537] C1, A tamponundan 248 tuketti (0/6)
+[    1.537] C1, A kilidini birakti
+[    1.545] P2, A kilidini aldi
+[    1.545] P2, 398 uretti -> A (1/6)
+[    1.545] P2, A kilidini birakti
+[    1.547] C2, A kilidini aldi
+[    1.547] C2, A tamponundan 398 tuketti (0/6)
+[    1.547] C2, A kilidini birakti
+[    1.547] P1, A kilidini aldi
+[    1.547] P1, 253 uretti -> A (1/6)
+[    1.547] P1, A kilidini birakti
+[    1.547] C1, A kilidini aldi
+[    1.547] C1, A tamponundan 253 tuketti (0/6)
+[    1.547] C1, A kilidini birakti
+[    1.555] P2, A kilidini aldi
+[    1.555] P2, 900 uretti -> A (1/6)
+[    1.555] P2, A kilidini birakti
+[    1.557] C2, A kilidini aldi
+[    1.557] C2, A tamponundan 900 tuketti (0/6)
+[    1.557] C2, A kilidini birakti
+[    1.557] P1, A kilidini aldi
+[    1.557] P1, 83 uretti -> A (1/6)
+[    1.557] P1, A kilidini birakti
+[    1.557] C1, A kilidini aldi
+[    1.557] C1, A tamponundan 83 tuketti (0/6)
+[    1.557] C1, A kilidini birakti
+[    1.565] P2, A kilidini aldi
+[    1.565] P2, 683 uretti -> A (1/6)
+[    1.565] P2, A kilidini birakti
+[    1.567] C2, A kilidini aldi
+[    1.567] C2, A tamponundan 683 tuketti (0/6)
+[    1.567] C2, A kilidini birakti
+[    1.567] P1, A kilidini aldi
+[    1.567] P1, 746 uretti -> A (1/6)
+[    1.567] P1, A kilidini birakti
+[    1.567] C1, A kilidini aldi
+[    1.567] C1, A tamponundan 746 tuketti (0/6)
+[    1.567] C1, A kilidini birakti
+[    1.575] P2, A kilidini aldi
+[    1.575] P2, 256 uretti -> A (1/6)
+[    1.575] P2, A kilidini birakti
+[    1.577] C2, A kilidini aldi
+[    1.577] C2, A tamponundan 256 tuketti (0/6)
+[    1.577] C2, A kilidini birakti
+[    1.577] P1, A kilidini aldi
+[    1.577] P1, 8 uretti -> A (1/6)
+[    1.577] P1, A kilidini birakti
+[    1.577] C1, A kilidini aldi
+[    1.577] C1, A tamponundan 8 tuketti (0/6)
+[    1.577] C1, A kilidini birakti
+[    1.585] P2, A kilidini aldi
+[    1.585] P2, 763 uretti -> A (1/6)
+[    1.585] P2, A kilidini birakti
+[    1.587] C2, A kilidini aldi
+[    1.587] C2, A tamponundan 763 tuketti (0/6)
+[    1.587] C2, A kilidini birakti
+[    1.587] P1, A kilidini aldi
+[    1.587] P1, 734 uretti -> A (1/6)
+[    1.587] P1, A kilidini birakti
+[    1.587] C1, A kilidini aldi
+[    1.587] C1, A tamponundan 734 tuketti (0/6)
+[    1.587] C1, A kilidini birakti
+[    1.595] P2, A kilidini aldi
+[    1.595] P2, 470 uretti -> A (1/6)
+[    1.595] P2, A kilidini birakti
+[    1.597] C2, A kilidini aldi
+[    1.597] C2, A tamponundan 470 tuketti (0/6)
+[    1.597] C2, A kilidini birakti
+[    1.597] P1, A kilidini aldi
+[    1.597] P1, 402 uretti -> A (1/6)
+[    1.597] P1, A kilidini birakti
+[    1.598] C1, A kilidini aldi
+[    1.598] C1, A tamponundan 402 tuketti (0/6)
+[    1.598] C1, A kilidini birakti
+[    1.605] P2, A kilidini aldi
+[    1.605] P2, 939 uretti -> A (1/6)
+[    1.605] P2, A kilidini birakti
+[    1.607] C2, A kilidini aldi
+[    1.607] C2, A tamponundan 939 tuketti (0/6)
+[    1.607] C2, A kilidini birakti
+[    1.608] P1, A kilidini aldi
+[    1.608] P1, 300 uretti -> A (1/6)
+[    1.608] P1, A kilidini birakti
+[    1.608] C1, A kilidini aldi
+[    1.608] C1, A tamponundan 300 tuketti (0/6)
+[    1.608] C1, A kilidini birakti
+[    1.616] P2, A kilidini aldi
+[    1.616] P2, 907 uretti -> A (1/6)
+[    1.616] P2, A kilidini birakti
+[    1.618] C2, A kilidini aldi
+[    1.618] C2, A tamponundan 907 tuketti (0/6)
+[    1.618] C2, A kilidini birakti
+[    1.618] P1, A kilidini aldi
+[    1.618] P1, 999 uretti -> A (1/6)
+[    1.618] P1, A kilidini birakti
+[    1.618] C1, A kilidini aldi
+[    1.618] C1, A tamponundan 999 tuketti (0/6)
+[    1.618] C1, A kilidini birakti
+[    1.627] P2, A kilidini aldi
+[    1.627] P2, 465 uretti -> A (1/6)
+[    1.627] P2, A kilidini birakti
+[    1.628] C2, A kilidini aldi
+[    1.628] C2, A tamponundan 465 tuketti (0/6)
+[    1.628] C2, A kilidini birakti
+[    1.628] P1, A kilidini aldi
+[    1.628] P1, 293 uretti -> A (1/6)
+[    1.628] P1, A kilidini birakti
+[    1.628] C1, A kilidini aldi
+[    1.628] C1, A tamponundan 293 tuketti (0/6)
+[    1.628] C1, A kilidini birakti
+[    1.637] P2, A kilidini aldi
+[    1.637] P2, 893 uretti -> A (1/6)
+[    1.637] P2, A kilidini birakti
+[    1.638] C2, A kilidini aldi
+[    1.638] C2, A tamponundan 893 tuketti (0/6)
+[    1.638] P1, A kilidini bekliyor (kilit sahibi: C2)
+[    1.638] C1, A tamponu BOS, bekliyor
+[    1.638] C2, A kilidini birakti
+[    1.638] P1, A kilidini aldi
+[    1.638] P1, 657 uretti -> A (1/6)
+[    1.638] P1, A kilidini birakti
+[    1.638] C1, A kilidini aldi
+[    1.638] C1, A tamponundan 657 tuketti (0/6)
+[    1.638] C1, A kilidini birakti
+[    1.647] P2, A kilidini aldi
+[    1.647] P2, 137 uretti -> A (1/6)
+[    1.647] P2, A kilidini birakti
+[    1.648] C2, A kilidini aldi
+[    1.648] C2, A tamponundan 137 tuketti (0/6)
+[    1.648] C2, A kilidini birakti
+[    1.648] P1, A kilidini aldi
+[    1.648] P1, 82 uretti -> A (1/6)
+[    1.648] P1, A kilidini birakti
+[    1.648] C1, A kilidini aldi
+[    1.648] C1, A tamponundan 82 tuketti (0/6)
+[    1.648] C1, A kilidini birakti
+[    1.657] P2, A kilidini aldi
+[    1.657] P2, 246 uretti -> A (1/6)
+[    1.657] P2, A kilidini birakti
+[    1.658] C2, A kilidini aldi
+[    1.658] C2, A tamponundan 246 tuketti (0/6)
+[    1.658] C2, A kilidini birakti
+[    1.658] P1, A kilidini aldi
+[    1.658] P1, 202 uretti -> A (1/6)
+[    1.658] P1, A kilidini birakti
+[    1.659] C1, A kilidini aldi
+[    1.659] C1, A tamponundan 202 tuketti (0/6)
+[    1.659] C1, A kilidini birakti
+[    1.667] P2, A kilidini aldi
+[    1.667] P2, 529 uretti -> A (1/6)
+[    1.667] P2, A kilidini birakti
+[    1.668] C2, A kilidini aldi
+[    1.668] C2, A tamponundan 529 tuketti (0/6)
+[    1.668] C2, A kilidini birakti
+[    1.668] P1, A kilidini aldi
+[    1.668] P1, 117 uretti -> A (1/6)
+[    1.668] P1, A kilidini birakti
+[    1.669] C1, A kilidini aldi
+[    1.669] C1, A tamponundan 117 tuketti (0/6)
+[    1.669] C1, A kilidini birakti
+[    1.677] P2, A kilidini aldi
+[    1.677] P2, 366 uretti -> A (1/6)
+[    1.677] P2, A kilidini birakti
+[    1.678] C2, A kilidini aldi
+[    1.678] C2, A tamponundan 366 tuketti (0/6)
+[    1.678] C2, A kilidini birakti
+[    1.679] P1, A kilidini aldi
+[    1.679] P1, 476 uretti -> A (1/6)
+[    1.679] P1, A kilidini birakti
+[    1.679] C1, A kilidini aldi
+[    1.679] C1, A tamponundan 476 tuketti (0/6)
+[    1.679] C1, A kilidini birakti
+[    1.687] P2, A kilidini aldi
+[    1.687] P2, 546 uretti -> A (1/6)
+[    1.687] P2, A kilidini birakti
+[    1.689] C2, A kilidini aldi
+[    1.689] C2, A tamponundan 546 tuketti (0/6)
+[    1.689] C2, A kilidini birakti
+[    1.689] P1, A kilidini aldi
+[    1.689] P1, 624 uretti -> A (1/6)
+[    1.689] P1, A kilidini birakti
+[    1.689] C1, A kilidini aldi
+[    1.689] C1, A tamponundan 624 tuketti (0/6)
+[    1.689] C1, A kilidini birakti
+[    1.697] P2, A kilidini aldi
+[    1.697] P2, 198 uretti -> A (1/6)
+[    1.697] P2, A kilidini birakti
+[    1.699] C2, A kilidini aldi
+[    1.699] C2, A tamponundan 198 tuketti (0/6)
+[    1.699] C2, A kilidini birakti
+[    1.699] P1, A kilidini aldi
+[    1.699] P1, 640 uretti -> A (1/6)
+[    1.699] P1, A kilidini birakti
+[    1.699] C1, A kilidini aldi
+[    1.699] C1, A tamponundan 640 tuketti (0/6)
+[    1.699] C1, A kilidini birakti
+[    1.708] P2, A kilidini aldi
+[    1.708] P2, 834 uretti -> A (1/6)
+[    1.708] P2, A kilidini birakti
+[    1.709] C2, A kilidini aldi
+[    1.709] C2, A tamponundan 834 tuketti (0/6)
+[    1.709] C2, A kilidini birakti
+[    1.709] P1, A kilidini aldi
+[    1.709] P1, 963 uretti -> A (1/6)
+[    1.709] P1, A kilidini birakti
+[    1.709] C1, A kilidini aldi
+[    1.709] C1, A tamponundan 963 tuketti (0/6)
+[    1.709] C1, A kilidini birakti
+[    1.718] P2, A kilidini aldi
+[    1.718] P2, 475 uretti -> A (1/6)
+[    1.718] P2, A kilidini birakti
+[    1.719] C2, A kilidini aldi
+[    1.719] C2, A tamponundan 475 tuketti (0/6)
+[    1.719] C2, A kilidini birakti
+[    1.719] P1, A kilidini aldi
+[    1.719] P1, 640 uretti -> A (1/6)
+[    1.719] P1, A kilidini birakti
+[    1.719] C1, A kilidini aldi
+[    1.719] C1, A tamponundan 640 tuketti (0/6)
+[    1.719] C1, A kilidini birakti
+[    1.728] P2, A kilidini aldi
+[    1.728] P2, 497 uretti -> A (1/6)
+[    1.728] P2, A kilidini birakti
+[    1.729] C2, A kilidini aldi
+[    1.729] C2, A tamponundan 497 tuketti (0/6)
+[    1.729] C2, A kilidini birakti
+[    1.729] P1, A kilidini aldi
+[    1.729] P1, 590 uretti -> A (1/6)
+[    1.729] P1, A kilidini birakti
+[    1.730] C1, A kilidini aldi
+[    1.730] C1, A tamponundan 590 tuketti (0/6)
+[    1.730] C1, A kilidini birakti
+[    1.738] P2, A kilidini aldi
+[    1.738] P2, 574 uretti -> A (1/6)
+[    1.738] P2, A kilidini birakti
+[    1.740] C2, A kilidini aldi
+[    1.740] C2, A tamponundan 574 tuketti (0/6)
+[    1.740] C2, A kilidini birakti
+[    1.740] P1, A kilidini aldi
+[    1.740] P1, 142 uretti -> A (1/6)
+[    1.740] P1, A kilidini birakti
+[    1.740] C1, A kilidini aldi
+[    1.740] C1, A tamponundan 142 tuketti (0/6)
+[    1.740] C1, A kilidini birakti
+[    1.748] P2, A kilidini aldi
+[    1.748] P2, 584 uretti -> A (1/6)
+[    1.748] P2, A kilidini birakti
+[    1.750] P1, A kilidini aldi
+[    1.750] P1, 996 uretti -> A (2/6)
+[    1.750] P1, A kilidini birakti
+[    1.750] C2, A kilidini bekliyor (kilit sahibi: P1)
+[    1.750] C2, A kilidini aldi
+[    1.750] C2, A tamponundan 584 tuketti (1/6)
+[    1.750] C2, A kilidini birakti
+[    1.750] C1, A kilidini aldi
+[    1.750] C1, A tamponundan 996 tuketti (0/6)
+[    1.750] C1, A kilidini birakti
+[    1.758] P2, A kilidini aldi
+[    1.758] P2, 351 uretti -> A (1/6)
+[    1.758] P2, A kilidini birakti
+[    1.760] C2, A kilidini aldi
+[    1.760] C2, A tamponundan 351 tuketti (0/6)
+[    1.760] C2, A kilidini birakti
+[    1.760] P1, A kilidini aldi
+[    1.760] P1, 583 uretti -> A (1/6)
+[    1.760] P1, A kilidini birakti
+[    1.761] C1, A kilidini aldi
+[    1.761] C1, A tamponundan 583 tuketti (0/6)
+[    1.761] C1, A kilidini birakti
+[    1.769] P2, A kilidini aldi
+[    1.769] P2, 896 uretti -> A (1/6)
+[    1.769] P2, A kilidini birakti
+[    1.770] C2, A kilidini aldi
+[    1.770] C2, A tamponundan 896 tuketti (0/6)
+[    1.770] C2, A kilidini birakti
+[    1.770] P1, A kilidini aldi
+[    1.770] P1, 245 uretti -> A (1/6)
+[    1.770] P1, A kilidini birakti
+[    1.771] C1, A kilidini aldi
+[    1.771] C1, A tamponundan 245 tuketti (0/6)
+[    1.771] C1, A kilidini birakti
+[    1.779] P2, A kilidini aldi
+[    1.779] P2, 942 uretti -> A (1/6)
+[    1.779] P2, A kilidini birakti
+[    1.780] C2, A kilidini aldi
+[    1.780] C2, A tamponundan 942 tuketti (0/6)
+[    1.780] C2, A kilidini birakti
+[    1.780] P1, A kilidini aldi
+[    1.780] P1, 769 uretti -> A (1/6)
+[    1.780] P1, A kilidini birakti
+[    1.781] C1, A kilidini aldi
+[    1.781] C1, A tamponundan 769 tuketti (0/6)
+[    1.782] C1, A kilidini birakti
+[    1.789] P2, A kilidini aldi
+[    1.789] P2, 474 uretti -> A (1/6)
+[    1.789] P2, A kilidini birakti
+[    1.790] C2, A kilidini aldi
+[    1.790] C2, A tamponundan 474 tuketti (0/6)
+[    1.790] C2, A kilidini birakti
+[    1.790] P1, A kilidini aldi
+[    1.790] P1, 807 uretti -> A (1/6)
+[    1.790] P1, A kilidini birakti
+[    1.792] C1, A kilidini aldi
+[    1.792] C1, A tamponundan 807 tuketti (0/6)
+[    1.792] C1, A kilidini birakti
+[    1.799] P2, A kilidini aldi
+[    1.799] P2, 348 uretti -> A (1/6)
+[    1.799] P2, A kilidini birakti
+[    1.800] C2, A kilidini aldi
+[    1.800] C2, A tamponundan 348 tuketti (0/6)
+[    1.801] C2, A kilidini birakti
+[    1.801] P1, A kilidini aldi
+[    1.801] P1, 986 uretti -> A (1/6)
+[    1.801] P1, A kilidini birakti
+[    1.802] C1, A kilidini aldi
+[    1.802] C1, A tamponundan 986 tuketti (0/6)
+[    1.802] C1, A kilidini birakti
+[    1.809] P2, A kilidini aldi
+[    1.809] P2, 608 uretti -> A (1/6)
+[    1.809] P2, A kilidini birakti
+[    1.811] C2, A kilidini aldi
+[    1.811] C2, A tamponundan 608 tuketti (0/6)
+[    1.811] C2, A kilidini birakti
+[    1.811] P1, A kilidini aldi
+[    1.811] P1, 160 uretti -> A (1/6)
+[    1.811] P1, A kilidini birakti
+[    1.812] C1, A kilidini aldi
+[    1.812] C1, A tamponundan 160 tuketti (0/6)
+[    1.812] C1, A kilidini birakti
+[    1.819] P2, A kilidini aldi
+[    1.819] P2, 422 uretti -> A (1/6)
+[    1.819] P2, A kilidini birakti
+[    1.821] C2, A kilidini aldi
+[    1.821] C2, A tamponundan 422 tuketti (0/6)
+[    1.821] C2, A kilidini birakti
+[    1.821] P1, A kilidini aldi
+[    1.821] P1, 833 uretti -> A (1/6)
+[    1.821] P1, A kilidini birakti
+[    1.822] C1, A kilidini aldi
+[    1.822] C1, A tamponundan 833 tuketti (0/6)
+[    1.822] C1, A kilidini birakti
+[    1.829] P2, A kilidini aldi
+[    1.829] P2, 684 uretti -> A (1/6)
+[    1.829] P2, A kilidini birakti
+[    1.831] C2, A kilidini aldi
+[    1.831] C2, A tamponundan 684 tuketti (0/6)
+[    1.831] C2, A kilidini birakti
+[    1.831] P1, A kilidini aldi
+[    1.831] P1, 734 uretti -> A (1/6)
+[    1.831] P1, A kilidini birakti
+[    1.832] C1, A kilidini aldi
+[    1.832] C1, A tamponundan 734 tuketti (0/6)
+[    1.832] C1, A kilidini birakti
+[    1.840] P2, A kilidini aldi
+[    1.840] P2, 484 uretti -> A (1/6)
+[    1.840] P2, A kilidini birakti
+[    1.841] C2, A kilidini aldi
+[    1.841] C2, A tamponundan 484 tuketti (0/6)
+[    1.841] C2, A kilidini birakti
+[    1.841] P1, A kilidini aldi
+[    1.841] P1, 708 uretti -> A (1/6)
+[    1.841] P1, A kilidini birakti
+[    1.842] C1, A kilidini aldi
+[    1.842] C1, A tamponundan 708 tuketti (0/6)
+[    1.842] C1, A kilidini birakti
+[    1.850] P2, A kilidini aldi
+[    1.850] P2, 224 uretti -> A (1/6)
+[    1.850] P2, A kilidini birakti
+[    1.851] C2, A kilidini aldi
+[    1.851] C2, A tamponundan 224 tuketti (0/6)
+[    1.851] C2, A kilidini birakti
+[    1.852] P1, A kilidini aldi
+[    1.852] P1, 741 uretti -> A (1/6)
+[    1.852] P1, A kilidini birakti
+[    1.853] C1, A kilidini aldi
+[    1.853] C1, A tamponundan 741 tuketti (0/6)
+[    1.853] C1, A kilidini birakti
+[    1.860] P2, A kilidini aldi
+[    1.860] P2, 369 uretti -> A (1/6)
+[    1.860] P2, A kilidini birakti
+[    1.861] C2, A kilidini aldi
+[    1.861] C2, A tamponundan 369 tuketti (0/6)
+[    1.861] C2, A kilidini birakti
+[    1.862] P1, A kilidini aldi
+[    1.862] P1, 274 uretti -> A (1/6)
+[    1.862] P1, A kilidini birakti
+[    1.863] C1, A kilidini aldi
+[    1.863] C1, A tamponundan 274 tuketti (0/6)
+[    1.863] C1, A kilidini birakti
+[    1.870] P2, A kilidini aldi
+[    1.870] P2, 594 uretti -> A (1/6)
+[    1.870] P2, A kilidini birakti
+[    1.871] C2, A kilidini aldi
+[    1.871] C2, A tamponundan 594 tuketti (0/6)
+[    1.871] C2, A kilidini birakti
+[    1.872] P1, A kilidini aldi
+[    1.872] P1, 524 uretti -> A (1/6)
+[    1.872] P1, A kilidini birakti
+[    1.873] C1, A kilidini aldi
+[    1.873] C1, A tamponundan 524 tuketti (0/6)
+[    1.873] C1, A kilidini birakti
+[    1.880] P2, A kilidini aldi
+[    1.880] P2, 255 uretti -> A (1/6)
+[    1.880] P2, A kilidini birakti
+[    1.881] C2, A kilidini aldi
+[    1.881] C2, A tamponundan 255 tuketti (0/6)
+[    1.881] C2, A kilidini birakti
+[    1.882] P1, A kilidini aldi
+[    1.882] P1, 599 uretti -> A (1/6)
+[    1.882] P1, A kilidini birakti
+[    1.883] C1, A kilidini aldi
+[    1.883] C1, A tamponundan 599 tuketti (0/6)
+[    1.883] C1, A kilidini birakti
+[    1.890] P2, A kilidini aldi
+[    1.890] P2, 456 uretti -> A (1/6)
+[    1.890] P2, A kilidini birakti
+[    1.891] C2, A kilidini aldi
+[    1.891] C2, A tamponundan 456 tuketti (0/6)
+[    1.891] C2, A kilidini birakti
+[    1.892] P1, A kilidini aldi
+[    1.892] P1, 7 uretti -> A (1/6)
+[    1.892] P1, A kilidini birakti
+[    1.893] C1, A kilidini aldi
+[    1.893] C1, A tamponundan 7 tuketti (0/6)
+[    1.893] C1, A kilidini birakti
+[    1.901] P2, A kilidini aldi
+[    1.901] P2, 547 uretti -> A (1/6)
+[    1.901] P2, A kilidini birakti
+[    1.902] C2, A kilidini aldi
+[    1.902] C2, A tamponundan 547 tuketti (0/6)
+[    1.902] C2, A kilidini birakti
+[    1.902] P1, A kilidini aldi
+[    1.902] P1, 330 uretti -> A (1/6)
+[    1.902] P1, A kilidini birakti
+[    1.903] C1, A kilidini aldi
+[    1.903] C1, A tamponundan 330 tuketti (0/6)
+[    1.903] C1, A kilidini birakti
+[    1.911] P2, A kilidini aldi
+[    1.911] P2, 631 uretti -> A (1/6)
+[    1.911] P2, A kilidini birakti
+[    1.912] C2, A kilidini aldi
+[    1.912] C2, A tamponundan 631 tuketti (0/6)
+[    1.912] C2, A kilidini birakti
+[    1.912] P1, A kilidini aldi
+[    1.912] P1, 727 uretti -> A (1/6)
+[    1.912] P1, A kilidini birakti
+[    1.913] C1, A kilidini aldi
+[    1.913] C1, A tamponundan 727 tuketti (0/6)
+[    1.913] C1, A kilidini birakti
+[    1.921] P2, A kilidini aldi
+[    1.921] P2, 953 uretti -> A (1/6)
+[    1.921] P2, A kilidini birakti
+[    1.922] C2, A kilidini aldi
+[    1.922] C2, A tamponundan 953 tuketti (0/6)
+[    1.922] C2, A kilidini birakti
+[    1.923] P1, A kilidini aldi
+[    1.923] P1, 370 uretti -> A (1/6)
+[    1.923] P1, A kilidini birakti
+[    1.924] C1, A kilidini aldi
+[    1.924] C1, A tamponundan 370 tuketti (0/6)
+[    1.924] C1, A kilidini birakti
+[    1.931] P2, A kilidini aldi
+[    1.931] P2, 10 uretti -> A (1/6)
+[    1.931] P2, A kilidini birakti
+[    1.932] C2, A kilidini aldi
+[    1.932] C2, A tamponundan 10 tuketti (0/6)
+[    1.932] C2, A kilidini birakti
+[    1.933] P1, A kilidini aldi
+[    1.933] P1, 820 uretti -> A (1/6)
+[    1.933] P1, A kilidini birakti
+[    1.934] C1, A kilidini aldi
+[    1.934] C1, A tamponundan 820 tuketti (0/6)
+[    1.934] C1, A kilidini birakti
+[    1.941] P2, A kilidini aldi
+[    1.941] P2, 113 uretti -> A (1/6)
+[    1.941] P2, A kilidini birakti
+[    1.942] C2, A kilidini aldi
+[    1.942] C2, A tamponundan 113 tuketti (0/6)
+[    1.942] C2, A kilidini birakti
+[    1.943] P1, A kilidini aldi
+[    1.943] P1, 233 uretti -> A (1/6)
+[    1.943] P1, A kilidini birakti
+[    1.944] C1, A kilidini aldi
+[    1.944] C1, A tamponundan 233 tuketti (0/6)
+[    1.944] C1, A kilidini birakti
+[    1.951] P2, A kilidini aldi
+[    1.951] P2, 319 uretti -> A (1/6)
+[    1.951] P2, A kilidini birakti
+[    1.952] C2, A kilidini aldi
+[    1.952] C2, A tamponundan 319 tuketti (0/6)
+[    1.952] C2, A kilidini birakti
+[    1.953] P1, A kilidini aldi
+[    1.953] P1, 763 uretti -> A (1/6)
+[    1.953] P1, A kilidini birakti
+[    1.954] C1, A kilidini aldi
+[    1.954] C1, A tamponundan 763 tuketti (0/6)
+[    1.954] C1, A kilidini birakti
+[    1.961] P2, A kilidini aldi
+[    1.961] P2, 98 uretti -> A (1/6)
+[    1.961] P2, A kilidini birakti
+[    1.962] C2, A kilidini aldi
+[    1.962] C2, A tamponundan 98 tuketti (0/6)
+[    1.962] C2, A kilidini birakti
+[    1.963] P1, A kilidini aldi
+[    1.963] P1, 301 uretti -> A (1/6)
+[    1.963] P1, A kilidini birakti
+[    1.964] C1, A kilidini aldi
+[    1.964] C1, A tamponundan 301 tuketti (0/6)
+[    1.964] C1, A kilidini birakti
+[    1.971] P2, A kilidini aldi
+[    1.971] P2, 829 uretti -> A (1/6)
+[    1.971] P2, A kilidini birakti
+[    1.972] C2, A kilidini aldi
+[    1.972] C2, A tamponundan 829 tuketti (0/6)
+[    1.972] C2, A kilidini birakti
+[    1.973] P1, A kilidini aldi
+[    1.973] P1, 261 uretti -> A (1/6)
+[    1.973] P1, A kilidini birakti
+[    1.974] C1, A kilidini aldi
+[    1.974] C1, A tamponundan 261 tuketti (0/6)
+[    1.974] C1, A kilidini birakti
+[    1.982] P2, A kilidini aldi
+[    1.982] P2, 339 uretti -> A (1/6)
+[    1.982] P2, A kilidini birakti
+[    1.982] C2, A kilidini aldi
+[    1.982] C2, A tamponundan 339 tuketti (0/6)
+[    1.982] C2, A kilidini birakti
+[    1.984] C1, A tamponu BOS, bekliyor
+[    1.986] P1, A kilidini aldi
+[    1.986] P1, 795 uretti -> A (1/6)
+[    1.986] P1, A kilidini birakti
+[    1.986] C1, A kilidini aldi
+[    1.986] C1, A tamponundan 795 tuketti (0/6)
+[    1.986] C1, A kilidini birakti
+[    1.992] P2, A kilidini aldi
+[    1.992] P2, 826 uretti -> A (1/6)
+[    1.992] P2, A kilidini birakti
+[    1.992] C2, A kilidini aldi
+[    1.992] C2, A tamponundan 826 tuketti (0/6)
+[    1.992] C2, A kilidini birakti
+[    1.996] P1, A kilidini aldi
+[    1.996] P1, 763 uretti -> A (1/6)
+[    1.996] P1, A kilidini birakti
+[    1.996] C1, A kilidini aldi
+[    1.996] C1, A tamponundan 763 tuketti (0/6)
+[    1.996] C1, A kilidini birakti
+[    2.002] P2, A kilidini aldi
+[    2.002] P2, 131 uretti -> A (1/6)
+[    2.002] P2, A kilidini birakti
+[    2.003] C2, A kilidini aldi
+[    2.003] C2, A tamponundan 131 tuketti (0/6)
+[    2.003] C2, A kilidini birakti
+[    2.006] P1, A kilidini aldi
+[    2.006] P1, 834 uretti -> A (1/6)
+[    2.006] P1, A kilidini birakti
+[    2.006] C1, A kilidini aldi
+[    2.006] C1, A tamponundan 834 tuketti (0/6)
+[    2.006] C1, A kilidini birakti
+[    2.012] P2, A kilidini aldi
+[    2.012] P2, 496 uretti -> A (1/6)
+[    2.012] P2, A kilidini birakti
+[    2.013] C2, A kilidini aldi
+[    2.013] C2, A tamponundan 496 tuketti (0/6)
+[    2.013] C2, A kilidini birakti
+[    2.016] P1, A kilidini aldi
+[    2.016] P1, 321 uretti -> A (1/6)
+[    2.016] P1, A kilidini birakti
+[    2.016] C1, A kilidini aldi
+[    2.016] C1, A tamponundan 321 tuketti (0/6)
+[    2.016] C1, A kilidini birakti
+[    2.022] P2, A kilidini aldi
+[    2.022] P2, 19 uretti -> A (1/6)
+[    2.022] P2, A kilidini birakti
+[    2.023] C2, A kilidini aldi
+[    2.023] C2, A tamponundan 19 tuketti (0/6)
+[    2.023] C2, A kilidini birakti
+[    2.026] P1, A kilidini aldi
+[    2.026] P1, 367 uretti -> A (1/6)
+[    2.026] P1, A kilidini birakti
+[    2.026] C1, A kilidini aldi
+[    2.026] C1, A tamponundan 367 tuketti (0/6)
+[    2.026] C1, A kilidini birakti
+[    2.032] P2, A kilidini aldi
+[    2.032] P2, 429 uretti -> A (1/6)
+[    2.032] P2, A kilidini birakti
+[    2.033] C2, A kilidini aldi
+[    2.033] C2, A tamponundan 429 tuketti (0/6)
+[    2.033] C2, A kilidini birakti
+[    2.037] C1, A tamponu BOS, bekliyor
+[    2.037] P1, A kilidini aldi
+[    2.037] P1, 975 uretti -> A (1/6)
+[    2.037] P1, A kilidini birakti
+[    2.037] C1, A kilidini aldi
+[    2.037] C1, A tamponundan 975 tuketti (0/6)
+[    2.037] C1, A kilidini birakti
+[    2.042] P2, A kilidini aldi
+[    2.042] P2, 485 uretti -> A (1/6)
+[    2.042] P2, A kilidini birakti
+[    2.043] C2, A kilidini aldi
+[    2.043] C2, A tamponundan 485 tuketti (0/6)
+[    2.043] C2, A kilidini birakti
+[    2.047] P1, A kilidini aldi
+[    2.047] P1, 595 uretti -> A (1/6)
+[    2.047] P1, A kilidini birakti
+[    2.047] C1, A kilidini aldi
+[    2.047] C1, A tamponundan 595 tuketti (0/6)
+[    2.047] C1, A kilidini birakti
+[    2.053] P2, A kilidini aldi
+[    2.053] P2, 928 uretti -> A (1/6)
+[    2.053] P2, A kilidini birakti
+[    2.053] C2, A kilidini aldi
+[    2.053] C2, A tamponundan 928 tuketti (0/6)
+[    2.053] C2, A kilidini birakti
+[    2.057] C1, A tamponu BOS, bekliyor
+[    2.057] P1, A kilidini aldi
+[    2.057] P1, 665 uretti -> A (1/6)
+[    2.057] P1, A kilidini birakti
+[    2.057] C1, A kilidini aldi
+[    2.057] C1, A tamponundan 665 tuketti (0/6)
+[    2.057] C1, A kilidini birakti
+[    2.063] P2, A kilidini aldi
+[    2.063] P2, 147 uretti -> A (1/6)
+[    2.063] P2, A kilidini birakti
+[    2.063] C2, A kilidini aldi
+[    2.063] C2, A tamponundan 147 tuketti (0/6)
+[    2.063] C2, A kilidini birakti
+[    2.067] P1, A kilidini aldi
+[    2.067] P1, 461 uretti -> A (1/6)
+[    2.067] P1, A kilidini birakti
+[    2.067] C1, A kilidini aldi
+[    2.067] C1, A tamponundan 461 tuketti (0/6)
+[    2.067] C1, A kilidini birakti
+[    2.073] P2, A kilidini aldi
+[    2.073] P2, 432 uretti -> A (1/6)
+[    2.073] P2, A kilidini birakti
+[    2.073] C2, A kilidini aldi
+[    2.073] C2, A tamponundan 432 tuketti (0/6)
+[    2.073] C2, A kilidini birakti
+[    2.078] P1, A kilidini aldi
+[    2.078] P1, 196 uretti -> A (1/6)
+[    2.078] P1, A kilidini birakti
+[    2.078] C1, A kilidini aldi
+[    2.078] C1, A tamponundan 196 tuketti (0/6)
+[    2.078] C1, A kilidini birakti
+[    2.083] P2, A kilidini aldi
+[    2.083] P2, 616 uretti -> A (1/6)
+[    2.083] P2, A kilidini birakti
+[    2.083] C2, A kilidini aldi
+[    2.083] C2, A tamponundan 616 tuketti (0/6)
+[    2.083] C2, A kilidini birakti
+[    2.088] P1, A kilidini aldi
+[    2.088] P1, 282 uretti -> A (1/6)
+[    2.088] P1, A kilidini birakti
+[    2.088] C1, A kilidini aldi
+[    2.088] C1, A tamponundan 282 tuketti (0/6)
+[    2.088] C1, A kilidini birakti
+[    2.093] P2, A kilidini aldi
+[    2.093] P2, 979 uretti -> A (1/6)
+[    2.093] P2, A kilidini birakti
+[    2.094] C2, A kilidini aldi
+[    2.094] C2, A tamponundan 979 tuketti (0/6)
+[    2.094] C2, A kilidini birakti
+[    2.098] P1, A kilidini aldi
+[    2.098] P1, 283 uretti -> A (1/6)
+[    2.098] P1, A kilidini birakti
+[    2.098] C1, A kilidini aldi
+[    2.098] C1, A tamponundan 283 tuketti (0/6)
+[    2.098] C1, A kilidini birakti
+[    2.103] P2, A kilidini aldi
+[    2.103] P2, 969 uretti -> A (1/6)
+[    2.103] P2, A kilidini birakti
+[    2.104] C2, A kilidini aldi
+[    2.104] C2, A tamponundan 969 tuketti (0/6)
+[    2.104] C2, A kilidini birakti
+[    2.108] P1, A kilidini aldi
+[    2.108] P1, 617 uretti -> A (1/6)
+[    2.108] P1, A kilidini birakti
+[    2.108] C1, A kilidini aldi
+[    2.108] C1, A tamponundan 617 tuketti (0/6)
+[    2.108] C1, A kilidini birakti
+[    2.113] P2, A kilidini aldi
+[    2.113] P2, 729 uretti -> A (1/6)
+[    2.113] P2, A kilidini birakti
+[    2.114] C2, A kilidini aldi
+[    2.114] C2, A tamponundan 729 tuketti (0/6)
+[    2.114] C2, A kilidini birakti
+[    2.118] P1, A kilidini aldi
+[    2.118] P1, 415 uretti -> A (1/6)
+[    2.118] P1, A kilidini birakti
+[    2.119] C1, A kilidini aldi
+[    2.119] C1, A tamponundan 415 tuketti (0/6)
+[    2.119] C1, A kilidini birakti
+[    2.124] P2, A kilidini aldi
+[    2.124] P2, 804 uretti -> A (1/6)
+[    2.124] P2, A kilidini birakti
+[    2.124] C2, A kilidini aldi
+[    2.124] C2, A tamponundan 804 tuketti (0/6)
+[    2.124] C2, A kilidini birakti
+[    2.128] P1, A kilidini aldi
+[    2.128] P1, 732 uretti -> A (1/6)
+[    2.128] P1, A kilidini birakti
+[    2.129] C1, A kilidini aldi
+[    2.129] C1, A tamponundan 732 tuketti (0/6)
+[    2.129] C1, A kilidini birakti
+[    2.134] P2, A kilidini aldi
+[    2.134] P2, 23 uretti -> A (1/6)
+[    2.134] P2, A kilidini birakti
+[    2.134] C2, A kilidini aldi
+[    2.134] C2, A tamponundan 23 tuketti (0/6)
+[    2.134] C2, A kilidini birakti
+[    2.138] P1, A kilidini aldi
+[    2.138] P1, 726 uretti -> A (1/6)
+[    2.138] P1, A kilidini birakti
+[    2.140] C1, A kilidini aldi
+[    2.140] C1, A tamponundan 726 tuketti (0/6)
+[    2.140] C1, A kilidini birakti
+[    2.144] P2, A kilidini aldi
+[    2.144] P2, 155 uretti -> A (1/6)
+[    2.144] P2, A kilidini birakti
+[    2.144] C2, A kilidini aldi
+[    2.144] C2, A tamponundan 155 tuketti (0/6)
+[    2.144] C2, A kilidini birakti
+[    2.149] P1, A kilidini aldi
+[    2.149] P1, 273 uretti -> A (1/6)
+[    2.149] P1, A kilidini birakti
+[    2.150] C1, A kilidini aldi
+[    2.150] C1, A tamponundan 273 tuketti (0/6)
+[    2.150] C1, A kilidini birakti
+[    2.154] P2, A kilidini aldi
+[    2.154] P2, 443 uretti -> A (1/6)
+[    2.154] P2, A kilidini birakti
+[    2.154] C2, A kilidini aldi
+[    2.154] C2, A tamponundan 443 tuketti (0/6)
+[    2.154] C2, A kilidini birakti
+[    2.159] P1, A kilidini aldi
+[    2.159] P1, 800 uretti -> A (1/6)
+[    2.159] P1, A kilidini birakti
+[    2.160] C1, A kilidini aldi
+[    2.160] C1, A tamponundan 800 tuketti (0/6)
+[    2.160] C1, A kilidini birakti
+[    2.164] P2, A kilidini aldi
+[    2.164] P2, 146 uretti -> A (1/6)
+[    2.164] P2, A kilidini birakti
+[    2.164] C2, A kilidini aldi
+[    2.165] C2, A tamponundan 146 tuketti (0/6)
+[    2.165] C2, A kilidini birakti
+[    2.169] P1, A kilidini aldi
+[    2.169] P1, 93 uretti -> A (1/6)
+[    2.169] P1, A kilidini birakti
+[    2.170] C1, A kilidini aldi
+[    2.170] C1, A tamponundan 93 tuketti (0/6)
+[    2.170] C1, A kilidini birakti
+[    2.174] P2, A kilidini aldi
+[    2.174] P2, 859 uretti -> A (1/6)
+[    2.174] P2, A kilidini birakti
+[    2.175] C2, A kilidini aldi
+[    2.175] C2, A tamponundan 859 tuketti (0/6)
+[    2.175] C2, A kilidini birakti
+[    2.179] P1, A kilidini aldi
+[    2.179] P1, 233 uretti -> A (1/6)
+[    2.179] P1, A kilidini birakti
+[    2.180] C1, A kilidini aldi
+[    2.180] C1, A tamponundan 233 tuketti (0/6)
+[    2.180] C1, A kilidini birakti
+[    2.185] P2, A kilidini aldi
+[    2.185] P2, 977 uretti -> A (1/6)
+[    2.185] P2, A kilidini birakti
+[    2.185] C2, A kilidini aldi
+[    2.185] C2, A tamponundan 977 tuketti (0/6)
+[    2.185] C2, A kilidini birakti
+[    2.189] P1, A kilidini aldi
+[    2.189] P1, 800 uretti -> A (1/6)
+[    2.189] P1, A kilidini birakti
+[    2.190] C1, A kilidini aldi
+[    2.190] C1, A tamponundan 800 tuketti (0/6)
+[    2.190] C1, A kilidini birakti
+[    2.195] P2, A kilidini aldi
+[    2.195] P2, 102 uretti -> A (1/6)
+[    2.195] P2, A kilidini birakti
+[    2.195] C2, A kilidini aldi
+[    2.195] C2, A tamponundan 102 tuketti (0/6)
+[    2.195] C2, A kilidini birakti
+[    2.199] P1, A kilidini aldi
+[    2.199] P1, 55 uretti -> A (1/6)
+[    2.199] P1, A kilidini birakti
+[    2.201] C1, A kilidini aldi
+[    2.201] C1, A tamponundan 55 tuketti (0/6)
+[    2.201] C1, A kilidini birakti
+[    2.205] P2, A kilidini aldi
+[    2.205] P2, 33 uretti -> A (1/6)
+[    2.205] P2, A kilidini birakti
+[    2.205] C2, A kilidini aldi
+[    2.205] C2, A tamponundan 33 tuketti (0/6)
+[    2.205] C2, A kilidini birakti
+[    2.209] P1, A kilidini aldi
+[    2.210] P1, 946 uretti -> A (1/6)
+[    2.210] P1, A kilidini birakti
+[    2.211] C1, A kilidini aldi
+[    2.211] C1, A tamponundan 946 tuketti (0/6)
+[    2.211] C1, A kilidini birakti
+[    2.215] P2, A kilidini aldi
+[    2.215] P2, 948 uretti -> A (1/6)
+[    2.215] P2, A kilidini birakti
+[    2.215] C2, A kilidini aldi
+[    2.215] C2, A tamponundan 948 tuketti (0/6)
+[    2.215] C2, A kilidini birakti
+[    2.220] P1, A kilidini aldi
+[    2.220] P1, 675 uretti -> A (1/6)
+[    2.220] P1, A kilidini birakti
+[    2.221] C1, A kilidini aldi
+[    2.221] C1, A tamponundan 675 tuketti (0/6)
+[    2.221] C1, A kilidini birakti
+[    2.225] P2, A kilidini aldi
+[    2.225] P2, 293 uretti -> A (1/6)
+[    2.225] P2, A kilidini birakti
+[    2.225] C2, A kilidini aldi
+[    2.225] C2, A tamponundan 293 tuketti (0/6)
+[    2.225] C2, A kilidini birakti
+[    2.230] P1, A kilidini aldi
+[    2.230] P1, 368 uretti -> A (1/6)
+[    2.230] P1, A kilidini birakti
+[    2.231] C1, A kilidini aldi
+[    2.231] C1, A tamponundan 368 tuketti (0/6)
+[    2.231] C1, A kilidini birakti
+[    2.235] P2, A kilidini aldi
+[    2.235] P2, 469 uretti -> A (1/6)
+[    2.235] P2, A kilidini birakti
+[    2.236] C2, A kilidini aldi
+[    2.236] C2, A tamponundan 469 tuketti (0/6)
+[    2.236] C2, A kilidini birakti
+[    2.240] P1, A kilidini aldi
+[    2.240] P1, 544 uretti -> A (1/6)
+[    2.240] P1, A kilidini birakti
+[    2.241] C1, A kilidini aldi
+[    2.241] C1, A tamponundan 544 tuketti (0/6)
+[    2.241] C1, A kilidini birakti
+[    2.245] P2, A kilidini aldi
+[    2.245] P2, 569 uretti -> A (1/6)
+[    2.245] P2, A kilidini birakti
+[    2.246] C2, A kilidini aldi
+[    2.246] C2, A tamponundan 569 tuketti (0/6)
+[    2.246] C2, A kilidini birakti
+[    2.250] P1, A kilidini aldi
+[    2.250] P1, 857 uretti -> A (1/6)
+[    2.250] P1, A kilidini birakti
+[    2.251] C1, A kilidini aldi
+[    2.251] C1, A tamponundan 857 tuketti (0/6)
+[    2.251] C1, A kilidini birakti
+[    2.256] P2, A kilidini aldi
+[    2.256] P2, 82 uretti -> A (1/6)
+[    2.256] P2, A kilidini birakti
+[    2.256] C2, A kilidini aldi
+[    2.256] C2, A tamponundan 82 tuketti (0/6)
+[    2.256] C2, A kilidini birakti
+[    2.261] P1, A kilidini aldi
+[    2.261] P1, 921 uretti -> A (1/6)
+[    2.261] P1, A kilidini birakti
+[    2.261] C1, A kilidini aldi
+[    2.261] C1, A tamponundan 921 tuketti (0/6)
+[    2.262] C1, A kilidini birakti
+[    2.266] P2, A kilidini aldi
+[    2.266] P2, 412 uretti -> A (1/6)
+[    2.266] P2, A kilidini birakti
+[    2.267] C2, A kilidini aldi
+[    2.267] C2, A tamponundan 412 tuketti (0/6)
+[    2.267] C2, A kilidini birakti
+[    2.271] P1, A kilidini aldi
+[    2.271] P1, 281 uretti -> A (1/6)
+[    2.271] P1, A kilidini birakti
+[    2.272] C1, A kilidini aldi
+[    2.272] C1, A tamponundan 281 tuketti (0/6)
+[    2.272] C1, A kilidini birakti
+[    2.276] P2, A kilidini aldi
+[    2.276] P2, 361 uretti -> A (1/6)
+[    2.276] P2, A kilidini birakti
+[    2.277] C2, A kilidini aldi
+[    2.277] C2, A tamponundan 361 tuketti (0/6)
+[    2.277] C2, A kilidini birakti
+[    2.281] P1, A kilidini aldi
+[    2.281] P1, 119 uretti -> A (1/6)
+[    2.281] P1, A kilidini birakti
+[    2.282] C1, A kilidini aldi
+[    2.282] C1, A tamponundan 119 tuketti (0/6)
+[    2.282] C1, A kilidini birakti
+[    2.286] P2, A kilidini aldi
+[    2.286] P2, 368 uretti -> A (1/6)
+[    2.286] P2, A kilidini birakti
+[    2.287] C2, A kilidini aldi
+[    2.287] C2, A tamponundan 368 tuketti (0/6)
+[    2.287] C2, A kilidini birakti
+[    2.291] P1, A kilidini aldi
+[    2.291] P1, 481 uretti -> A (1/6)
+[    2.291] P1, A kilidini birakti
+[    2.292] C1, A kilidini aldi
+[    2.292] C1, A tamponundan 481 tuketti (0/6)
+[    2.292] C1, A kilidini birakti
+[    2.296] P2, A kilidini aldi
+[    2.296] P2, 130 uretti -> A (1/6)
+[    2.296] P2, A kilidini birakti
+[    2.297] C2, A kilidini aldi
+[    2.297] C2, A tamponundan 130 tuketti (0/6)
+[    2.297] C2, A kilidini birakti
+[    2.302] P1, A kilidini aldi
+[    2.302] P1, 137 uretti -> A (1/6)
+[    2.302] P1, A kilidini birakti
+[    2.302] C1, A kilidini aldi
+[    2.302] C1, A tamponundan 137 tuketti (0/6)
+[    2.302] C1, A kilidini birakti
+[    2.306] P2, A kilidini aldi
+[    2.306] P2, 682 uretti -> A (1/6)
+[    2.306] P2, A kilidini birakti
+[    2.307] C2, A kilidini aldi
+[    2.307] C2, A tamponundan 682 tuketti (0/6)
+[    2.307] C2, A kilidini birakti
+[    2.312] P1, A kilidini aldi
+[    2.312] P1, 636 uretti -> A (1/6)
+[    2.312] P1, A kilidini birakti
+[    2.312] C1, A kilidini aldi
+[    2.312] C1, A tamponundan 636 tuketti (0/6)
+[    2.312] C1, A kilidini birakti
+[    2.317] P2, A kilidini aldi
+[    2.317] P2, 728 uretti -> A (1/6)
+[    2.317] P2, A kilidini birakti
+[    2.317] C2, A kilidini aldi
+[    2.317] C2, A tamponundan 728 tuketti (0/6)
+[    2.317] C2, A kilidini birakti
+[    2.322] C1, A tamponu BOS, bekliyor
+[    2.324] P1, A kilidini aldi
+[    2.324] P1, 562 uretti -> A (1/6)
+[    2.324] P1, A kilidini birakti
+[    2.324] C1, A kilidini aldi
+[    2.324] C1, A tamponundan 562 tuketti (0/6)
+[    2.324] C1, A kilidini birakti
+[    2.327] P2, A kilidini aldi
+[    2.327] P2, 54 uretti -> A (1/6)
+[    2.327] P2, A kilidini birakti
+[    2.327] C2, A kilidini aldi
+[    2.327] C2, A tamponundan 54 tuketti (0/6)
+[    2.327] C2, A kilidini birakti
+[    2.334] P1, A kilidini aldi
+[    2.334] P1, 728 uretti -> A (1/6)
+[    2.334] P1, A kilidini birakti
+[    2.334] C1, A kilidini aldi
+[    2.334] C1, A tamponundan 728 tuketti (0/6)
+[    2.334] C1, A kilidini birakti
+[    2.337] P2, A kilidini aldi
+[    2.337] P2, 682 uretti -> A (1/6)
+[    2.337] P2, A kilidini birakti
+[    2.337] C2, A kilidini aldi
+[    2.337] C2, A tamponundan 682 tuketti (0/6)
+[    2.337] C2, A kilidini birakti
+[    2.344] C1, A tamponu BOS, bekliyor
+[    2.344] P1, A kilidini aldi
+[    2.344] P1, 418 uretti -> A (1/6)
+[    2.344] P1, A kilidini birakti
+[    2.344] C1, A kilidini aldi
+[    2.344] C1, A tamponundan 418 tuketti (0/6)
+[    2.344] C1, A kilidini birakti
+[    2.347] P2, A kilidini aldi
+[    2.347] P2, 423 uretti -> A (1/6)
+[    2.347] P2, A kilidini birakti
+[    2.348] C2, A kilidini aldi
+[    2.348] C2, A tamponundan 423 tuketti (0/6)
+[    2.348] C2, A kilidini birakti
+[    2.354] P1, A kilidini aldi
+[    2.354] P1, 685 uretti -> A (1/6)
+[    2.354] P1, A kilidini birakti
+[    2.354] C1, A kilidini aldi
+[    2.354] C1, A tamponundan 685 tuketti (0/6)
+[    2.354] C1, A kilidini birakti
+[    2.357] P2, A kilidini aldi
+[    2.357] P2, 237 uretti -> A (1/6)
+[    2.357] P2, A kilidini birakti
+[    2.358] C2, A kilidini aldi
+[    2.358] C2, A tamponundan 237 tuketti (0/6)
+[    2.358] C2, A kilidini birakti
+[    2.364] P1, A kilidini aldi
+[    2.364] P1, 234 uretti -> A (1/6)
+[    2.364] P1, A kilidini birakti
+[    2.365] C1, A kilidini aldi
+[    2.365] C1, A tamponundan 234 tuketti (0/6)
+[    2.365] C1, A kilidini birakti
+[    2.367] P2, A kilidini aldi
+[    2.367] P2, 41 uretti -> A (1/6)
+[    2.367] P2, A kilidini birakti
+[    2.368] C2, A kilidini aldi
+[    2.368] C2, A tamponundan 41 tuketti (0/6)
+[    2.368] C2, A kilidini birakti
+[    2.375] P1, A kilidini aldi
+[    2.375] P1, 464 uretti -> A (1/6)
+[    2.375] P1, A kilidini birakti
+[    2.375] C1, A kilidini aldi
+[    2.375] C1, A tamponundan 464 tuketti (0/6)
+[    2.375] C1, A kilidini birakti
+[    2.378] P2, A kilidini aldi
+[    2.378] P2, 379 uretti -> A (1/6)
+[    2.378] P2, A kilidini birakti
+[    2.378] C2, A kilidini aldi
+[    2.378] C2, A tamponundan 379 tuketti (0/6)
+[    2.378] C2, A kilidini birakti
+[    2.385] P1, A kilidini aldi
+[    2.385] P1, 441 uretti -> A (1/6)
+[    2.385] P1, A kilidini birakti
+[    2.385] C1, A kilidini aldi
+[    2.385] C1, A tamponundan 441 tuketti (0/6)
+[    2.385] C1, A kilidini birakti
+[    2.388] P2, A kilidini aldi
+[    2.388] P2, 292 uretti -> A (1/6)
+[    2.388] P2, A kilidini birakti
+[    2.388] C2, A kilidini aldi
+[    2.388] C2, A tamponundan 292 tuketti (0/6)
+[    2.388] C2, A kilidini birakti
+[    2.395] P1, A kilidini aldi
+[    2.395] P1, 917 uretti -> A (1/6)
+[    2.395] P1, A kilidini birakti
+[    2.395] C1, A kilidini aldi
+[    2.395] C1, A tamponundan 917 tuketti (0/6)
+[    2.395] C1, A kilidini birakti
+[    2.398] P2, A kilidini aldi
+[    2.398] P2, 366 uretti -> A (1/6)
+[    2.398] P2, A kilidini birakti
+[    2.398] C2, A kilidini aldi
+[    2.398] C2, A tamponundan 366 tuketti (0/6)
+[    2.398] C2, A kilidini birakti
+[    2.405] P1, A kilidini aldi
+[    2.405] P1, 576 uretti -> A (1/6)
+[    2.405] P1, A kilidini birakti
+[    2.405] C1, A kilidini aldi
+[    2.405] C1, A tamponundan 576 tuketti (0/6)
+[    2.405] C1, A kilidini birakti
+[    2.408] P2, A kilidini aldi
+[    2.408] P2, 888 uretti -> A (1/6)
+[    2.408] P2, A kilidini birakti
+[    2.408] C2, A kilidini aldi
+[    2.408] C2, A tamponundan 888 tuketti (0/6)
+[    2.408] C2, A kilidini birakti
+[    2.415] P1, A kilidini aldi
+[    2.415] P1, 312 uretti -> A (1/6)
+[    2.415] P1, A kilidini birakti
+[    2.415] C1, A kilidini aldi
+[    2.415] C1, A tamponundan 312 tuketti (0/6)
+[    2.415] C1, A kilidini birakti
+[    2.418] P2, A kilidini aldi
+[    2.418] P2, 186 uretti -> A (1/6)
+[    2.418] P2, A kilidini birakti
+[    2.419] C2, A kilidini aldi
+[    2.419] C2, A tamponundan 186 tuketti (0/6)
+[    2.419] C2, A kilidini birakti
+[    2.425] P1, A kilidini aldi
+[    2.425] P1, 154 uretti -> A (1/6)
+[    2.425] P1, A kilidini birakti
+[    2.426] C1, A kilidini aldi
+[    2.426] C1, A tamponundan 154 tuketti (0/6)
+[    2.426] C1, A kilidini birakti
+[    2.428] P2, A kilidini aldi
+[    2.428] P2, 125 uretti -> A (1/6)
+[    2.428] P2, A kilidini birakti
+[    2.429] C2, A kilidini aldi
+[    2.429] C2, A tamponundan 125 tuketti (0/6)
+[    2.429] C2, A kilidini birakti
+[    2.436] P1, A kilidini aldi
+[    2.436] P1, 346 uretti -> A (1/6)
+[    2.436] P1, A kilidini birakti
+[    2.436] C1, A kilidini aldi
+[    2.436] C1, A tamponundan 346 tuketti (0/6)
+[    2.436] C1, A kilidini birakti
+[    2.438] P2, A kilidini aldi
+[    2.438] P2, 992 uretti -> A (1/6)
+[    2.438] P2, A kilidini birakti
+[    2.439] C2, A kilidini aldi
+[    2.439] C2, A tamponundan 992 tuketti (0/6)
+[    2.439] C2, A kilidini birakti
+[    2.446] P1, A kilidini aldi
+[    2.446] P1, 336 uretti -> A (1/6)
+[    2.446] P1, A kilidini birakti
+[    2.446] C1, A kilidini aldi
+[    2.446] C1, A tamponundan 336 tuketti (0/6)
+[    2.446] C1, A kilidini birakti
+[    2.449] P2, A kilidini aldi
+[    2.449] P2, 858 uretti -> A (1/6)
+[    2.449] P2, A kilidini birakti
+[    2.449] C2, A kilidini aldi
+[    2.449] C2, A tamponundan 858 tuketti (0/6)
+[    2.449] C2, A kilidini birakti
+[    2.456] P1, A kilidini aldi
+[    2.456] P1, 715 uretti -> A (1/6)
+[    2.456] P1, A kilidini birakti

@@ -1,0 +1,2722 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : KILITLENMELI (kilitler ters sirada aliniyor)
+Tampon A       : boyut 5
+Tampon B       : boyut 5
+P1    uretici           -> A       her 100 ms
+P2    uretici           -> A       her 100 ms
+C1    tuketici+uretici  A -> B     her 10 ms
+C2    tuketici+uretici  A -> B     her 10 ms
+C3    tuketici+uretici  B -> A     her 10 ms
+C4    tuketici+uretici  B -> A     her 10 ms
+C5    tuketici+uretici  B -> A     her 10 ms
+C6    tuketici+uretici  B -> A     her 10 ms
+C7    tuketici+uretici  B -> A     her 10 ms
+C8    tuketici+uretici  B -> A     her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney5_kilitlenme.log
+[    0.201] *** KILITLENME TESPIT EDILDI (#1) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.301] *** KILITLENME TESPIT EDILDI (#2) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.401] *** KILITLENME TESPIT EDILDI (#3) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.503] *** KILITLENME TESPIT EDILDI (#4) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.603] *** KILITLENME TESPIT EDILDI (#5) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.703] *** KILITLENME TESPIT EDILDI (#6) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.803] *** KILITLENME TESPIT EDILDI (#7) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    0.903] *** KILITLENME TESPIT EDILDI (#8) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.003] *** KILITLENME TESPIT EDILDI (#9) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.104] *** KILITLENME TESPIT EDILDI (#10) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.204] *** KILITLENME TESPIT EDILDI (#11) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.304] *** KILITLENME TESPIT EDILDI (#12) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.404] *** KILITLENME TESPIT EDILDI (#13) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.504] *** KILITLENME TESPIT EDILDI (#14) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.604] *** KILITLENME TESPIT EDILDI (#15) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.705] *** KILITLENME TESPIT EDILDI (#16) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.805] *** KILITLENME TESPIT EDILDI (#17) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    1.905] *** KILITLENME TESPIT EDILDI (#18) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.005] *** KILITLENME TESPIT EDILDI (#19) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.105] *** KILITLENME TESPIT EDILDI (#20) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.205] *** KILITLENME TESPIT EDILDI (#21) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.306] *** KILITLENME TESPIT EDILDI (#22) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.406] *** KILITLENME TESPIT EDILDI (#23) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.506] *** KILITLENME TESPIT EDILDI (#24) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.606] *** KILITLENME TESPIT EDILDI (#25) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.706] *** KILITLENME TESPIT EDILDI (#26) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.806] *** KILITLENME TESPIT EDILDI (#27) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    2.907] *** KILITLENME TESPIT EDILDI (#28) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.007] *** KILITLENME TESPIT EDILDI (#29) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.107] *** KILITLENME TESPIT EDILDI (#30) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.208] *** KILITLENME TESPIT EDILDI (#31) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.308] *** KILITLENME TESPIT EDILDI (#32) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.408] *** KILITLENME TESPIT EDILDI (#33) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.508] *** KILITLENME TESPIT EDILDI (#34) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.608] *** KILITLENME TESPIT EDILDI (#35) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.709] *** KILITLENME TESPIT EDILDI (#36) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.809] *** KILITLENME TESPIT EDILDI (#37) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    3.910] *** KILITLENME TESPIT EDILDI (#38) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.010] *** KILITLENME TESPIT EDILDI (#39) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.110] *** KILITLENME TESPIT EDILDI (#40) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.211] *** KILITLENME TESPIT EDILDI (#41) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.312] *** KILITLENME TESPIT EDILDI (#42) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.412] *** KILITLENME TESPIT EDILDI (#43) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.513] *** KILITLENME TESPIT EDILDI (#44) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.613] *** KILITLENME TESPIT EDILDI (#45) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.713] *** KILITLENME TESPIT EDILDI (#46) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.813] *** KILITLENME TESPIT EDILDI (#47) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    4.913] *** KILITLENME TESPIT EDILDI (#48) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.013] *** KILITLENME TESPIT EDILDI (#49) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.014] DURUM: A ?/5 (kilit mesgul, bekleyen 4) | B ?/5 (kilit mesgul, bekleyen 1) | bekleyen is parcacigi=12, kilitlenme=49
+[    5.154] *** KILITLENME TESPIT EDILDI (#50) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.254] *** KILITLENME TESPIT EDILDI (#51) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.354] *** KILITLENME TESPIT EDILDI (#52) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.454] *** KILITLENME TESPIT EDILDI (#53) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.555] *** KILITLENME TESPIT EDILDI (#54) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.655] *** KILITLENME TESPIT EDILDI (#55) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.755] *** KILITLENME TESPIT EDILDI (#56) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.855] *** KILITLENME TESPIT EDILDI (#57) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    5.955] *** KILITLENME TESPIT EDILDI (#58) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.056] *** KILITLENME TESPIT EDILDI (#59) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.156] *** KILITLENME TESPIT EDILDI (#60) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.256] *** KILITLENME TESPIT EDILDI (#61) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.356] *** KILITLENME TESPIT EDILDI (#62) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.456] *** KILITLENME TESPIT EDILDI (#63) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.557] *** KILITLENME TESPIT EDILDI (#64) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.657] *** KILITLENME TESPIT EDILDI (#65) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.757] *** KILITLENME TESPIT EDILDI (#66) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.857] *** KILITLENME TESPIT EDILDI (#67) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    6.957] *** KILITLENME TESPIT EDILDI (#68) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.057] *** KILITLENME TESPIT EDILDI (#69) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.158] *** KILITLENME TESPIT EDILDI (#70) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.258] *** KILITLENME TESPIT EDILDI (#71) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.358] *** KILITLENME TESPIT EDILDI (#72) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.458] *** KILITLENME TESPIT EDILDI (#73) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.558] *** KILITLENME TESPIT EDILDI (#74) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.658] *** KILITLENME TESPIT EDILDI (#75) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.759] *** KILITLENME TESPIT EDILDI (#76) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.859] *** KILITLENME TESPIT EDILDI (#77) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    7.959] *** KILITLENME TESPIT EDILDI (#78) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.059] *** KILITLENME TESPIT EDILDI (#79) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.159] *** KILITLENME TESPIT EDILDI (#80) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.259] *** KILITLENME TESPIT EDILDI (#81) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.360] *** KILITLENME TESPIT EDILDI (#82) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.460] *** KILITLENME TESPIT EDILDI (#83) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.560] *** KILITLENME TESPIT EDILDI (#84) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.660] *** KILITLENME TESPIT EDILDI (#85) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.760] *** KILITLENME TESPIT EDILDI (#86) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.861] *** KILITLENME TESPIT EDILDI (#87) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    8.961] *** KILITLENME TESPIT EDILDI (#88) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.061] *** KILITLENME TESPIT EDILDI (#89) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.161] *** KILITLENME TESPIT EDILDI (#90) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.261] *** KILITLENME TESPIT EDILDI (#91) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.361] *** KILITLENME TESPIT EDILDI (#92) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.462] *** KILITLENME TESPIT EDILDI (#93) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.562] *** KILITLENME TESPIT EDILDI (#94) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.662] *** KILITLENME TESPIT EDILDI (#95) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.762] *** KILITLENME TESPIT EDILDI (#96) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.862] *** KILITLENME TESPIT EDILDI (#97) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[    9.962] *** KILITLENME TESPIT EDILDI (#98) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.063] *** KILITLENME TESPIT EDILDI (#99) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.063] DURUM: A ?/5 (kilit mesgul, bekleyen 2) | B ?/5 (kilit mesgul, bekleyen 2) | bekleyen is parcacigi=10, kilitlenme=99
+[   10.203] *** KILITLENME TESPIT EDILDI (#100) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.303] *** KILITLENME TESPIT EDILDI (#101) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.404] *** KILITLENME TESPIT EDILDI (#102) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.504] *** KILITLENME TESPIT EDILDI (#103) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.604] *** KILITLENME TESPIT EDILDI (#104) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.704] *** KILITLENME TESPIT EDILDI (#105) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.804] *** KILITLENME TESPIT EDILDI (#106) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   10.905] *** KILITLENME TESPIT EDILDI (#107) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.005] *** KILITLENME TESPIT EDILDI (#108) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.105] *** KILITLENME TESPIT EDILDI (#109) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.205] *** KILITLENME TESPIT EDILDI (#110) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.305] *** KILITLENME TESPIT EDILDI (#111) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.406] *** KILITLENME TESPIT EDILDI (#112) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.506] *** KILITLENME TESPIT EDILDI (#113) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.606] *** KILITLENME TESPIT EDILDI (#114) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.706] *** KILITLENME TESPIT EDILDI (#115) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.806] *** KILITLENME TESPIT EDILDI (#116) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   11.907] *** KILITLENME TESPIT EDILDI (#117) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.008] *** KILITLENME TESPIT EDILDI (#118) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.108] *** KILITLENME TESPIT EDILDI (#119) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.208] *** KILITLENME TESPIT EDILDI (#120) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.308] *** KILITLENME TESPIT EDILDI (#121) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.408] *** KILITLENME TESPIT EDILDI (#122) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.508] *** KILITLENME TESPIT EDILDI (#123) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.609] *** KILITLENME TESPIT EDILDI (#124) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.709] *** KILITLENME TESPIT EDILDI (#125) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.809] *** KILITLENME TESPIT EDILDI (#126) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   12.909] *** KILITLENME TESPIT EDILDI (#127) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.009] *** KILITLENME TESPIT EDILDI (#128) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.110] *** KILITLENME TESPIT EDILDI (#129) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.210] *** KILITLENME TESPIT EDILDI (#130) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.310] *** KILITLENME TESPIT EDILDI (#131) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.410] *** KILITLENME TESPIT EDILDI (#132) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.511] *** KILITLENME TESPIT EDILDI (#133) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.611] *** KILITLENME TESPIT EDILDI (#134) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.711] *** KILITLENME TESPIT EDILDI (#135) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.811] *** KILITLENME TESPIT EDILDI (#136) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   13.911] *** KILITLENME TESPIT EDILDI (#137) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.012] *** KILITLENME TESPIT EDILDI (#138) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.112] *** KILITLENME TESPIT EDILDI (#139) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.212] *** KILITLENME TESPIT EDILDI (#140) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.312] *** KILITLENME TESPIT EDILDI (#141) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.412] *** KILITLENME TESPIT EDILDI (#142) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.512] *** KILITLENME TESPIT EDILDI (#143) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.613] *** KILITLENME TESPIT EDILDI (#144) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.713] *** KILITLENME TESPIT EDILDI (#145) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.813] *** KILITLENME TESPIT EDILDI (#146) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   14.913] *** KILITLENME TESPIT EDILDI (#147) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.013] *** KILITLENME TESPIT EDILDI (#148) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.113] *** KILITLENME TESPIT EDILDI (#149) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.114] DURUM: A ?/5 (kilit mesgul, bekleyen 2) | B ?/5 (kilit mesgul, bekleyen 3) | bekleyen is parcacigi=12, kilitlenme=149
+[   15.254] *** KILITLENME TESPIT EDILDI (#150) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.354] *** KILITLENME TESPIT EDILDI (#151) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.455] *** KILITLENME TESPIT EDILDI (#152) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.555] *** KILITLENME TESPIT EDILDI (#153) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.655] *** KILITLENME TESPIT EDILDI (#154) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.755] *** KILITLENME TESPIT EDILDI (#155) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.855] *** KILITLENME TESPIT EDILDI (#156) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   15.955] *** KILITLENME TESPIT EDILDI (#157) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.056] *** KILITLENME TESPIT EDILDI (#158) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.156] *** KILITLENME TESPIT EDILDI (#159) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.256] *** KILITLENME TESPIT EDILDI (#160) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.356] *** KILITLENME TESPIT EDILDI (#161) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.456] *** KILITLENME TESPIT EDILDI (#162) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.557] *** KILITLENME TESPIT EDILDI (#163) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.657] *** KILITLENME TESPIT EDILDI (#164) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.757] *** KILITLENME TESPIT EDILDI (#165) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.857] *** KILITLENME TESPIT EDILDI (#166) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   16.957] *** KILITLENME TESPIT EDILDI (#167) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.058] *** KILITLENME TESPIT EDILDI (#168) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.158] *** KILITLENME TESPIT EDILDI (#169) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.258] *** KILITLENME TESPIT EDILDI (#170) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.358] *** KILITLENME TESPIT EDILDI (#171) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.458] *** KILITLENME TESPIT EDILDI (#172) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.558] *** KILITLENME TESPIT EDILDI (#173) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.659] *** KILITLENME TESPIT EDILDI (#174) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.759] *** KILITLENME TESPIT EDILDI (#175) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.859] *** KILITLENME TESPIT EDILDI (#176) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   17.959] *** KILITLENME TESPIT EDILDI (#177) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.059] *** KILITLENME TESPIT EDILDI (#178) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.159] *** KILITLENME TESPIT EDILDI (#179) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.260] *** KILITLENME TESPIT EDILDI (#180) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.360] *** KILITLENME TESPIT EDILDI (#181) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.460] *** KILITLENME TESPIT EDILDI (#182) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.560] *** KILITLENME TESPIT EDILDI (#183) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.660] *** KILITLENME TESPIT EDILDI (#184) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.760] *** KILITLENME TESPIT EDILDI (#185) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.861] *** KILITLENME TESPIT EDILDI (#186) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   18.961] *** KILITLENME TESPIT EDILDI (#187) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.061] *** KILITLENME TESPIT EDILDI (#188) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.161] *** KILITLENME TESPIT EDILDI (#189) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.261] *** KILITLENME TESPIT EDILDI (#190) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.361] *** KILITLENME TESPIT EDILDI (#191) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.461] *** KILITLENME TESPIT EDILDI (#192) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.562] *** KILITLENME TESPIT EDILDI (#193) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.662] *** KILITLENME TESPIT EDILDI (#194) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.762] *** KILITLENME TESPIT EDILDI (#195) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.862] *** KILITLENME TESPIT EDILDI (#196) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   19.962] *** KILITLENME TESPIT EDILDI (#197) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.062] *** KILITLENME TESPIT EDILDI (#198) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.162] *** KILITLENME TESPIT EDILDI (#199) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.162] DURUM: A ?/5 (kilit mesgul, bekleyen 2) | B ?/5 (kilit mesgul, bekleyen 3) | bekleyen is parcacigi=12, kilitlenme=199
+[   20.303] *** KILITLENME TESPIT EDILDI (#200) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.403] *** KILITLENME TESPIT EDILDI (#201) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.503] *** KILITLENME TESPIT EDILDI (#202) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.603] *** KILITLENME TESPIT EDILDI (#203) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.703] *** KILITLENME TESPIT EDILDI (#204) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.803] *** KILITLENME TESPIT EDILDI (#205) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   20.904] *** KILITLENME TESPIT EDILDI (#206) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.004] *** KILITLENME TESPIT EDILDI (#207) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.104] *** KILITLENME TESPIT EDILDI (#208) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.204] *** KILITLENME TESPIT EDILDI (#209) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.304] *** KILITLENME TESPIT EDILDI (#210) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.404] *** KILITLENME TESPIT EDILDI (#211) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.505] *** KILITLENME TESPIT EDILDI (#212) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.605] *** KILITLENME TESPIT EDILDI (#213) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.705] *** KILITLENME TESPIT EDILDI (#214) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.805] *** KILITLENME TESPIT EDILDI (#215) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   21.905] *** KILITLENME TESPIT EDILDI (#216) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.005] *** KILITLENME TESPIT EDILDI (#217) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.106] *** KILITLENME TESPIT EDILDI (#218) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.206] *** KILITLENME TESPIT EDILDI (#219) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.308] *** KILITLENME TESPIT EDILDI (#220) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.408] *** KILITLENME TESPIT EDILDI (#221) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.508] *** KILITLENME TESPIT EDILDI (#222) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.608] *** KILITLENME TESPIT EDILDI (#223) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.709] *** KILITLENME TESPIT EDILDI (#224) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.809] *** KILITLENME TESPIT EDILDI (#225) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   22.909] *** KILITLENME TESPIT EDILDI (#226) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.009] *** KILITLENME TESPIT EDILDI (#227) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.109] *** KILITLENME TESPIT EDILDI (#228) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.209] *** KILITLENME TESPIT EDILDI (#229) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.310] *** KILITLENME TESPIT EDILDI (#230) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.410] *** KILITLENME TESPIT EDILDI (#231) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.510] *** KILITLENME TESPIT EDILDI (#232) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.610] *** KILITLENME TESPIT EDILDI (#233) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.710] *** KILITLENME TESPIT EDILDI (#234) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.811] *** KILITLENME TESPIT EDILDI (#235) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   23.911] *** KILITLENME TESPIT EDILDI (#236) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.011] *** KILITLENME TESPIT EDILDI (#237) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.111] *** KILITLENME TESPIT EDILDI (#238) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.211] *** KILITLENME TESPIT EDILDI (#239) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.312] *** KILITLENME TESPIT EDILDI (#240) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.412] *** KILITLENME TESPIT EDILDI (#241) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.512] *** KILITLENME TESPIT EDILDI (#242) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.612] *** KILITLENME TESPIT EDILDI (#243) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.712] *** KILITLENME TESPIT EDILDI (#244) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.812] *** KILITLENME TESPIT EDILDI (#245) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   24.913] *** KILITLENME TESPIT EDILDI (#246) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.013] *** KILITLENME TESPIT EDILDI (#247) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.113] *** KILITLENME TESPIT EDILDI (#248) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.213] *** KILITLENME TESPIT EDILDI (#249) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.213] DURUM: A ?/5 (kilit mesgul, bekleyen 1) | B ?/5 (kilit mesgul, bekleyen 4) | bekleyen is parcacigi=12, kilitlenme=249
+[   25.353] *** KILITLENME TESPIT EDILDI (#250) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.454] *** KILITLENME TESPIT EDILDI (#251) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.554] *** KILITLENME TESPIT EDILDI (#252) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.654] *** KILITLENME TESPIT EDILDI (#253) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.754] *** KILITLENME TESPIT EDILDI (#254) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.854] *** KILITLENME TESPIT EDILDI (#255) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   25.955] *** KILITLENME TESPIT EDILDI (#256) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.055] *** KILITLENME TESPIT EDILDI (#257) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.155] *** KILITLENME TESPIT EDILDI (#258) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.255] *** KILITLENME TESPIT EDILDI (#259) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.355] *** KILITLENME TESPIT EDILDI (#260) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.456] *** KILITLENME TESPIT EDILDI (#261) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.556] *** KILITLENME TESPIT EDILDI (#262) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.656] *** KILITLENME TESPIT EDILDI (#263) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.756] *** KILITLENME TESPIT EDILDI (#264) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.856] *** KILITLENME TESPIT EDILDI (#265) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   26.956] *** KILITLENME TESPIT EDILDI (#266) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.057] *** KILITLENME TESPIT EDILDI (#267) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.157] *** KILITLENME TESPIT EDILDI (#268) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.257] *** KILITLENME TESPIT EDILDI (#269) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.357] *** KILITLENME TESPIT EDILDI (#270) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.457] *** KILITLENME TESPIT EDILDI (#271) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.558] *** KILITLENME TESPIT EDILDI (#272) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.658] *** KILITLENME TESPIT EDILDI (#273) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.758] *** KILITLENME TESPIT EDILDI (#274) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.858] *** KILITLENME TESPIT EDILDI (#275) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   27.959] *** KILITLENME TESPIT EDILDI (#276) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.059] *** KILITLENME TESPIT EDILDI (#277) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.159] *** KILITLENME TESPIT EDILDI (#278) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.259] *** KILITLENME TESPIT EDILDI (#279) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.359] *** KILITLENME TESPIT EDILDI (#280) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.460] *** KILITLENME TESPIT EDILDI (#281) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.560] *** KILITLENME TESPIT EDILDI (#282) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.660] *** KILITLENME TESPIT EDILDI (#283) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.760] *** KILITLENME TESPIT EDILDI (#284) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.860] *** KILITLENME TESPIT EDILDI (#285) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   28.960] *** KILITLENME TESPIT EDILDI (#286) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.061] *** KILITLENME TESPIT EDILDI (#287) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.161] *** KILITLENME TESPIT EDILDI (#288) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.261] *** KILITLENME TESPIT EDILDI (#289) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.361] *** KILITLENME TESPIT EDILDI (#290) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.461] *** KILITLENME TESPIT EDILDI (#291) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.562] *** KILITLENME TESPIT EDILDI (#292) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.662] *** KILITLENME TESPIT EDILDI (#293) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.762] *** KILITLENME TESPIT EDILDI (#294) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.862] *** KILITLENME TESPIT EDILDI (#295) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   29.962] *** KILITLENME TESPIT EDILDI (#296) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.063] *** KILITLENME TESPIT EDILDI (#297) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.163] *** KILITLENME TESPIT EDILDI (#298) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.263] *** KILITLENME TESPIT EDILDI (#299) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.263] DURUM: A ?/5 (kilit mesgul, bekleyen 3) | B ?/5 (kilit mesgul, bekleyen 2) | bekleyen is parcacigi=12, kilitlenme=299
+[   30.403] *** KILITLENME TESPIT EDILDI (#300) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.503] *** KILITLENME TESPIT EDILDI (#301) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.604] *** KILITLENME TESPIT EDILDI (#302) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.704] *** KILITLENME TESPIT EDILDI (#303) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.804] *** KILITLENME TESPIT EDILDI (#304) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   30.904] *** KILITLENME TESPIT EDILDI (#305) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.004] *** KILITLENME TESPIT EDILDI (#306) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.105] *** KILITLENME TESPIT EDILDI (#307) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.205] *** KILITLENME TESPIT EDILDI (#308) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.305] *** KILITLENME TESPIT EDILDI (#309) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.405] *** KILITLENME TESPIT EDILDI (#310) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.505] *** KILITLENME TESPIT EDILDI (#311) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.605] *** KILITLENME TESPIT EDILDI (#312) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.706] *** KILITLENME TESPIT EDILDI (#313) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.806] *** KILITLENME TESPIT EDILDI (#314) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   31.906] *** KILITLENME TESPIT EDILDI (#315) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.006] *** KILITLENME TESPIT EDILDI (#316) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.106] *** KILITLENME TESPIT EDILDI (#317) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.206] *** KILITLENME TESPIT EDILDI (#318) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.307] *** KILITLENME TESPIT EDILDI (#319) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.407] *** KILITLENME TESPIT EDILDI (#320) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.507] *** KILITLENME TESPIT EDILDI (#321) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.607] *** KILITLENME TESPIT EDILDI (#322) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.708] *** KILITLENME TESPIT EDILDI (#323) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.808] *** KILITLENME TESPIT EDILDI (#324) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   32.908] *** KILITLENME TESPIT EDILDI (#325) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.008] *** KILITLENME TESPIT EDILDI (#326) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.108] *** KILITLENME TESPIT EDILDI (#327) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.208] *** KILITLENME TESPIT EDILDI (#328) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.309] *** KILITLENME TESPIT EDILDI (#329) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.409] *** KILITLENME TESPIT EDILDI (#330) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.509] *** KILITLENME TESPIT EDILDI (#331) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.609] *** KILITLENME TESPIT EDILDI (#332) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.709] *** KILITLENME TESPIT EDILDI (#333) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.810] *** KILITLENME TESPIT EDILDI (#334) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   33.910] *** KILITLENME TESPIT EDILDI (#335) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.010] *** KILITLENME TESPIT EDILDI (#336) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.110] *** KILITLENME TESPIT EDILDI (#337) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.210] *** KILITLENME TESPIT EDILDI (#338) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.311] *** KILITLENME TESPIT EDILDI (#339) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.411] *** KILITLENME TESPIT EDILDI (#340) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.511] *** KILITLENME TESPIT EDILDI (#341) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.611] *** KILITLENME TESPIT EDILDI (#342) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.711] *** KILITLENME TESPIT EDILDI (#343) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.811] *** KILITLENME TESPIT EDILDI (#344) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   34.912] *** KILITLENME TESPIT EDILDI (#345) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.012] *** KILITLENME TESPIT EDILDI (#346) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.112] *** KILITLENME TESPIT EDILDI (#347) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.212] *** KILITLENME TESPIT EDILDI (#348) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.312] *** KILITLENME TESPIT EDILDI (#349) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.312] DURUM: A ?/5 (kilit mesgul, bekleyen 1) | B ?/5 (kilit mesgul, bekleyen 4) | bekleyen is parcacigi=10, kilitlenme=349
+[   35.453] *** KILITLENME TESPIT EDILDI (#350) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.553] *** KILITLENME TESPIT EDILDI (#351) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.653] *** KILITLENME TESPIT EDILDI (#352) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.753] *** KILITLENME TESPIT EDILDI (#353) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.853] *** KILITLENME TESPIT EDILDI (#354) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   35.954] *** KILITLENME TESPIT EDILDI (#355) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.054] *** KILITLENME TESPIT EDILDI (#356) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.154] *** KILITLENME TESPIT EDILDI (#357) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.254] *** KILITLENME TESPIT EDILDI (#358) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.354] *** KILITLENME TESPIT EDILDI (#359) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.454] *** KILITLENME TESPIT EDILDI (#360) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.555] *** KILITLENME TESPIT EDILDI (#361) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.655] *** KILITLENME TESPIT EDILDI (#362) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.755] *** KILITLENME TESPIT EDILDI (#363) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.855] *** KILITLENME TESPIT EDILDI (#364) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   36.955] *** KILITLENME TESPIT EDILDI (#365) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.055] *** KILITLENME TESPIT EDILDI (#366) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.156] *** KILITLENME TESPIT EDILDI (#367) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.256] *** KILITLENME TESPIT EDILDI (#368) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.356] *** KILITLENME TESPIT EDILDI (#369) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.456] *** KILITLENME TESPIT EDILDI (#370) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.556] *** KILITLENME TESPIT EDILDI (#371) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.657] *** KILITLENME TESPIT EDILDI (#372) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.757] *** KILITLENME TESPIT EDILDI (#373) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.857] *** KILITLENME TESPIT EDILDI (#374) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   37.957] *** KILITLENME TESPIT EDILDI (#375) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.057] *** KILITLENME TESPIT EDILDI (#376) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.157] *** KILITLENME TESPIT EDILDI (#377) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.258] *** KILITLENME TESPIT EDILDI (#378) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.358] *** KILITLENME TESPIT EDILDI (#379) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.458] *** KILITLENME TESPIT EDILDI (#380) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.558] *** KILITLENME TESPIT EDILDI (#381) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.658] *** KILITLENME TESPIT EDILDI (#382) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.758] *** KILITLENME TESPIT EDILDI (#383) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.859] *** KILITLENME TESPIT EDILDI (#384) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   38.959] *** KILITLENME TESPIT EDILDI (#385) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.059] *** KILITLENME TESPIT EDILDI (#386) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.159] *** KILITLENME TESPIT EDILDI (#387) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.259] *** KILITLENME TESPIT EDILDI (#388) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.360] *** KILITLENME TESPIT EDILDI (#389) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.460] *** KILITLENME TESPIT EDILDI (#390) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.560] *** KILITLENME TESPIT EDILDI (#391) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.660] *** KILITLENME TESPIT EDILDI (#392) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.760] *** KILITLENME TESPIT EDILDI (#393) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.861] *** KILITLENME TESPIT EDILDI (#394) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   39.961] *** KILITLENME TESPIT EDILDI (#395) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.061] *** KILITLENME TESPIT EDILDI (#396) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.161] *** KILITLENME TESPIT EDILDI (#397) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.261] *** KILITLENME TESPIT EDILDI (#398) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.361] *** KILITLENME TESPIT EDILDI (#399) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.361] DURUM: A 4/5 (eklenen 345, alinan 341, kilit bekleyen 4) | B 2/5 (eklenen 119, alinan 117, kilit bekleyen 1) | bekleyen is parcacigi=12, kilitlenme=399
+[   40.481] *** KILITLENME TESPIT EDILDI (#400) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.581] *** KILITLENME TESPIT EDILDI (#401) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.681] *** KILITLENME TESPIT EDILDI (#402) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.781] *** KILITLENME TESPIT EDILDI (#403) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.882] *** KILITLENME TESPIT EDILDI (#404) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   40.982] *** KILITLENME TESPIT EDILDI (#405) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.082] *** KILITLENME TESPIT EDILDI (#406) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.182] *** KILITLENME TESPIT EDILDI (#407) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.282] *** KILITLENME TESPIT EDILDI (#408) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.383] *** KILITLENME TESPIT EDILDI (#409) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.483] *** KILITLENME TESPIT EDILDI (#410) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.583] *** KILITLENME TESPIT EDILDI (#411) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.683] *** KILITLENME TESPIT EDILDI (#412) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.783] *** KILITLENME TESPIT EDILDI (#413) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.884] *** KILITLENME TESPIT EDILDI (#414) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   41.984] *** KILITLENME TESPIT EDILDI (#415) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.084] *** KILITLENME TESPIT EDILDI (#416) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.184] *** KILITLENME TESPIT EDILDI (#417) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.284] *** KILITLENME TESPIT EDILDI (#418) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.384] *** KILITLENME TESPIT EDILDI (#419) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.485] *** KILITLENME TESPIT EDILDI (#420) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.585] *** KILITLENME TESPIT EDILDI (#421) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.685] *** KILITLENME TESPIT EDILDI (#422) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.785] *** KILITLENME TESPIT EDILDI (#423) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.885] *** KILITLENME TESPIT EDILDI (#424) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   42.985] *** KILITLENME TESPIT EDILDI (#425) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.086] *** KILITLENME TESPIT EDILDI (#426) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.186] *** KILITLENME TESPIT EDILDI (#427) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.286] *** KILITLENME TESPIT EDILDI (#428) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.386] *** KILITLENME TESPIT EDILDI (#429) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.486] *** KILITLENME TESPIT EDILDI (#430) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.587] *** KILITLENME TESPIT EDILDI (#431) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.687] *** KILITLENME TESPIT EDILDI (#432) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.787] *** KILITLENME TESPIT EDILDI (#433) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.887] *** KILITLENME TESPIT EDILDI (#434) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   43.987] *** KILITLENME TESPIT EDILDI (#435) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.087] *** KILITLENME TESPIT EDILDI (#436) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.188] *** KILITLENME TESPIT EDILDI (#437) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.288] *** KILITLENME TESPIT EDILDI (#438) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.389] *** KILITLENME TESPIT EDILDI (#439) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.490] *** KILITLENME TESPIT EDILDI (#440) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.590] *** KILITLENME TESPIT EDILDI (#441) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.690] *** KILITLENME TESPIT EDILDI (#442) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.790] *** KILITLENME TESPIT EDILDI (#443) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.891] *** KILITLENME TESPIT EDILDI (#444) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   44.991] *** KILITLENME TESPIT EDILDI (#445) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.091] *** KILITLENME TESPIT EDILDI (#446) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.191] *** KILITLENME TESPIT EDILDI (#447) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.291] *** KILITLENME TESPIT EDILDI (#448) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.392] *** KILITLENME TESPIT EDILDI (#449) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.392] DURUM: A ?/5 (kilit mesgul, bekleyen 4) | B ?/5 (kilit mesgul, bekleyen 1) | bekleyen is parcacigi=12, kilitlenme=449
+[   45.532] *** KILITLENME TESPIT EDILDI (#450) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.632] *** KILITLENME TESPIT EDILDI (#451) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.733] *** KILITLENME TESPIT EDILDI (#452) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.833] *** KILITLENME TESPIT EDILDI (#453) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   45.933] *** KILITLENME TESPIT EDILDI (#454) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.033] *** KILITLENME TESPIT EDILDI (#455) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.133] *** KILITLENME TESPIT EDILDI (#456) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.233] *** KILITLENME TESPIT EDILDI (#457) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.334] *** KILITLENME TESPIT EDILDI (#458) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.434] *** KILITLENME TESPIT EDILDI (#459) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.534] *** KILITLENME TESPIT EDILDI (#460) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.634] *** KILITLENME TESPIT EDILDI (#461) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.734] *** KILITLENME TESPIT EDILDI (#462) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.834] *** KILITLENME TESPIT EDILDI (#463) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   46.935] *** KILITLENME TESPIT EDILDI (#464) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.035] *** KILITLENME TESPIT EDILDI (#465) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.135] *** KILITLENME TESPIT EDILDI (#466) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.235] *** KILITLENME TESPIT EDILDI (#467) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.335] *** KILITLENME TESPIT EDILDI (#468) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.435] *** KILITLENME TESPIT EDILDI (#469) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.536] *** KILITLENME TESPIT EDILDI (#470) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.636] *** KILITLENME TESPIT EDILDI (#471) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.736] *** KILITLENME TESPIT EDILDI (#472) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.837] *** KILITLENME TESPIT EDILDI (#473) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   47.937] *** KILITLENME TESPIT EDILDI (#474) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.037] *** KILITLENME TESPIT EDILDI (#475) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.137] *** KILITLENME TESPIT EDILDI (#476) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.238] *** KILITLENME TESPIT EDILDI (#477) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.338] *** KILITLENME TESPIT EDILDI (#478) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.438] *** KILITLENME TESPIT EDILDI (#479) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.538] *** KILITLENME TESPIT EDILDI (#480) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.639] *** KILITLENME TESPIT EDILDI (#481) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.739] *** KILITLENME TESPIT EDILDI (#482) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.839] *** KILITLENME TESPIT EDILDI (#483) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   48.939] *** KILITLENME TESPIT EDILDI (#484) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.039] *** KILITLENME TESPIT EDILDI (#485) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.140] *** KILITLENME TESPIT EDILDI (#486) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.240] *** KILITLENME TESPIT EDILDI (#487) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.340] *** KILITLENME TESPIT EDILDI (#488) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.440] *** KILITLENME TESPIT EDILDI (#489) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.540] *** KILITLENME TESPIT EDILDI (#490) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.641] *** KILITLENME TESPIT EDILDI (#491) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.741] *** KILITLENME TESPIT EDILDI (#492) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.841] *** KILITLENME TESPIT EDILDI (#493) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   49.941] *** KILITLENME TESPIT EDILDI (#494) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.041] *** KILITLENME TESPIT EDILDI (#495) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.142] *** KILITLENME TESPIT EDILDI (#496) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.242] *** KILITLENME TESPIT EDILDI (#497) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.342] *** KILITLENME TESPIT EDILDI (#498) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.442] *** KILITLENME TESPIT EDILDI (#499) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.442] DURUM: A ?/5 (kilit mesgul, bekleyen 2) | B ?/5 (kilit mesgul, bekleyen 3) | bekleyen is parcacigi=12, kilitlenme=499
+[   50.583] *** KILITLENME TESPIT EDILDI (#500) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.683] *** KILITLENME TESPIT EDILDI (#501) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.783] *** KILITLENME TESPIT EDILDI (#502) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.883] *** KILITLENME TESPIT EDILDI (#503) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   50.983] *** KILITLENME TESPIT EDILDI (#504) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.083] *** KILITLENME TESPIT EDILDI (#505) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.185] *** KILITLENME TESPIT EDILDI (#506) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.286] *** KILITLENME TESPIT EDILDI (#507) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.386] *** KILITLENME TESPIT EDILDI (#508) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.486] *** KILITLENME TESPIT EDILDI (#509) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.586] *** KILITLENME TESPIT EDILDI (#510) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.686] *** KILITLENME TESPIT EDILDI (#511) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.786] *** KILITLENME TESPIT EDILDI (#512) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.887] *** KILITLENME TESPIT EDILDI (#513) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   51.987] *** KILITLENME TESPIT EDILDI (#514) ***
+            Dongusel bekleme (wait-for): C1 -> C7 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.087] *** KILITLENME TESPIT EDILDI (#515) ***
+            Dongusel bekleme (wait-for): C2 -> C4 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.187] *** KILITLENME TESPIT EDILDI (#516) ***
+            Dongusel bekleme (wait-for): C2 -> C5 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.287] *** KILITLENME TESPIT EDILDI (#517) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.388] *** KILITLENME TESPIT EDILDI (#518) ***
+            Dongusel bekleme (wait-for): C2 -> C6 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.488] *** KILITLENME TESPIT EDILDI (#519) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C2 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.588] *** KILITLENME TESPIT EDILDI (#520) ***
+            Dongusel bekleme (wait-for): C1 -> C5 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C5)
+            C5   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C5 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.688] *** KILITLENME TESPIT EDILDI (#521) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.788] *** KILITLENME TESPIT EDILDI (#522) ***
+            Dongusel bekleme (wait-for): C2 -> C3 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.888] *** KILITLENME TESPIT EDILDI (#523) ***
+            Dongusel bekleme (wait-for): C1 -> C4 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C4)
+            C4   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C4 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   52.989] *** KILITLENME TESPIT EDILDI (#524) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   53.089] *** KILITLENME TESPIT EDILDI (#525) ***
+            Dongusel bekleme (wait-for): C2 -> C8 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C8 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   53.189] *** KILITLENME TESPIT EDILDI (#526) ***
+            Dongusel bekleme (wait-for): C2 -> C7 -> C2
+            C2   tutuyor: A     bekliyor: B kilidi (sahibi C7)
+            C7   tutuyor: B     bekliyor: A kilidi (sahibi C2)
+            Cozum: C7 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   53.289] *** KILITLENME TESPIT EDILDI (#527) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   53.389] *** KILITLENME TESPIT EDILDI (#528) ***
+            Dongusel bekleme (wait-for): C1 -> C8 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C8)
+            C8   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C1 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   53.489] *** KILITLENME TESPIT EDILDI (#529) ***
+            Dongusel bekleme (wait-for): C1 -> C3 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C3)
+            C3   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C3 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   53.590] *** KILITLENME TESPIT EDILDI (#530) ***
+            Dongusel bekleme (wait-for): C1 -> C6 -> C1
+            C1   tutuyor: A     bekliyor: B kilidi (sahibi C6)
+            C6   tutuyor: B     bekliyor: A kilidi (sahibi C1)
+            Cozum: C6 kurban secildi, kilitlerini birakip tekrar deneyecek
+[   55.493] UYARI: 1 is parcacigi 2 sn'den uzun suredir bloke: C7(B tampon bos, 2.3 sn)
+[   55.493] DURUM: A 0/5 (eklenen 524, alinan 524, kilit bekleyen 0) | B 0/5 (eklenen 195, alinan 195, kilit bekleyen 0) | bekleyen is parcacigi=10, kilitlenme=530
+[   56.495] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C3(B tampon bos, 3.0 sn) C4(B tampon bos, 2.9 sn) C6(B tampon bos, 2.9 sn) C7(B tampon bos, 3.3 sn)
+[   57.496] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C3(B tampon bos, 4.0 sn) C4(B tampon bos, 3.9 sn) C6(B tampon bos, 3.9 sn) C7(B tampon bos, 4.3 sn)
+[   58.498] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C3(B tampon bos, 5.0 sn) C4(B tampon bos, 4.9 sn) C6(B tampon bos, 4.9 sn) C7(B tampon bos, 5.3 sn)
+[   59.499] UYARI: 4 is parcacigi 2 sn'den uzun suredir bloke: C3(B tampon bos, 6.0 sn) C4(B tampon bos, 5.9 sn) C6(B tampon bos, 5.9 sn) C7(B tampon bos, 6.3 sn)
+[   60.009] Sure doldu, is parcaciklari durduruluyor...
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.10 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      203       0          39.69      66.0     191.73           0
+  P2    uretici      218       0          38.16      63.5     168.86           0
+  C1    donusturucu  144       144        57.50      95.7     145.21           68
+  C2    donusturucu  143       143        57.44      95.6     147.28           67
+  C3    donusturucu  32        32         58.57      97.5     206.24           68
+  C4    donusturucu  25        25         58.80      97.8     234.26           63
+  C5    donusturucu  81        81         58.20      96.8     194.66           64
+  C6    donusturucu  30        30         58.61      97.5     218.69           67
+  C7    donusturucu  24        24         58.74      97.7     224.19           66
+  C8    donusturucu  95        95         57.98      96.5     170.04           67
+  C9    tuketici     0         207        57.93      96.4     216.98           0
+  C10   tuketici     0         214        57.90      96.3     214.46           0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     5      708       708        0      145.68                 0
+  B     5      287       287        0      595.26                 0
+
+Kaynak cekismesi (kilit istekleri):
+  Kilit   Istek     Beklemeli   Oran
+  A       1946      927         %47.6
+  B       1104      598         %54.2
+
+Performans ozeti:
+  Verim (throughput)          : 16.6 tuketim/sn  (16.6 uretim/sn)
+  Ort. bloke suresi / is parc.: 54.96 sn  (calisma suresinin %91.4'i)
+  CPU kullanimi               : 0.52 sn CPU, %0.9 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 530  (dakikada 529.1)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================
