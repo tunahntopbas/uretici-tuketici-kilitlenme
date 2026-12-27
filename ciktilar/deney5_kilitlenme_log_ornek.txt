@@ -1,0 +1,3000 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : KILITLENMELI (kilitler ters sirada aliniyor)
+Tampon A       : boyut 5
+Tampon B       : boyut 5
+P1    uretici           -> A       her 100 ms
+P2    uretici           -> A       her 100 ms
+C1    tuketici+uretici  A -> B     her 10 ms
+C2    tuketici+uretici  A -> B     her 10 ms
+C3    tuketici+uretici  B -> A     her 10 ms
+C4    tuketici+uretici  B -> A     her 10 ms
+C5    tuketici+uretici  B -> A     her 10 ms
+C6    tuketici+uretici  B -> A     her 10 ms
+C7    tuketici+uretici  B -> A     her 10 ms
+C8    tuketici+uretici  B -> A     her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney5_kilitlenme.log
+[    0.100] P1, A kilidini aldi
+[    0.100] P1 uretti: 85 -> A (1/5)
+[    0.100] P1, A kilidini birakti
+[    0.100] C1, A kilidini aldi
+[    0.100] P2, A kilidini bekliyor
+[    0.111] C1, B kilidini aldi
+[    0.111] C1 tuketti: 85 <- A (0/5)
+[    0.111] C1 uretti: 171 -> B (1/5)
+[    0.111] C1, B kilidini birakti
+[    0.111] C1, A kilidini birakti
+[    0.111] P2, A kilidini aldi (10.2 ms bekledi)
+[    0.111] P2 uretti: 510 -> A (1/5)
+[    0.111] P2, A kilidini birakti
+[    0.111] C2, A kilidini aldi
+[    0.111] C7, B kilidini aldi
+[    0.121] C2, B kilidini bekliyor
+[    0.121] C7, A kilidini bekliyor
+[    0.201] P1, A kilidini bekliyor
+[    0.201] *** KILITLENME #1 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    0.211] P2, A kilidini bekliyor
+[    0.221] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    0.221] C7, B kilidini birakti
+[    0.221] C2, B kilidini aldi (100.4 ms bekledi)
+[    0.221] C2 tuketti: 510 <- A (0/5)
+[    0.221] C2 uretti: 21 -> B (2/5)
+[    0.221] C2, B kilidini birakti
+[    0.221] C2, A kilidini birakti
+[    0.221] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    0.221] C5, B kilidini aldi
+[    0.221] C6, B kilidini bekliyor
+[    0.221] P1, A kilidini aldi (20.7 ms bekledi)
+[    0.221] P1 uretti: 870 -> A (1/5)
+[    0.221] P1, A kilidini birakti
+[    0.221] P2, A kilidini aldi (10.7 ms bekledi)
+[    0.221] P2 uretti: 516 -> A (2/5)
+[    0.221] P2, A kilidini birakti
+[    0.221] C10, A kilidini bekliyor
+[    0.221] C10, A kilidini aldi (0.0 ms bekledi)
+[    0.221] C10 tuketti: 870 <- A (1/5)
+[    0.221] C10, A kilidini birakti
+[    0.221] C9, A kilidini aldi
+[    0.221] C9 tuketti: 516 <- A (0/5)
+[    0.221] C9, A kilidini birakti
+[    0.231] C5, A kilidini aldi
+[    0.231] C5 tuketti: 171 <- B (1/5)
+[    0.231] C5 uretti: 343 -> A (1/5)
+[    0.231] C5, A kilidini birakti
+[    0.231] C5, B kilidini birakti
+[    0.232] C6, B kilidini aldi (10.3 ms bekledi)
+[    0.232] C1, A kilidini aldi
+[    0.242] C6, A kilidini bekliyor
+[    0.242] C1, B kilidini bekliyor
+[    0.301] *** KILITLENME #2 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    0.322] P1, A kilidini bekliyor
+[    0.322] P2, A kilidini bekliyor
+[    0.342] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    0.342] C1, A kilidini birakti
+[    0.342] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    0.342] P1, A kilidini aldi (20.6 ms bekledi)
+[    0.342] P1 uretti: 530 -> A (2/5)
+[    0.342] P1, A kilidini birakti
+[    0.342] P2, A kilidini aldi (20.6 ms bekledi)
+[    0.342] P2 uretti: 530 -> A (3/5)
+[    0.342] P2, A kilidini birakti
+[    0.342] C6, A kilidini aldi (100.4 ms bekledi)
+[    0.342] C6 tuketti: 21 <- B (0/5)
+[    0.342] C6 uretti: 43 -> A (4/5)
+[    0.342] C6, A kilidini birakti
+[    0.342] C6, B kilidini birakti
+[    0.342] C2, A kilidini bekliyor
+[    0.342] C2, A kilidini aldi (0.0 ms bekledi)
+[    0.342] C10, A kilidini bekliyor
+[    0.342] C9, A kilidini bekliyor
+[    0.349] C1, A kilidini bekliyor
+[    0.352] C2, B kilidini aldi
+[    0.352] C2 tuketti: 343 <- A (3/5)
+[    0.352] C2 uretti: 687 -> B (1/5)
+[    0.352] C2, B kilidini birakti
+[    0.352] C2, A kilidini birakti
+[    0.352] C3, B kilidini aldi
+[    0.352] C10, A kilidini aldi (10.2 ms bekledi)
+[    0.352] C10 tuketti: 530 <- A (2/5)
+[    0.352] C10, A kilidini birakti
+[    0.352] C9, A kilidini aldi (10.3 ms bekledi)
+[    0.352] C9 tuketti: 530 <- A (1/5)
+[    0.352] C9, A kilidini birakti
+[    0.353] C1, A kilidini aldi (3.3 ms bekledi)
+[    0.363] C3, A kilidini bekliyor
+[    0.363] C1, B kilidini bekliyor
+[    0.401] *** KILITLENME #3 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    0.413] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    0.413] C3, B kilidini birakti
+[    0.413] C1, B kilidini aldi (50.1 ms bekledi)
+[    0.413] C1 tuketti: 43 <- A (0/5)
+[    0.413] C1 uretti: 87 -> B (2/5)
+[    0.413] C1, B kilidini birakti
+[    0.413] C1, A kilidini birakti
+[    0.413] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    0.413] C5, B kilidini aldi
+[    0.413] C7, B kilidini bekliyor
+[    0.423] C5, A kilidini aldi
+[    0.423] C5 tuketti: 687 <- B (1/5)
+[    0.423] C5 uretti: 375 -> A (1/5)
+[    0.423] C5, A kilidini birakti
+[    0.423] C5, B kilidini birakti
+[    0.423] C7, B kilidini aldi (10.3 ms bekledi)
+[    0.423] C2, A kilidini aldi
+[    0.433] C7, A kilidini bekliyor
+[    0.433] C2, B kilidini bekliyor
+[    0.442] P2, A kilidini bekliyor
+[    0.442] P1, A kilidini bekliyor
+[    0.501] *** KILITLENME #4 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    0.534] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    0.534] C2, A kilidini birakti
+[    0.534] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    0.534] P2, A kilidini aldi (91.6 ms bekledi)
+[    0.534] P2 uretti: 455 -> A (2/5)
+[    0.534] P2, A kilidini birakti
+[    0.534] C9, A kilidini aldi
+[    0.534] C9 tuketti: 375 <- A (1/5)
+[    0.534] C9, A kilidini birakti
+[    0.534] C10, A kilidini aldi
+[    0.534] C10 tuketti: 455 <- A (0/5)
+[    0.534] C10, A kilidini birakti
+[    0.534] P1, A kilidini aldi (91.6 ms bekledi)
+[    0.534] P1 uretti: 879 -> A (1/5)
+[    0.534] P1, A kilidini birakti
+[    0.534] C7, A kilidini aldi (100.6 ms bekledi)
+[    0.534] C7 tuketti: 87 <- B (0/5)
+[    0.534] C7 uretti: 175 -> A (2/5)
+[    0.534] C7, A kilidini birakti
+[    0.534] C7, B kilidini birakti
+[    0.534] C1, A kilidini aldi
+[    0.537] C2, A kilidini bekliyor
+[    0.544] C1, B kilidini aldi
+[    0.544] C1 tuketti: 879 <- A (1/5)
+[    0.544] C1 uretti: 759 -> B (1/5)
+[    0.544] C1, B kilidini birakti
+[    0.544] C1, A kilidini birakti
+[    0.544] C4, B kilidini aldi
+[    0.544] C2, A kilidini aldi (7.4 ms bekledi)
+[    0.554] C4, A kilidini bekliyor
+[    0.554] C2, B kilidini bekliyor
+[    0.602] *** KILITLENME #5 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    0.604] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    0.604] C4, B kilidini birakti
+[    0.604] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    0.605] C2, B kilidini aldi (50.1 ms bekledi)
+[    0.605] C2 tuketti: 175 <- A (0/5)
+[    0.605] C2 uretti: 351 -> B (2/5)
+[    0.605] C2, B kilidini birakti
+[    0.605] C2, A kilidini birakti
+[    0.605] C5, B kilidini aldi
+[    0.605] C3, B kilidini bekliyor
+[    0.615] C5, A kilidini aldi
+[    0.615] C5 tuketti: 759 <- B (1/5)
+[    0.615] C5 uretti: 519 -> A (1/5)
+[    0.615] C5, A kilidini birakti
+[    0.615] C5, B kilidini birakti
+[    0.615] C3, B kilidini aldi (10.2 ms bekledi)
+[    0.615] C9, A kilidini aldi
+[    0.615] C9 tuketti: 519 <- A (0/5)
+[    0.615] C9, A kilidini birakti
+[    0.625] C3, A kilidini aldi
+[    0.625] C3 tuketti: 351 <- B (0/5)
+[    0.625] C3 uretti: 703 -> A (1/5)
+[    0.625] C3, A kilidini birakti
+[    0.625] C3, B kilidini birakti
+[    0.625] C10, A kilidini aldi
+[    0.625] C10 tuketti: 703 <- A (0/5)
+[    0.625] C10, A kilidini birakti
+[    0.634] P2, A kilidini aldi
+[    0.634] P2 uretti: 544 -> A (1/5)
+[    0.634] P2, A kilidini birakti
+[    0.634] P1, A kilidini aldi
+[    0.634] P1 uretti: 381 -> A (2/5)
+[    0.634] P1, A kilidini birakti
+[    0.634] C2, A kilidini aldi
+[    0.634] C1, A kilidini bekliyor
+[    0.644] C2, B kilidini aldi
+[    0.644] C2 tuketti: 544 <- A (1/5)
+[    0.644] C2 uretti: 89 -> B (1/5)
+[    0.644] C2, B kilidini birakti
+[    0.644] C2, A kilidini birakti
+[    0.644] C1, A kilidini aldi (10.2 ms bekledi)
+[    0.644] C8, B kilidini aldi
+[    0.654] C8, A kilidini bekliyor
+[    0.655] C1, B kilidini bekliyor
+[    0.702] *** KILITLENME #6 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    0.705] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    0.705] C8, B kilidini birakti
+[    0.705] C1, B kilidini aldi (50.1 ms bekledi)
+[    0.705] C1 tuketti: 381 <- A (0/5)
+[    0.705] C1 uretti: 763 -> B (2/5)
+[    0.705] C1, B kilidini birakti
+[    0.705] C1, A kilidini birakti
+[    0.705] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    0.705] C5, B kilidini aldi
+[    0.705] C4, B kilidini bekliyor
+[    0.715] C5, A kilidini aldi
+[    0.715] C5 tuketti: 89 <- B (1/5)
+[    0.715] C5 uretti: 179 -> A (1/5)
+[    0.715] C5, A kilidini birakti
+[    0.715] C5, B kilidini birakti
+[    0.715] C9, A kilidini aldi
+[    0.715] C9 tuketti: 179 <- A (0/5)
+[    0.715] C9, A kilidini birakti
+[    0.715] C4, B kilidini aldi (10.2 ms bekledi)
+[    0.725] C4, A kilidini aldi
+[    0.725] C4 tuketti: 763 <- B (0/5)
+[    0.725] C4 uretti: 527 -> A (1/5)
+[    0.725] C4, A kilidini birakti
+[    0.725] C4, B kilidini birakti
+[    0.725] C10, A kilidini aldi
+[    0.725] C10 tuketti: 527 <- A (0/5)
+[    0.725] C10, A kilidini birakti
+[    0.734] P2, A kilidini aldi
+[    0.734] P2 uretti: 270 -> A (1/5)
+[    0.734] P2, A kilidini birakti
+[    0.734] C2, A kilidini aldi
+[    0.734] P1, A kilidini bekliyor
+[    0.744] C2, B kilidini aldi
+[    0.744] C2 tuketti: 270 <- A (0/5)
+[    0.744] C2 uretti: 541 -> B (1/5)
+[    0.744] C2, B kilidini birakti
+[    0.744] C2, A kilidini birakti
+[    0.744] P1, A kilidini aldi (10.2 ms bekledi)
+[    0.744] P1 uretti: 991 -> A (1/5)
+[    0.744] P1, A kilidini birakti
+[    0.745] C5, B kilidini aldi
+[    0.745] C1, A kilidini aldi
+[    0.755] C5, A kilidini bekliyor
+[    0.755] C1, B kilidini bekliyor
+[    0.802] *** KILITLENME #7 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    0.805] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    0.805] C5, B kilidini birakti
+[    0.805] C1, B kilidini aldi (50.1 ms bekledi)
+[    0.805] C1 tuketti: 991 <- A (0/5)
+[    0.805] C1 uretti: 983 -> B (2/5)
+[    0.805] C1, B kilidini birakti
+[    0.805] C1, A kilidini birakti
+[    0.805] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    0.805] C8, B kilidini aldi
+[    0.805] C4, B kilidini bekliyor
+[    0.815] C8, A kilidini aldi
+[    0.815] C8 tuketti: 541 <- B (1/5)
+[    0.815] C8 uretti: 83 -> A (1/5)
+[    0.815] C8, A kilidini birakti
+[    0.815] C8, B kilidini birakti
+[    0.815] C4, B kilidini aldi (10.2 ms bekledi)
+[    0.815] C9, A kilidini aldi
+[    0.815] C9 tuketti: 83 <- A (0/5)
+[    0.815] C9, A kilidini birakti
+[    0.825] C4, A kilidini aldi
+[    0.825] C4 tuketti: 983 <- B (0/5)
+[    0.825] C4 uretti: 967 -> A (1/5)
+[    0.825] C4, A kilidini birakti
+[    0.825] C4, B kilidini birakti
+[    0.825] C10, A kilidini aldi
+[    0.825] C10 tuketti: 967 <- A (0/5)
+[    0.825] C10, A kilidini birakti
+[    0.834] P2, A kilidini aldi
+[    0.834] P2 uretti: 735 -> A (1/5)
+[    0.834] P2, A kilidini birakti
+[    0.834] C2, A kilidini aldi
+[    0.845] C2, B kilidini aldi
+[    0.845] C2 tuketti: 735 <- A (0/5)
+[    0.845] C2 uretti: 471 -> B (1/5)
+[    0.845] C2, B kilidini birakti
+[    0.845] C2, A kilidini birakti
+[    0.845] P1, A kilidini aldi
+[    0.845] P1 uretti: 861 -> A (1/5)
+[    0.845] P1, A kilidini birakti
+[    0.845] C5, B kilidini aldi
+[    0.845] C1, A kilidini aldi
+[    0.855] C5, A kilidini bekliyor
+[    0.855] C1, B kilidini bekliyor
+[    0.902] *** KILITLENME #8 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    0.905] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    0.905] C1, A kilidini birakti
+[    0.905] C5, A kilidini aldi (50.1 ms bekledi)
+[    0.905] C5 tuketti: 471 <- B (0/5)
+[    0.905] C5 uretti: 943 -> A (2/5)
+[    0.905] C5, A kilidini birakti
+[    0.905] C5, B kilidini birakti
+[    0.905] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    0.905] C9, A kilidini aldi
+[    0.905] C9 tuketti: 861 <- A (1/5)
+[    0.905] C9, A kilidini birakti
+[    0.905] C10, A kilidini bekliyor
+[    0.905] C10, A kilidini aldi (0.0 ms bekledi)
+[    0.905] C10 tuketti: 943 <- A (0/5)
+[    0.905] C10, A kilidini birakti
+[    0.935] P2, A kilidini aldi
+[    0.935] P2 uretti: 793 -> A (1/5)
+[    0.935] P2, A kilidini birakti
+[    0.935] C2, A kilidini aldi
+[    0.945] C2, B kilidini aldi
+[    0.945] C2 tuketti: 793 <- A (0/5)
+[    0.945] C2 uretti: 587 -> B (1/5)
+[    0.945] C2, B kilidini birakti
+[    0.945] C2, A kilidini birakti
+[    0.945] P1, A kilidini aldi
+[    0.945] P1 uretti: 933 -> A (1/5)
+[    0.945] P1, A kilidini birakti
+[    0.945] C2, A kilidini aldi
+[    0.945] C5, B kilidini aldi
+[    0.955] C2, B kilidini bekliyor
+[    0.955] C5, A kilidini bekliyor
+[    1.002] *** KILITLENME #9 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    1.005] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    1.005] C5, B kilidini birakti
+[    1.005] C2, B kilidini aldi (50.3 ms bekledi)
+[    1.005] C2 tuketti: 933 <- A (0/5)
+[    1.005] C2 uretti: 867 -> B (2/5)
+[    1.005] C2, B kilidini birakti
+[    1.005] C2, A kilidini birakti
+[    1.005] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    1.005] C8, B kilidini aldi
+[    1.005] C3, B kilidini bekliyor
+[    1.015] C8, A kilidini aldi
+[    1.015] C8 tuketti: 587 <- B (1/5)
+[    1.015] C8 uretti: 175 -> A (1/5)
+[    1.015] C8, A kilidini birakti
+[    1.015] C8, B kilidini birakti
+[    1.015] C3, B kilidini aldi (10.1 ms bekledi)
+[    1.015] C2, A kilidini aldi
+[    1.026] C3, A kilidini bekliyor
+[    1.026] C2, B kilidini bekliyor
+[    1.035] P2, A kilidini bekliyor
+[    1.045] P1, A kilidini bekliyor
+[    1.103] *** KILITLENME #10 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    1.126] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    1.126] C2, A kilidini birakti
+[    1.126] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    1.126] P2, A kilidini aldi (91.3 ms bekledi)
+[    1.126] P2 uretti: 720 -> A (2/5)
+[    1.126] P2, A kilidini birakti
+[    1.126] C1, A kilidini aldi
+[    1.126] C9, A kilidini bekliyor
+[    1.136] C1, B kilidini bekliyor
+[    1.203] *** KILITLENME #11 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    1.226] P2, A kilidini bekliyor
+[    1.226] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    1.226] C3, B kilidini birakti
+[    1.226] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    1.226] C1, B kilidini aldi (90.1 ms bekledi)
+[    1.226] C1 tuketti: 175 <- A (1/5)
+[    1.226] C1 uretti: 351 -> B (2/5)
+[    1.226] C1, B kilidini birakti
+[    1.226] C1, A kilidini birakti
+[    1.226] C9, A kilidini aldi (100.1 ms bekledi)
+[    1.226] C9 tuketti: 720 <- A (0/5)
+[    1.226] C9, A kilidini birakti
+[    1.226] C7, B kilidini aldi
+[    1.226] C6, B kilidini bekliyor
+[    1.226] P1, A kilidini aldi (181.3 ms bekledi)
+[    1.226] P1 uretti: 114 -> A (1/5)
+[    1.226] P1, A kilidini birakti
+[    1.226] P2, A kilidini aldi (0.2 ms bekledi)
+[    1.226] P2 uretti: 782 -> A (2/5)
+[    1.226] P2, A kilidini birakti
+[    1.226] C2, A kilidini aldi
+[    1.226] C10, A kilidini bekliyor
+[    1.237] C7, A kilidini bekliyor
+[    1.237] C2, B kilidini bekliyor
+[    1.303] *** KILITLENME #12 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    1.327] P1, A kilidini bekliyor
+[    1.337] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    1.337] C7, B kilidini birakti
+[    1.337] C2, B kilidini aldi (100.3 ms bekledi)
+[    1.337] C2 tuketti: 114 <- A (1/5)
+[    1.337] C2 uretti: 229 -> B (3/5)
+[    1.337] C2, B kilidini birakti
+[    1.337] C2, A kilidini birakti
+[    1.337] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    1.337] P2, A kilidini aldi
+[    1.337] P2 uretti: 849 -> A (2/5)
+[    1.337] P2, A kilidini birakti
+[    1.337] P1, A kilidini aldi (10.4 ms bekledi)
+[    1.337] P1 uretti: 43 -> A (3/5)
+[    1.337] P1, A kilidini birakti
+[    1.337] C1, A kilidini aldi
+[    1.337] C5, B kilidini aldi
+[    1.337] C9, A kilidini bekliyor
+[    1.347] C5, A kilidini bekliyor
+[    1.347] C1, B kilidini bekliyor
+[    1.403] *** KILITLENME #13 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    1.447] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    1.447] C1, A kilidini birakti
+[    1.447] C10, A kilidini aldi (220.9 ms bekledi)
+[    1.447] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    1.447] C10 tuketti: 782 <- A (2/5)
+[    1.447] C10, A kilidini birakti
+[    1.447] C2, A kilidini aldi
+[    1.447] P1, A kilidini bekliyor
+[    1.457] C2, B kilidini bekliyor
+[    1.503] *** KILITLENME #14 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    1.508] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    1.508] C2, A kilidini birakti
+[    1.508] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    1.508] C9, A kilidini aldi (170.8 ms bekledi)
+[    1.508] C9 tuketti: 849 <- A (1/5)
+[    1.508] C9, A kilidini birakti
+[    1.508] C1, A kilidini aldi
+[    1.508] P2, A kilidini bekliyor
+[    1.518] C1, B kilidini bekliyor
+[    1.604] *** KILITLENME #15 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    1.648] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    1.648] C5, B kilidini birakti
+[    1.648] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    1.648] C3, B kilidini aldi
+[    1.658] C3, A kilidini bekliyor
+[    1.704] *** KILITLENME #16 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    1.708] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    1.708] C3, B kilidini birakti
+[    1.708] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    1.708] C1, B kilidini aldi (190.5 ms bekledi)
+[    1.708] C1 tuketti: 43 <- A (0/5)
+[    1.708] C1 uretti: 87 -> B (4/5)
+[    1.708] C1, B kilidini birakti
+[    1.708] C4, B kilidini bekliyor
+[    1.708] C4, B kilidini aldi (0.0 ms bekledi)
+[    1.708] C1, A kilidini birakti
+[    1.708] C7, B kilidini bekliyor
+[    1.708] P1, A kilidini aldi (261.1 ms bekledi)
+[    1.708] P1 uretti: 401 -> A (1/5)
+[    1.708] P1, A kilidini birakti
+[    1.708] P2, A kilidini aldi (200.7 ms bekledi)
+[    1.708] P2 uretti: 340 -> A (2/5)
+[    1.708] P2, A kilidini birakti
+[    1.709] C9, A kilidini aldi
+[    1.709] C9 tuketti: 401 <- A (1/5)
+[    1.709] C9, A kilidini birakti
+[    1.709] C2, A kilidini aldi
+[    1.709] C8, B kilidini bekliyor
+[    1.719] C4, A kilidini bekliyor
+[    1.719] C2, B kilidini bekliyor
+[    1.804] *** KILITLENME #17 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    1.819] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    1.819] C4, B kilidini birakti
+[    1.819] C6, B kilidini aldi (592.6 ms bekledi)
+[    1.819] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    1.819] P2, A kilidini bekliyor
+[    1.829] C6, A kilidini bekliyor
+[    1.904] *** KILITLENME #18 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    1.929] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    1.929] C6, B kilidini birakti
+[    1.930] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    1.930] C3, B kilidini aldi
+[    1.940] C3, A kilidini bekliyor
+[    2.004] *** KILITLENME #19 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    2.040] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    2.040] C3, B kilidini birakti
+[    2.040] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    2.040] C7, B kilidini aldi (331.6 ms bekledi)
+[    2.040] P1, A kilidini bekliyor
+[    2.050] C7, A kilidini bekliyor
+[    2.105] *** KILITLENME #20 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    2.151] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    2.151] C7, B kilidini birakti
+[    2.151] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    2.151] C8, B kilidini aldi (442.1 ms bekledi)
+[    2.151] C6, B kilidini bekliyor
+[    2.161] C8, A kilidini bekliyor
+[    2.205] *** KILITLENME #21 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    2.211] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    2.211] C8, B kilidini birakti
+[    2.211] C2, B kilidini aldi (492.5 ms bekledi)
+[    2.211] C2 tuketti: 340 <- A (0/5)
+[    2.211] C2 uretti: 681 -> B (5/5)
+[    2.211] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    2.211] C2, B kilidini birakti
+[    2.211] C2, A kilidini birakti
+[    2.211] C6, B kilidini aldi (60.5 ms bekledi)
+[    2.211] C5, B kilidini bekliyor
+[    2.211] C7, B kilidini bekliyor
+[    2.211] P2, A kilidini aldi (392.1 ms bekledi)
+[    2.211] P2 uretti: 928 -> A (1/5)
+[    2.211] P2, A kilidini birakti
+[    2.211] C9, A kilidini aldi
+[    2.211] C9 tuketti: 928 <- A (0/5)
+[    2.211] C9, A kilidini birakti
+[    2.211] P1, A kilidini aldi (171.1 ms bekledi)
+[    2.211] P1 uretti: 749 -> A (1/5)
+[    2.211] P1, A kilidini birakti
+[    2.211] C3, B kilidini bekliyor
+[    2.211] C10, A kilidini aldi
+[    2.211] C10 tuketti: 749 <- A (0/5)
+[    2.211] C10, A kilidini birakti
+[    2.211] C4, B kilidini bekliyor
+[    2.221] C6, A kilidini aldi
+[    2.221] C6 tuketti: 867 <- B (4/5)
+[    2.221] C6 uretti: 735 -> A (1/5)
+[    2.221] C6, A kilidini birakti
+[    2.221] C6, B kilidini birakti
+[    2.221] C5, B kilidini aldi (10.2 ms bekledi)
+[    2.221] C1, A kilidini aldi
+[    2.231] C5, A kilidini bekliyor
+[    2.231] C1, B kilidini bekliyor
+[    2.305] *** KILITLENME #22 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    2.332] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    2.332] C1, A kilidini birakti
+[    2.332] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    2.332] C5, A kilidini aldi (100.4 ms bekledi)
+[    2.332] C5 tuketti: 351 <- B (3/5)
+[    2.332] C5 uretti: 703 -> A (2/5)
+[    2.332] C5, A kilidini birakti
+[    2.332] C5, B kilidini birakti
+[    2.332] C2, A kilidini aldi
+[    2.332] C7, B kilidini aldi (120.8 ms bekledi)
+[    2.332] C9, A kilidini bekliyor
+[    2.342] C2, B kilidini bekliyor
+[    2.342] C7, A kilidini bekliyor
+[    2.405] *** KILITLENME #23 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    2.442] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    2.442] C7, B kilidini birakti
+[    2.442] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    2.442] C3, B kilidini aldi (231.2 ms bekledi)
+[    2.443] P2, A kilidini bekliyor
+[    2.453] C3, A kilidini bekliyor
+[    2.506] *** KILITLENME #24 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    2.543] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    2.543] C2, A kilidini birakti
+[    2.543] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    2.543] P2, A kilidini aldi (100.3 ms bekledi)
+[    2.543] P2 uretti: 570 -> A (3/5)
+[    2.543] P2, A kilidini birakti
+[    2.543] C3, A kilidini aldi (90.2 ms bekledi)
+[    2.543] C3 tuketti: 229 <- B (2/5)
+[    2.543] C3 uretti: 459 -> A (4/5)
+[    2.543] C3, A kilidini birakti
+[    2.543] C3, B kilidini birakti
+[    2.543] C1, A kilidini bekliyor
+[    2.543] C9, A kilidini aldi (210.9 ms bekledi)
+[    2.543] C9 tuketti: 735 <- A (3/5)
+[    2.543] C9, A kilidini birakti
+[    2.543] C4, B kilidini aldi (331.6 ms bekledi)
+[    2.543] P1, A kilidini aldi
+[    2.543] P1 uretti: 485 -> A (4/5)
+[    2.543] P1, A kilidini birakti
+[    2.543] C1, A kilidini aldi (0.1 ms bekledi)
+[    2.543] C10, A kilidini bekliyor
+[    2.553] C9, A kilidini bekliyor
+[    2.553] C4, A kilidini bekliyor
+[    2.553] C1, B kilidini bekliyor
+[    2.559] C2, A kilidini bekliyor
+[    2.606] *** KILITLENME #25 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    2.653] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    2.653] C4, B kilidini birakti
+[    2.653] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    2.653] C1, B kilidini aldi (100.4 ms bekledi)
+[    2.653] C1 tuketti: 703 <- A (3/5)
+[    2.653] C1 uretti: 407 -> B (3/5)
+[    2.653] C1, B kilidini birakti
+[    2.653] C1, A kilidini birakti
+[    2.653] C2, A kilidini aldi (94.7 ms bekledi)
+[    2.654] C8, B kilidini aldi
+[    2.654] P2, A kilidini bekliyor
+[    2.664] C2, B kilidini bekliyor
+[    2.664] C8, A kilidini bekliyor
+[    2.706] *** KILITLENME #26 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    2.714] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    2.714] C8, B kilidini birakti
+[    2.714] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    2.714] C2, B kilidini aldi (50.2 ms bekledi)
+[    2.714] C2 tuketti: 570 <- A (2/5)
+[    2.714] C2 uretti: 141 -> B (4/5)
+[    2.714] C2, B kilidini birakti
+[    2.714] C2, A kilidini birakti
+[    2.714] C10, A kilidini aldi (170.9 ms bekledi)
+[    2.714] C10 tuketti: 459 <- A (1/5)
+[    2.714] C10, A kilidini birakti
+[    2.714] C3, B kilidini aldi
+[    2.714] P1, A kilidini aldi
+[    2.714] P1 uretti: 954 -> A (2/5)
+[    2.714] P1, A kilidini birakti
+[    2.714] P2, A kilidini aldi (60.4 ms bekledi)
+[    2.714] P2 uretti: 669 -> A (3/5)
+[    2.714] P2, A kilidini birakti
+[    2.714] C7, B kilidini bekliyor
+[    2.714] C9, A kilidini aldi (160.9 ms bekledi)
+[    2.714] C9 tuketti: 485 <- A (2/5)
+[    2.714] C9, A kilidini birakti
+[    2.714] C1, A kilidini aldi
+[    2.714] C6, B kilidini bekliyor
+[    2.724] C3, A kilidini bekliyor
+[    2.724] C1, B kilidini bekliyor
+[    2.806] *** KILITLENME #27 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    2.824] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    2.824] C1, A kilidini birakti
+[    2.824] C3, A kilidini aldi (100.4 ms bekledi)
+[    2.824] C3 tuketti: 87 <- B (3/5)
+[    2.824] C3 uretti: 175 -> A (3/5)
+[    2.824] C3, A kilidini birakti
+[    2.824] C3, B kilidini birakti
+[    2.825] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    2.825] C7, B kilidini aldi (110.6 ms bekledi)
+[    2.825] C10, A kilidini aldi
+[    2.825] C10 tuketti: 954 <- A (2/5)
+[    2.825] C10, A kilidini birakti
+[    2.825] C2, A kilidini aldi
+[    2.825] C9, A kilidini bekliyor
+[    2.825] C5, B kilidini bekliyor
+[    2.835] C7, A kilidini bekliyor
+[    2.835] C2, B kilidini bekliyor
+[    2.906] *** KILITLENME #28 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    2.935] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    2.935] C2, A kilidini birakti
+[    2.935] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    2.935] C1, A kilidini aldi
+[    2.945] C1, B kilidini bekliyor
+[    3.007] *** KILITLENME #29 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    3.035] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    3.035] C7, B kilidini birakti
+[    3.035] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    3.035] C4, B kilidini aldi
+[    3.045] C4, A kilidini bekliyor
+[    3.107] *** KILITLENME #30 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    3.146] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    3.146] C4, B kilidini birakti
+[    3.146] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    3.146] C1, B kilidini aldi (200.6 ms bekledi)
+[    3.146] C1 tuketti: 669 <- A (1/5)
+[    3.146] C1 uretti: 339 -> B (4/5)
+[    3.146] C1, B kilidini birakti
+[    3.146] C3, B kilidini bekliyor
+[    3.146] C3, B kilidini aldi (0.0 ms bekledi)
+[    3.146] C1, A kilidini birakti
+[    3.146] C9, A kilidini aldi (321.3 ms bekledi)
+[    3.146] C9 tuketti: 175 <- A (0/5)
+[    3.146] C9, A kilidini birakti
+[    3.146] P1, A kilidini aldi
+[    3.146] P1 uretti: 858 -> A (1/5)
+[    3.146] P1, A kilidini birakti
+[    3.146] C8, B kilidini bekliyor
+[    3.146] C2, A kilidini aldi
+[    3.156] C3, A kilidini bekliyor
+[    3.156] C2, B kilidini bekliyor
+[    3.207] *** KILITLENME #31 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    3.256] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    3.256] C3, B kilidini birakti
+[    3.256] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    3.256] C4, B kilidini aldi
+[    3.267] C4, A kilidini bekliyor
+[    3.307] *** KILITLENME #32 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    3.317] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    3.317] C4, B kilidini birakti
+[    3.317] C5, B kilidini aldi (492.3 ms bekledi)
+[    3.317] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    3.317] C7, B kilidini bekliyor
+[    3.327] C5, A kilidini bekliyor
+[    3.407] *** KILITLENME #33 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    3.427] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    3.427] C5, B kilidini birakti
+[    3.427] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    3.427] C3, B kilidini aldi
+[    3.438] C3, A kilidini bekliyor
+[    3.508] *** KILITLENME #34 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    3.538] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    3.538] C3, B kilidini birakti
+[    3.538] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    3.538] C8, B kilidini aldi (391.9 ms bekledi)
+[    3.538] C4, B kilidini bekliyor
+[    3.548] C8, A kilidini bekliyor
+[    3.608] *** KILITLENME #35 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    3.648] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    3.648] C8, B kilidini birakti
+[    3.649] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    3.649] C5, B kilidini aldi
+[    3.659] C5, A kilidini bekliyor
+[    3.708] *** KILITLENME #36 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    3.709] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    3.709] C5, B kilidini birakti
+[    3.709] C6, B kilidini aldi (994.8 ms bekledi)
+[    3.709] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    3.709] P1, A kilidini bekliyor
+[    3.719] C6, A kilidini bekliyor
+[    3.808] *** KILITLENME #37 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    3.819] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    3.819] C6, B kilidini birakti
+[    3.819] C4, B kilidini aldi (281.4 ms bekledi)
+[    3.819] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    3.819] C8, B kilidini bekliyor
+[    3.829] C4, A kilidini bekliyor
+[    3.908] *** KILITLENME #38 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    3.930] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    3.930] C4, B kilidini birakti
+[    3.930] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    3.930] C2, B kilidini aldi (773.6 ms bekledi)
+[    3.930] C2 tuketti: 858 <- A (0/5)
+[    3.930] C2 uretti: 717 -> B (5/5)
+[    3.930] C2, B kilidini birakti
+[    3.930] C6, B kilidini bekliyor
+[    3.930] C6, B kilidini aldi (0.0 ms bekledi)
+[    3.930] C2, A kilidini birakti
+[    3.930] P1, A kilidini aldi (221.0 ms bekledi)
+[    3.930] P1 uretti: 984 -> A (1/5)
+[    3.930] P1, A kilidini birakti
+[    3.930] C5, B kilidini bekliyor
+[    3.940] C6, A kilidini aldi
+[    3.940] C6 tuketti: 681 <- B (4/5)
+[    3.940] C6 uretti: 363 -> A (2/5)
+[    3.940] C6, A kilidini birakti
+[    3.940] C6, B kilidini birakti
+[    3.940] C2, A kilidini aldi
+[    3.940] C8, B kilidini aldi (120.7 ms bekledi)
+[    3.950] C8, A kilidini bekliyor
+[    3.950] C2, B kilidini bekliyor
+[    4.009] *** KILITLENME #39 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    4.050] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    4.050] C8, B kilidini birakti
+[    4.050] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    4.050] C2, B kilidini aldi (100.3 ms bekledi)
+[    4.050] C2 tuketti: 984 <- A (1/5)
+[    4.050] C2 uretti: 969 -> B (5/5)
+[    4.050] C2, B kilidini birakti
+[    4.050] C2, A kilidini birakti
+[    4.050] C7, B kilidini aldi (733.6 ms bekledi)
+[    4.050] P2, A kilidini aldi
+[    4.050] P2 uretti: 221 -> A (2/5)
+[    4.050] P2, A kilidini birakti
+[    4.050] C3, B kilidini bekliyor
+[    4.051] C9, A kilidini aldi
+[    4.051] C9 tuketti: 363 <- A (1/5)
+[    4.051] C9, A kilidini birakti
+[    4.051] P1, A kilidini aldi
+[    4.051] P1 uretti: 586 -> A (2/5)
+[    4.051] P1, A kilidini birakti
+[    4.051] C10, A kilidini aldi
+[    4.051] C10 tuketti: 221 <- A (1/5)
+[    4.051] C10, A kilidini birakti
+[    4.051] C6, B kilidini bekliyor
+[    4.061] C7, A kilidini aldi
+[    4.061] C7 tuketti: 407 <- B (4/5)
+[    4.061] C7 uretti: 815 -> A (2/5)
+[    4.061] C7, A kilidini birakti
+[    4.061] C7, B kilidini birakti
+[    4.061] C10, A kilidini aldi
+[    4.061] C10 tuketti: 586 <- A (1/5)
+[    4.061] C10, A kilidini birakti
+[    4.061] C1, A kilidini aldi
+[    4.061] C4, B kilidini aldi
+[    4.071] C1, B kilidini bekliyor
+[    4.071] C4, A kilidini bekliyor
+[    4.109] *** KILITLENME #40 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    4.121] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    4.121] C1, A kilidini birakti
+[    4.121] C4, A kilidini aldi (50.2 ms bekledi)
+[    4.121] C4 tuketti: 141 <- B (3/5)
+[    4.121] C4 uretti: 283 -> A (2/5)
+[    4.121] C4, A kilidini birakti
+[    4.121] C4, B kilidini birakti
+[    4.121] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    4.121] C2, A kilidini aldi
+[    4.121] C9, A kilidini bekliyor
+[    4.121] C5, B kilidini aldi (191.4 ms bekledi)
+[    4.131] C5, A kilidini bekliyor
+[    4.131] C2, B kilidini bekliyor
+[    4.209] *** KILITLENME #41 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    4.232] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    4.232] C2, A kilidini birakti
+[    4.232] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    4.232] C9, A kilidini aldi (110.6 ms bekledi)
+[    4.232] C9 tuketti: 815 <- A (1/5)
+[    4.232] C9, A kilidini birakti
+[    4.232] C1, A kilidini aldi
+[    4.232] P2, A kilidini bekliyor
+[    4.242] C1, B kilidini bekliyor
+[    4.309] *** KILITLENME #42 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    4.332] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    4.332] C5, B kilidini birakti
+[    4.332] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    4.332] C8, B kilidini aldi
+[    4.342] C8, A kilidini bekliyor
+[    4.409] *** KILITLENME #43 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    4.442] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    4.442] C8, B kilidini birakti
+[    4.442] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    4.442] C1, B kilidini aldi (200.5 ms bekledi)
+[    4.443] C1 tuketti: 283 <- A (0/5)
+[    4.443] C1 uretti: 567 -> B (4/5)
+[    4.443] C1, B kilidini birakti
+[    4.443] C7, B kilidini aldi
+[    4.443] C1, A kilidini birakti
+[    4.443] P2, A kilidini aldi (210.6 ms bekledi)
+[    4.443] P2 uretti: 323 -> A (1/5)
+[    4.443] P2, A kilidini birakti
+[    4.443] C1, A kilidini aldi
+[    4.443] P1, A kilidini bekliyor
+[    4.453] C7, A kilidini bekliyor
+[    4.453] C1, B kilidini bekliyor
+[    4.510] *** KILITLENME #44 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    4.553] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    4.553] C7, B kilidini birakti
+[    4.553] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    4.553] P2, A kilidini bekliyor
+[    4.553] C6, B kilidini aldi (502.4 ms bekledi)
+[    4.563] C6, A kilidini bekliyor
+[    4.610] *** KILITLENME #45 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    4.613] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    4.613] C6, B kilidini birakti
+[    4.613] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    4.613] C3, B kilidini aldi (562.8 ms bekledi)
+[    4.613] C8, B kilidini bekliyor
+[    4.623] C3, A kilidini bekliyor
+[    4.710] *** KILITLENME #46 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    4.724] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    4.724] C3, B kilidini birakti
+[    4.724] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    4.724] C1, B kilidini aldi (271.1 ms bekledi)
+[    4.724] C1 tuketti: 323 <- A (0/5)
+[    4.724] C1 uretti: 647 -> B (5/5)
+[    4.724] C1, B kilidini birakti
+[    4.724] C1, A kilidini birakti
+[    4.724] C8, B kilidini aldi (110.5 ms bekledi)
+[    4.724] C5, B kilidini bekliyor
+[    4.724] C6, B kilidini bekliyor
+[    4.724] P1, A kilidini aldi (281.2 ms bekledi)
+[    4.724] P1 uretti: 140 -> A (1/5)
+[    4.724] P1, A kilidini birakti
+[    4.724] P2, A kilidini aldi (170.9 ms bekledi)
+[    4.724] P2 uretti: 980 -> A (2/5)
+[    4.724] P2, A kilidini birakti
+[    4.724] C9, A kilidini aldi
+[    4.724] C9 tuketti: 140 <- A (1/5)
+[    4.724] C9, A kilidini birakti
+[    4.724] C4, B kilidini bekliyor
+[    4.734] C8, A kilidini aldi
+[    4.734] C8 tuketti: 339 <- B (4/5)
+[    4.734] C8 uretti: 679 -> A (2/5)
+[    4.734] C8, A kilidini birakti
+[    4.734] C8, B kilidini birakti
+[    4.734] C9, A kilidini aldi
+[    4.734] C9 tuketti: 980 <- A (1/5)
+[    4.734] C9, A kilidini birakti
+[    4.734] C5, B kilidini aldi (10.3 ms bekledi)
+[    4.734] C2, A kilidini aldi
+[    4.734] C7, B kilidini bekliyor
+[    4.744] C5, A kilidini bekliyor
+[    4.744] C2, B kilidini bekliyor
+[    4.810] *** KILITLENME #47 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    4.844] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    4.844] C2, A kilidini birakti
+[    4.845] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    4.845] C5, A kilidini aldi (100.4 ms bekledi)
+[    4.845] C5 tuketti: 717 <- B (3/5)
+[    4.845] C5 uretti: 435 -> A (2/5)
+[    4.845] C5, A kilidini birakti
+[    4.845] C5, B kilidini birakti
+[    4.845] C4, B kilidini aldi (120.7 ms bekledi)
+[    4.845] C10, A kilidini aldi
+[    4.845] C10 tuketti: 679 <- A (1/5)
+[    4.845] C10, A kilidini birakti
+[    4.845] C1, A kilidini bekliyor
+[    4.845] C1, A kilidini aldi (0.0 ms bekledi)
+[    4.845] P1, A kilidini bekliyor
+[    4.855] C4, A kilidini bekliyor
+[    4.855] C1, B kilidini bekliyor
+[    4.910] *** KILITLENME #48 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    4.955] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    4.955] C1, A kilidini birakti
+[    4.955] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    4.955] P1, A kilidini aldi (110.4 ms bekledi)
+[    4.955] P1 uretti: 266 -> A (2/5)
+[    4.955] P1, A kilidini birakti
+[    4.955] C2, A kilidini aldi
+[    4.955] C9, A kilidini bekliyor
+[    4.965] C2, B kilidini bekliyor
+[    5.011] *** KILITLENME #49 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    5.051] Durum:  A: ?/5  B: ?/5  (kilitlenme: 49)
+[    5.055] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    5.055] C4, B kilidini birakti
+[    5.055] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    5.055] C3, B kilidini aldi
+[    5.065] C3, A kilidini bekliyor
+[    5.151] *** KILITLENME #50 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    5.166] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    5.166] C3, B kilidini birakti
+[    5.166] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    5.166] C2, B kilidini aldi (200.5 ms bekledi)
+[    5.166] C2 tuketti: 435 <- A (1/5)
+[    5.166] C2 uretti: 871 -> B (4/5)
+[    5.166] C2, B kilidini birakti
+[    5.166] C2, A kilidini birakti
+[    5.166] C6, B kilidini aldi (442.0 ms bekledi)
+[    5.166] C9, A kilidini aldi (210.6 ms bekledi)
+[    5.166] C9 tuketti: 266 <- A (0/5)
+[    5.166] C9, A kilidini birakti
+[    5.166] C8, B kilidini bekliyor
+[    5.166] P2, A kilidini aldi
+[    5.166] P2 uretti: 530 -> A (1/5)
+[    5.166] P2, A kilidini birakti
+[    5.166] P1, A kilidini bekliyor
+[    5.166] P1, A kilidini aldi (0.0 ms bekledi)
+[    5.166] P1 uretti: 153 -> A (2/5)
+[    5.166] P1, A kilidini birakti
+[    5.166] C1, A kilidini aldi
+[    5.166] C10, A kilidini bekliyor
+[    5.176] C6, A kilidini bekliyor
+[    5.176] C1, B kilidini bekliyor
+[    5.251] *** KILITLENME #51 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    5.276] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    5.276] C6, B kilidini birakti
+[    5.276] C4, B kilidini aldi
+[    5.276] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    5.286] C4, A kilidini bekliyor
+[    5.352] *** KILITLENME #52 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    5.387] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    5.387] C4, B kilidini birakti
+[    5.387] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    5.387] P1, A kilidini bekliyor
+[    5.387] C8, B kilidini aldi (221.1 ms bekledi)
+[    5.397] C8, A kilidini bekliyor
+[    5.452] *** KILITLENME #53 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    5.497] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    5.497] C8, B kilidini birakti
+[    5.497] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    5.497] P2, A kilidini bekliyor
+[    5.497] C1, B kilidini aldi (321.3 ms bekledi)
+[    5.497] C1 tuketti: 530 <- A (1/5)
+[    5.497] C1 uretti: 61 -> B (5/5)
+[    5.497] C1, B kilidini birakti
+[    5.497] C1, A kilidini birakti
+[    5.497] C7, B kilidini aldi (763.5 ms bekledi)
+[    5.497] C10, A kilidini aldi (331.5 ms bekledi)
+[    5.497] C10 tuketti: 153 <- A (0/5)
+[    5.497] C10, A kilidini birakti
+[    5.498] C5, B kilidini bekliyor
+[    5.498] P1, A kilidini aldi (110.6 ms bekledi)
+[    5.498] P1 uretti: 813 -> A (1/5)
+[    5.498] P1, A kilidini birakti
+[    5.498] P2, A kilidini aldi (0.1 ms bekledi)
+[    5.498] P2 uretti: 959 -> A (2/5)
+[    5.498] P2, A kilidini birakti
+[    5.498] C6, B kilidini bekliyor
+[    5.498] C9, A kilidini aldi
+[    5.498] C9 tuketti: 813 <- A (1/5)
+[    5.498] C9, A kilidini birakti
+[    5.498] C3, B kilidini bekliyor
+[    5.508] C7, A kilidini aldi
+[    5.508] C7 tuketti: 969 <- B (4/5)
+[    5.508] C7 uretti: 939 -> A (2/5)
+[    5.508] C7, A kilidini birakti
+[    5.508] C7, B kilidini birakti
+[    5.508] C10, A kilidini aldi
+[    5.508] C10 tuketti: 959 <- A (1/5)
+[    5.508] C10, A kilidini birakti
+[    5.508] C5, B kilidini aldi (10.1 ms bekledi)
+[    5.508] C2, A kilidini aldi
+[    5.508] C4, B kilidini bekliyor
+[    5.518] C5, A kilidini bekliyor
+[    5.518] C2, B kilidini bekliyor
+[    5.552] *** KILITLENME #54 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    5.568] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    5.568] C5, B kilidini birakti
+[    5.568] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    5.568] C2, B kilidini aldi (50.2 ms bekledi)
+[    5.568] C2 tuketti: 939 <- A (0/5)
+[    5.568] C2 uretti: 879 -> B (5/5)
+[    5.568] C2, B kilidini birakti
+[    5.568] C8, B kilidini aldi
+[    5.568] C2, A kilidini birakti
+[    5.568] C7, B kilidini bekliyor
+[    5.578] C8, A kilidini aldi
+[    5.578] C8 tuketti: 567 <- B (4/5)
+[    5.578] C8 uretti: 135 -> A (1/5)
+[    5.578] C8, A kilidini birakti
+[    5.578] C8, B kilidini birakti
+[    5.578] C3, B kilidini aldi (80.6 ms bekledi)
+[    5.578] C1, A kilidini aldi
+[    5.588] C3, A kilidini bekliyor
+[    5.588] C1, B kilidini bekliyor
+[    5.652] *** KILITLENME #55 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    5.689] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    5.689] C1, A kilidini birakti
+[    5.689] C3, A kilidini aldi (100.4 ms bekledi)
+[    5.689] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    5.689] C3 tuketti: 647 <- B (3/5)
+[    5.689] C3 uretti: 295 -> A (2/5)
+[    5.689] C3, A kilidini birakti
+[    5.689] C3, B kilidini birakti
+[    5.689] C6, B kilidini aldi (191.2 ms bekledi)
+[    5.689] C10, A kilidini aldi
+[    5.689] C10 tuketti: 135 <- A (1/5)
+[    5.689] C9, A kilidini bekliyor
+[    5.689] C10, A kilidini birakti
+[    5.689] C9, A kilidini aldi (0.0 ms bekledi)
+[    5.689] C9 tuketti: 295 <- A (0/5)
+[    5.689] C9, A kilidini birakti
+[    5.689] P1, A kilidini aldi
+[    5.689] P1 uretti: 684 -> A (1/5)
+[    5.689] P1, A kilidini birakti
+[    5.689] C2, A kilidini aldi
+[    5.689] P2, A kilidini bekliyor
+[    5.699] C6, A kilidini bekliyor
+[    5.699] C2, B kilidini bekliyor
+[    5.752] *** KILITLENME #56 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    5.799] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    5.799] C6, B kilidini birakti
+[    5.799] C2, B kilidini aldi (100.1 ms bekledi)
+[    5.799] C2 tuketti: 684 <- A (0/5)
+[    5.799] C2 uretti: 369 -> B (4/5)
+[    5.799] C2, B kilidini birakti
+[    5.799] C2, A kilidini birakti
+[    5.799] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    5.799] C5, B kilidini aldi
+[    5.799] P2, A kilidini aldi (110.3 ms bekledi)
+[    5.799] P2 uretti: 541 -> A (1/5)
+[    5.799] P2, A kilidini birakti
+[    5.799] C9, A kilidini aldi
+[    5.799] C9 tuketti: 541 <- A (0/5)
+[    5.799] C9, A kilidini birakti
+[    5.799] C8, B kilidini bekliyor
+[    5.799] P1, A kilidini aldi
+[    5.799] P1 uretti: 371 -> A (1/5)
+[    5.799] P1, A kilidini birakti
+[    5.799] C1, A kilidini aldi
+[    5.809] C5, A kilidini bekliyor
+[    5.810] C1, B kilidini bekliyor
+[    5.853] *** KILITLENME #57 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    5.859] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    5.859] C5, B kilidini birakti
+[    5.860] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    5.860] C3, B kilidini aldi
+[    5.870] C3, A kilidini bekliyor
+[    5.953] *** KILITLENME #58 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    5.970] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    5.970] C3, B kilidini birakti
+[    5.970] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    5.970] C8, B kilidini aldi (170.7 ms bekledi)
+[    5.970] C6, B kilidini bekliyor
+[    5.980] C8, A kilidini bekliyor
+[    6.053] *** KILITLENME #59 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    6.080] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    6.080] C8, B kilidini birakti
+[    6.080] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    6.080] C4, B kilidini aldi (572.7 ms bekledi)
+[    6.080] P2, A kilidini bekliyor
+[    6.091] C4, A kilidini bekliyor
+[    6.153] *** KILITLENME #60 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    6.191] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    6.191] C4, B kilidini birakti
+[    6.191] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    6.191] C3, B kilidini aldi
+[    6.201] C3, A kilidini bekliyor
+[    6.253] *** KILITLENME #61 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    6.261] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    6.261] C1, A kilidini birakti
+[    6.261] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    6.261] P2, A kilidini aldi (180.2 ms bekledi)
+[    6.261] P2 uretti: 460 -> A (2/5)
+[    6.261] C2, A kilidini bekliyor
+[    6.261] P2, A kilidini birakti
+[    6.261] C3, A kilidini aldi (59.8 ms bekledi)
+[    6.261] C3 tuketti: 871 <- B (3/5)
+[    6.261] C3 uretti: 743 -> A (3/5)
+[    6.261] C3, A kilidini birakti
+[    6.261] C10, A kilidini aldi
+[    6.261] C10 tuketti: 371 <- A (2/5)
+[    6.261] C10, A kilidini birakti
+[    6.261] C3, B kilidini birakti
+[    6.261] C7, B kilidini aldi (692.8 ms bekledi)
+[    6.261] C2, A kilidini aldi (0.2 ms bekledi)
+[    6.261] C5, B kilidini bekliyor
+[    6.261] C9, A kilidini bekliyor
+[    6.271] C7, A kilidini bekliyor
+[    6.271] C2, B kilidini bekliyor
+[    6.354] *** KILITLENME #62 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    6.371] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    6.371] C7, B kilidini birakti
+[    6.371] C5, B kilidini aldi (110.4 ms bekledi)
+[    6.371] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    6.371] C8, B kilidini bekliyor
+[    6.381] C5, A kilidini bekliyor
+[    6.454] *** KILITLENME #63 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    6.471] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    6.471] C2, A kilidini birakti
+[    6.472] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    6.472] C5, A kilidini aldi (90.2 ms bekledi)
+[    6.472] C5 tuketti: 61 <- B (2/5)
+[    6.472] C5 uretti: 123 -> A (3/5)
+[    6.472] C5, A kilidini birakti
+[    6.472] C5, B kilidini birakti
+[    6.472] C9, A kilidini aldi (210.7 ms bekledi)
+[    6.472] C9 tuketti: 460 <- A (2/5)
+[    6.472] C9, A kilidini birakti
+[    6.472] C1, A kilidini aldi
+[    6.472] C8, B kilidini aldi (100.3 ms bekledi)
+[    6.472] C10, A kilidini bekliyor
+[    6.472] P1, A kilidini bekliyor
+[    6.482] C1, B kilidini bekliyor
+[    6.482] C8, A kilidini bekliyor
+[    6.554] *** KILITLENME #64 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    6.582] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    6.582] C8, B kilidini birakti
+[    6.582] C6, B kilidini aldi (611.9 ms bekledi)
+[    6.582] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    6.582] C4, B kilidini bekliyor
+[    6.592] C6, A kilidini bekliyor
+[    6.654] *** KILITLENME #65 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    6.692] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    6.692] C6, B kilidini birakti
+[    6.693] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    6.693] C4, B kilidini aldi (110.6 ms bekledi)
+[    6.693] C8, B kilidini bekliyor
+[    6.703] C4, A kilidini bekliyor
+[    6.754] *** KILITLENME #66 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    6.803] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    6.803] C4, B kilidini birakti
+[    6.803] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    6.803] C1, B kilidini aldi (321.4 ms bekledi)
+[    6.803] C1 tuketti: 743 <- A (1/5)
+[    6.803] C1 uretti: 487 -> B (3/5)
+[    6.803] C1, B kilidini birakti
+[    6.803] P2, A kilidini bekliyor
+[    6.803] C1, A kilidini birakti
+[    6.803] C8, B kilidini aldi (110.6 ms bekledi)
+[    6.803] P1, A kilidini aldi (331.6 ms bekledi)
+[    6.803] P1 uretti: 201 -> A (2/5)
+[    6.803] P1, A kilidini birakti
+[    6.803] C6, B kilidini bekliyor
+[    6.803] C1, A kilidini aldi
+[    6.813] C8, A kilidini bekliyor
+[    6.813] C1, B kilidini bekliyor
+[    6.854] *** KILITLENME #67 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    6.863] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    6.863] C1, A kilidini birakti
+[    6.864] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    6.864] C10, A kilidini aldi (392.0 ms bekledi)
+[    6.864] C10 tuketti: 123 <- A (1/5)
+[    6.864] C10, A kilidini birakti
+[    6.864] C9, A kilidini bekliyor
+[    6.864] C9, A kilidini aldi (0.0 ms bekledi)
+[    6.864] C9 tuketti: 201 <- A (0/5)
+[    6.864] C9, A kilidini birakti
+[    6.864] P2, A kilidini aldi (60.5 ms bekledi)
+[    6.864] P2 uretti: 134 -> A (1/5)
+[    6.864] P2, A kilidini birakti
+[    6.864] C3, B kilidini bekliyor
+[    6.864] C8, A kilidini aldi (50.3 ms bekledi)
+[    6.864] C8 tuketti: 879 <- B (2/5)
+[    6.864] C2, A kilidini bekliyor
+[    6.864] C8 uretti: 759 -> A (2/5)
+[    6.864] C8, A kilidini birakti
+[    6.864] C8, B kilidini birakti
+[    6.864] C2, A kilidini aldi (0.0 ms bekledi)
+[    6.864] C6, B kilidini aldi (60.5 ms bekledi)
+[    6.874] C9, A kilidini bekliyor
+[    6.874] C2, B kilidini bekliyor
+[    6.874] C6, A kilidini bekliyor
+[    6.903] P1, A kilidini bekliyor
+[    6.955] *** KILITLENME #68 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    6.974] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    6.974] C6, B kilidini birakti
+[    6.974] C2, B kilidini aldi (100.3 ms bekledi)
+[    6.974] C2 tuketti: 134 <- A (1/5)
+[    6.974] C2 uretti: 269 -> B (3/5)
+[    6.974] C2, B kilidini birakti
+[    6.974] C2, A kilidini birakti
+[    6.974] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    6.974] P1, A kilidini aldi (70.8 ms bekledi)
+[    6.974] P1 uretti: 142 -> A (2/5)
+[    6.974] P1, A kilidini birakti
+[    6.974] C4, B kilidini aldi
+[    6.974] C9, A kilidini aldi (100.5 ms bekledi)
+[    6.974] C9 tuketti: 759 <- A (1/5)
+[    6.974] C9, A kilidini birakti
+[    6.974] P2, A kilidini aldi
+[    6.974] C7, B kilidini bekliyor
+[    6.974] P2 uretti: 900 -> A (2/5)
+[    6.974] P2, A kilidini birakti
+[    6.974] C1, A kilidini bekliyor
+[    6.974] C1, A kilidini aldi (0.0 ms bekledi)
+[    6.974] C10, A kilidini bekliyor
+[    6.984] C4, A kilidini bekliyor
+[    6.984] C1, B kilidini bekliyor
+[    7.055] *** KILITLENME #69 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    7.085] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    7.085] C1, A kilidini birakti
+[    7.085] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    7.085] C4, A kilidini aldi (100.3 ms bekledi)
+[    7.085] C4 tuketti: 369 <- B (2/5)
+[    7.085] C4 uretti: 739 -> A (3/5)
+[    7.085] C4, A kilidini birakti
+[    7.085] C4, B kilidini birakti
+[    7.085] C10, A kilidini aldi (110.5 ms bekledi)
+[    7.085] C9, A kilidini bekliyor
+[    7.085] C10 tuketti: 142 <- A (2/5)
+[    7.085] C10, A kilidini birakti
+[    7.085] C2, A kilidini bekliyor
+[    7.085] C2, A kilidini aldi (0.0 ms bekledi)
+[    7.085] P1, A kilidini bekliyor
+[    7.085] C3, B kilidini aldi (221.2 ms bekledi)
+[    7.095] C3, A kilidini bekliyor
+[    7.095] C2, B kilidini bekliyor
+[    7.155] *** KILITLENME #70 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    7.195] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    7.195] C2, A kilidini birakti
+[    7.195] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    7.195] C1, A kilidini aldi
+[    7.205] C1, B kilidini bekliyor
+[    7.255] *** KILITLENME #71 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    7.295] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    7.295] C3, B kilidini birakti
+[    7.295] C1, B kilidini aldi (90.1 ms bekledi)
+[    7.296] C1 tuketti: 900 <- A (1/5)
+[    7.296] C1 uretti: 801 -> B (3/5)
+[    7.296] C1, B kilidini birakti
+[    7.296] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    7.296] C1, A kilidini birakti
+[    7.296] C9, A kilidini aldi (210.8 ms bekledi)
+[    7.296] C7, B kilidini aldi (321.4 ms bekledi)
+[    7.296] C9 tuketti: 739 <- A (0/5)
+[    7.296] C9, A kilidini birakti
+[    7.296] C5, B kilidini bekliyor
+[    7.296] P1, A kilidini aldi (210.7 ms bekledi)
+[    7.296] P1 uretti: 86 -> A (1/5)
+[    7.296] P1, A kilidini birakti
+[    7.296] P2, A kilidini aldi
+[    7.296] P2 uretti: 134 -> A (2/5)
+[    7.296] P2, A kilidini birakti
+[    7.296] C2, A kilidini aldi
+[    7.296] C8, B kilidini bekliyor
+[    7.296] C10, A kilidini bekliyor
+[    7.306] C7, A kilidini bekliyor
+[    7.306] C2, B kilidini bekliyor
+[    7.355] *** KILITLENME #72 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    7.356] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    7.356] C7, B kilidini birakti
+[    7.356] C2, B kilidini aldi (50.1 ms bekledi)
+[    7.356] C2 tuketti: 86 <- A (1/5)
+[    7.356] C2 uretti: 173 -> B (4/5)
+[    7.356] C2, B kilidini birakti
+[    7.356] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    7.356] C2, A kilidini birakti
+[    7.356] C10, A kilidini aldi (60.2 ms bekledi)
+[    7.356] C10 tuketti: 134 <- A (0/5)
+[    7.356] C10, A kilidini birakti
+[    7.356] C6, B kilidini aldi
+[    7.356] C4, B kilidini bekliyor
+[    7.366] C6, A kilidini aldi
+[    7.366] C6 tuketti: 487 <- B (3/5)
+[    7.366] C6 uretti: 975 -> A (1/5)
+[    7.366] C6, A kilidini birakti
+[    7.366] C6, B kilidini birakti
+[    7.366] C5, B kilidini aldi (70.6 ms bekledi)
+[    7.366] C1, A kilidini aldi
+[    7.376] C5, A kilidini bekliyor
+[    7.376] C1, B kilidini bekliyor
+[    7.396] P2, A kilidini bekliyor
+[    7.456] *** KILITLENME #73 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    7.477] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    7.477] C5, B kilidini birakti
+[    7.477] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    7.477] C3, B kilidini aldi
+[    7.487] C3, A kilidini bekliyor
+[    7.556] *** KILITLENME #74 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    7.587] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    7.587] C3, B kilidini birakti
+[    7.587] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    7.587] C8, B kilidini aldi (291.6 ms bekledi)
+[    7.587] C5, B kilidini bekliyor
+[    7.597] C8, A kilidini bekliyor
+[    7.656] *** KILITLENME #75 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    7.698] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    7.698] C8, B kilidini birakti
+[    7.698] C4, B kilidini aldi (341.7 ms bekledi)
+[    7.698] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    7.698] P1, A kilidini bekliyor
+[    7.708] C4, A kilidini bekliyor
+[    7.756] *** KILITLENME #76 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    7.758] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    7.758] C4, B kilidini birakti
+[    7.758] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    7.758] C6, B kilidini aldi
+[    7.768] C6, A kilidini bekliyor
+[    7.856] *** KILITLENME #77 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    7.868] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    7.868] C6, B kilidini birakti
+[    7.869] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    7.869] C1, B kilidini aldi (492.2 ms bekledi)
+[    7.869] C1 tuketti: 975 <- A (0/5)
+[    7.869] C1 uretti: 951 -> B (4/5)
+[    7.869] C1, B kilidini birakti
+[    7.869] C7, B kilidini bekliyor
+[    7.869] C7, B kilidini aldi (0.0 ms bekledi)
+[    7.869] C1, A kilidini birakti
+[    7.869] P2, A kilidini aldi (472.9 ms bekledi)
+[    7.869] P2 uretti: 116 -> A (1/5)
+[    7.869] P2, A kilidini birakti
+[    7.869] C3, B kilidini bekliyor
+[    7.869] P1, A kilidini aldi (171.1 ms bekledi)
+[    7.869] P1 uretti: 875 -> A (2/5)
+[    7.869] P1, A kilidini birakti
+[    7.869] C9, A kilidini aldi
+[    7.869] C9 tuketti: 116 <- A (1/5)
+[    7.869] C9, A kilidini birakti
+[    7.869] C4, B kilidini bekliyor
+[    7.869] C2, A kilidini aldi
+[    7.879] C7, A kilidini bekliyor
+[    7.879] C2, B kilidini bekliyor
+[    7.957] *** KILITLENME #78 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    7.979] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    7.979] C7, B kilidini birakti
+[    7.979] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    7.979] C8, B kilidini aldi
+[    7.989] C8, A kilidini bekliyor
+[    8.057] *** KILITLENME #79 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    8.080] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    8.080] C2, A kilidini birakti
+[    8.080] C8, A kilidini aldi (90.2 ms bekledi)
+[    8.080] C8 tuketti: 269 <- B (3/5)
+[    8.080] C8 uretti: 539 -> A (2/5)
+[    8.080] C8, A kilidini birakti
+[    8.080] C8, B kilidini birakti
+[    8.080] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    8.080] C1, A kilidini aldi
+[    8.080] C10, A kilidini bekliyor
+[    8.080] C5, B kilidini aldi (492.5 ms bekledi)
+[    8.090] C1, B kilidini bekliyor
+[    8.090] C5, A kilidini bekliyor
+[    8.157] *** KILITLENME #80 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    8.190] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    8.190] C5, B kilidini birakti
+[    8.190] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    8.190] P1, A kilidini bekliyor
+[    8.190] C4, B kilidini aldi (321.5 ms bekledi)
+[    8.200] C4, A kilidini bekliyor
+[    8.257] *** KILITLENME #81 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    8.301] C4, A kilidini almaktan vazgecti (kurban secildi)
+[    8.301] C4, B kilidini birakti
+[    8.301] C4 geri adim atti, tekrar deneyecek (B -> A)
+[    8.301] C6, B kilidini aldi
+[    8.311] C6, A kilidini bekliyor
+[    8.358] *** KILITLENME #82 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    8.361] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    8.361] C6, B kilidini birakti
+[    8.361] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    8.361] C3, B kilidini aldi (492.4 ms bekledi)
+[    8.361] C7, B kilidini bekliyor
+[    8.371] C3, A kilidini bekliyor
+[    8.458] *** KILITLENME #83 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    8.472] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    8.472] C3, B kilidini birakti
+[    8.472] C1, B kilidini aldi (381.8 ms bekledi)
+[    8.472] C1 tuketti: 875 <- A (1/5)
+[    8.472] C1 uretti: 751 -> B (4/5)
+[    8.472] C1, B kilidini birakti
+[    8.472] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    8.472] C1, A kilidini birakti
+[    8.472] P2, A kilidini aldi
+[    8.472] P2 uretti: 26 -> A (2/5)
+[    8.472] P2, A kilidini birakti
+[    8.472] C8, B kilidini aldi
+[    8.472] C10, A kilidini aldi (391.9 ms bekledi)
+[    8.472] C10 tuketti: 539 <- A (1/5)
+[    8.472] C10, A kilidini birakti
+[    8.472] C9, A kilidini aldi
+[    8.472] C9 tuketti: 26 <- A (0/5)
+[    8.472] C9, A kilidini birakti
+[    8.472] P1, A kilidini aldi (281.4 ms bekledi)
+[    8.472] P1 uretti: 875 -> A (1/5)
+[    8.472] P1, A kilidini birakti
+[    8.472] C2, A kilidini aldi
+[    8.472] C4, B kilidini bekliyor
+[    8.472] C5, B kilidini bekliyor
+[    8.482] C8, A kilidini bekliyor
+[    8.482] C2, B kilidini bekliyor
+[    8.558] *** KILITLENME #84 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    8.582] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    8.582] C2, A kilidini birakti
+[    8.582] C8, A kilidini aldi (100.4 ms bekledi)
+[    8.582] C8 tuketti: 801 <- B (3/5)
+[    8.582] C8 uretti: 603 -> A (2/5)
+[    8.582] C8, A kilidini birakti
+[    8.582] C8, B kilidini birakti
+[    8.582] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    8.582] C7, B kilidini aldi (221.1 ms bekledi)
+[    8.582] C9, A kilidini aldi
+[    8.582] C9 tuketti: 875 <- A (1/5)
+[    8.582] C9, A kilidini birakti
+[    8.582] P1, A kilidini aldi
+[    8.582] P1 uretti: 73 -> A (2/5)
+[    8.582] P1, A kilidini birakti
+[    8.582] C1, A kilidini aldi
+[    8.582] C10, A kilidini bekliyor
+[    8.592] C7, A kilidini bekliyor
+[    8.592] C1, B kilidini bekliyor
+[    8.658] *** KILITLENME #85 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    8.693] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    8.693] C7, B kilidini birakti
+[    8.693] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    8.693] C6, B kilidini aldi
+[    8.703] C6, A kilidini bekliyor
+[    8.758] *** KILITLENME #86 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    8.803] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    8.803] C6, B kilidini birakti
+[    8.803] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    8.803] P2, A kilidini bekliyor
+[    8.803] C5, B kilidini aldi (331.6 ms bekledi)
+[    8.813] C5, A kilidini bekliyor
+[    8.859] *** KILITLENME #87 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    8.863] C5, A kilidini almaktan vazgecti (kurban secildi)
+[    8.863] C5, B kilidini birakti
+[    8.864] C5 geri adim atti, tekrar deneyecek (B -> A)
+[    8.864] C4, B kilidini aldi (391.9 ms bekledi)
+[    8.864] P1, A kilidini bekliyor
+[    8.874] C4, A kilidini bekliyor
+[    8.959] *** KILITLENME #88 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    8.994] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    8.994] C1, A kilidini birakti
+[    8.994] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    8.994] C2, A kilidini aldi
+[    9.004] C2, B kilidini bekliyor
+[    9.059] *** KILITLENME #89 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    9.104] C2, B kilidini almaktan vazgecti (kurban secildi)
+[    9.104] C2, A kilidini birakti
+[    9.104] C2 geri adim atti, tekrar deneyecek (A -> B)
+[    9.104] P1, A kilidini aldi (240.5 ms bekledi)
+[    9.104] P1 uretti: 287 -> A (3/5)
+[    9.104] P1, A kilidini birakti
+[    9.104] C1, A kilidini aldi
+[    9.104] C9, A kilidini bekliyor
+[    9.114] C1, B kilidini bekliyor
+[    9.159] *** KILITLENME #90 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    9.164] C1, B kilidini almaktan vazgecti (kurban secildi)
+[    9.164] C1, A kilidini birakti
+[    9.164] C1 geri adim atti, tekrar deneyecek (A -> B)
+[    9.164] C4, A kilidini aldi (290.8 ms bekledi)
+[    9.164] C4 tuketti: 173 <- B (2/5)
+[    9.164] C4 uretti: 347 -> A (4/5)
+[    9.164] C4, A kilidini birakti
+[    9.164] C4, B kilidini birakti
+[    9.164] C2, A kilidini aldi
+[    9.168] C1, A kilidini bekliyor
+[    9.175] C2, B kilidini aldi
+[    9.175] C2 tuketti: 603 <- A (3/5)
+[    9.175] C2 uretti: 207 -> B (3/5)
+[    9.175] C2, B kilidini birakti
+[    9.175] C2, A kilidini birakti
+[    9.175] P2, A kilidini aldi (371.6 ms bekledi)
+[    9.175] P2 uretti: 349 -> A (4/5)
+[    9.175] P2, A kilidini birakti
+[    9.175] C8, B kilidini aldi
+[    9.175] C9, A kilidini aldi (70.7 ms bekledi)
+[    9.175] C9 tuketti: 73 <- A (3/5)
+[    9.175] C9, A kilidini birakti
+[    9.175] C2, A kilidini aldi
+[    9.175] C3, B kilidini bekliyor
+[    9.185] C8, A kilidini bekliyor
+[    9.185] C2, B kilidini bekliyor
+[    9.260] *** KILITLENME #91 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    9.285] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    9.285] C8, B kilidini birakti
+[    9.285] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    9.285] C7, B kilidini aldi
+[    9.295] C7, A kilidini bekliyor
+[    9.360] *** KILITLENME #92 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    9.396] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    9.396] C7, B kilidini birakti
+[    9.396] C3, B kilidini aldi (220.9 ms bekledi)
+[    9.396] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    9.396] C8, B kilidini bekliyor
+[    9.406] C3, A kilidini bekliyor
+[    9.460] *** KILITLENME #93 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    9.506] C3, A kilidini almaktan vazgecti (kurban secildi)
+[    9.506] C3, B kilidini birakti
+[    9.506] C3 geri adim atti, tekrar deneyecek (B -> A)
+[    9.506] C6, B kilidini aldi
+[    9.516] C6, A kilidini bekliyor
+[    9.560] *** KILITLENME #94 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    9.567] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    9.567] C6, B kilidini birakti
+[    9.567] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    9.567] C2, B kilidini aldi (381.7 ms bekledi)
+[    9.567] C2 tuketti: 287 <- A (2/5)
+[    9.567] C2 uretti: 575 -> B (4/5)
+[    9.567] C2, B kilidini birakti
+[    9.567] C7, B kilidini aldi
+[    9.567] C2, A kilidini birakti
+[    9.567] C1, A kilidini aldi (399.2 ms bekledi)
+[    9.567] P1, A kilidini bekliyor
+[    9.577] C7, A kilidini bekliyor
+[    9.577] C1, B kilidini bekliyor
+[    9.660] *** KILITLENME #95 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    9.677] C7, A kilidini almaktan vazgecti (kurban secildi)
+[    9.677] C7, B kilidini birakti
+[    9.677] C8, B kilidini aldi (281.5 ms bekledi)
+[    9.677] C7 geri adim atti, tekrar deneyecek (B -> A)
+[    9.677] C6, B kilidini bekliyor
+[    9.687] C8, A kilidini bekliyor
+[    9.761] *** KILITLENME #96 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    9.788] C8, A kilidini almaktan vazgecti (kurban secildi)
+[    9.788] C8, B kilidini birakti
+[    9.788] C8 geri adim atti, tekrar deneyecek (B -> A)
+[    9.788] C1, B kilidini aldi (210.7 ms bekledi)
+[    9.788] C1 tuketti: 347 <- A (1/5)
+[    9.788] C1 uretti: 695 -> B (5/5)
+[    9.788] C1, B kilidini birakti
+[    9.788] C7, B kilidini aldi
+[    9.788] C1, A kilidini birakti
+[    9.788] C3, B kilidini bekliyor
+[    9.788] P1, A kilidini aldi (220.9 ms bekledi)
+[    9.788] P1 uretti: 30 -> A (2/5)
+[    9.788] P1, A kilidini birakti
+[    9.788] C10, A kilidini aldi (1205.4 ms bekledi)
+[    9.788] C10 tuketti: 349 <- A (1/5)
+[    9.788] C10, A kilidini birakti
+[    9.788] P2, A kilidini aldi
+[    9.788] P2 uretti: 815 -> A (2/5)
+[    9.788] P2, A kilidini birakti
+[    9.788] C9, A kilidini aldi
+[    9.788] C9 tuketti: 30 <- A (1/5)
+[    9.788] C9, A kilidini birakti
+[    9.788] C4, B kilidini bekliyor
+[    9.798] C7, A kilidini aldi
+[    9.798] C7 tuketti: 951 <- B (4/5)
+[    9.798] C7 uretti: 903 -> A (2/5)
+[    9.798] C7, A kilidini birakti
+[    9.798] C7, B kilidini birakti
+[    9.798] C2, A kilidini aldi
+[    9.798] C6, B kilidini aldi (120.6 ms bekledi)
+[    9.808] C2, B kilidini bekliyor
+[    9.808] C6, A kilidini bekliyor
+[    9.861] *** KILITLENME #97 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    9.908] C6, A kilidini almaktan vazgecti (kurban secildi)
+[    9.908] C6, B kilidini birakti
+[    9.908] C6 geri adim atti, tekrar deneyecek (B -> A)
+[    9.908] C3, B kilidini aldi (120.7 ms bekledi)
+[    9.908] C8, B kilidini bekliyor
+[    9.919] C3, A kilidini bekliyor
+[    9.961] *** KILITLENME #98 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   10.009] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   10.009] C2, A kilidini birakti
+[   10.009] C3, A kilidini aldi (90.1 ms bekledi)
+[   10.009] C3 tuketti: 751 <- B (3/5)
+[   10.009] C3 uretti: 503 -> A (3/5)
+[   10.009] C3, A kilidini birakti
+[   10.009] C3, B kilidini birakti
+[   10.009] C9, A kilidini aldi
+[   10.009] C9 tuketti: 815 <- A (2/5)
+[   10.009] C9, A kilidini birakti
+[   10.009] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   10.009] C1, A kilidini aldi
+[   10.009] C5, B kilidini aldi
+[   10.009] C10, A kilidini bekliyor
+[   10.019] C5, A kilidini bekliyor
+[   10.019] C1, B kilidini bekliyor
+[   10.061] *** KILITLENME #99 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   10.069] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   10.069] C5, B kilidini birakti
+[   10.069] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   10.069] C7, B kilidini aldi
+[   10.079] C7, A kilidini bekliyor
+[   10.102] Durum:  A: ?/5  B: ?/5  (kilitlenme: 99)
+[   10.202] *** KILITLENME #100 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   10.230] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   10.230] C7, B kilidini birakti
+[   10.230] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   10.230] C4, B kilidini aldi (441.7 ms bekledi)
+[   10.230] C5, B kilidini bekliyor
+[   10.240] C4, A kilidini bekliyor
+[   10.302] *** KILITLENME #101 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   10.340] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   10.340] C4, B kilidini birakti
+[   10.340] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   10.340] C8, B kilidini aldi (431.6 ms bekledi)
+[   10.340] C3, B kilidini bekliyor
+[   10.350] C8, A kilidini bekliyor
+[   10.402] *** KILITLENME #102 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   10.451] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   10.451] C8, B kilidini birakti
+[   10.451] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   10.451] C1, B kilidini aldi (431.7 ms bekledi)
+[   10.451] C1 tuketti: 903 <- A (1/5)
+[   10.451] C1 uretti: 807 -> B (4/5)
+[   10.451] C1, B kilidini birakti
+[   10.451] C1, A kilidini birakti
+[   10.451] C5, B kilidini aldi (220.9 ms bekledi)
+[   10.451] C6, B kilidini bekliyor
+[   10.451] C10, A kilidini aldi (441.9 ms bekledi)
+[   10.451] C10 tuketti: 503 <- A (0/5)
+[   10.451] C10, A kilidini birakti
+[   10.451] P1, A kilidini aldi
+[   10.451] P1 uretti: 78 -> A (1/5)
+[   10.451] P1, A kilidini birakti
+[   10.451] C7, B kilidini bekliyor
+[   10.451] C2, A kilidini aldi
+[   10.461] C5, A kilidini bekliyor
+[   10.461] C2, B kilidini bekliyor
+[   10.502] *** KILITLENME #103 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   10.511] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   10.511] C5, B kilidini birakti
+[   10.511] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   10.511] C2, B kilidini aldi (50.2 ms bekledi)
+[   10.511] C2 tuketti: 78 <- A (0/5)
+[   10.511] C2 uretti: 157 -> B (5/5)
+[   10.511] C2, B kilidini birakti
+[   10.511] C4, B kilidini aldi
+[   10.511] C2, A kilidini birakti
+[   10.511] P2, A kilidini aldi
+[   10.511] P2 uretti: 135 -> A (1/5)
+[   10.511] P2, A kilidini birakti
+[   10.521] C4, A kilidini aldi
+[   10.521] C4 tuketti: 207 <- B (4/5)
+[   10.521] C4 uretti: 415 -> A (2/5)
+[   10.521] C4, A kilidini birakti
+[   10.521] C4, B kilidini birakti
+[   10.521] C6, B kilidini aldi (70.6 ms bekledi)
+[   10.521] C1, A kilidini aldi
+[   10.531] C6, A kilidini bekliyor
+[   10.531] C1, B kilidini bekliyor
+[   10.603] *** KILITLENME #104 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   10.632] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   10.632] C6, B kilidini birakti
+[   10.632] C3, B kilidini aldi (291.6 ms bekledi)
+[   10.632] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   10.632] C5, B kilidini bekliyor
+[   10.642] C3, A kilidini bekliyor
+[   10.703] *** KILITLENME #105 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   10.742] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   10.742] C3, B kilidini birakti
+[   10.742] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   10.742] C4, B kilidini aldi
+[   10.752] C4, A kilidini bekliyor
+[   10.803] *** KILITLENME #106 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   10.853] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   10.853] C4, B kilidini birakti
+[   10.853] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   10.853] C1, B kilidini aldi (321.3 ms bekledi)
+[   10.853] C1 tuketti: 135 <- A (1/5)
+[   10.853] C1 uretti: 271 -> B (5/5)
+[   10.853] C1, B kilidini birakti
+[   10.853] C8, B kilidini aldi
+[   10.853] C1, A kilidini birakti
+[   10.853] C6, B kilidini bekliyor
+[   10.863] C8, A kilidini aldi
+[   10.863] C8 tuketti: 575 <- B (4/5)
+[   10.863] C8 uretti: 151 -> A (2/5)
+[   10.863] C8, A kilidini birakti
+[   10.863] C8, B kilidini birakti
+[   10.863] C2, A kilidini aldi
+[   10.863] C7, B kilidini aldi (412.3 ms bekledi)
+[   10.863] C9, A kilidini bekliyor
+[   10.873] C2, B kilidini bekliyor
+[   10.873] C7, A kilidini bekliyor
+[   10.903] *** KILITLENME #107 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   10.923] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   10.923] C7, B kilidini birakti
+[   10.923] C5, B kilidini aldi (291.6 ms bekledi)
+[   10.923] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   10.923] P1, A kilidini bekliyor
+[   10.933] C5, A kilidini bekliyor
+[   11.003] *** KILITLENME #108 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   11.034] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   11.034] C5, B kilidini birakti
+[   11.034] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   11.034] C6, B kilidini aldi (181.1 ms bekledi)
+[   11.034] C7, B kilidini bekliyor
+[   11.044] C6, A kilidini bekliyor
+[   11.103] *** KILITLENME #109 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   11.144] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   11.144] C6, B kilidini birakti
+[   11.144] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   11.144] C8, B kilidini aldi
+[   11.154] C8, A kilidini bekliyor
+[   11.204] *** KILITLENME #110 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   11.205] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   11.205] C8, B kilidini birakti
+[   11.205] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   11.205] C5, B kilidini aldi
+[   11.215] C5, A kilidini bekliyor
+[   11.304] *** KILITLENME #111 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   11.324] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   11.324] C2, A kilidini birakti
+[   11.324] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   11.324] C9, A kilidini aldi (461.5 ms bekledi)
+[   11.324] C9 tuketti: 415 <- A (1/5)
+[   11.324] C9, A kilidini birakti
+[   11.324] C1, A kilidini aldi
+[   11.325] C3, B kilidini bekliyor
+[   11.335] C1, B kilidini bekliyor
+[   11.404] *** KILITLENME #112 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   11.435] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   11.435] C1, A kilidini birakti
+[   11.435] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   11.435] C5, A kilidini aldi (220.1 ms bekledi)
+[   11.435] C5 tuketti: 695 <- B (3/5)
+[   11.435] C5 uretti: 391 -> A (2/5)
+[   11.435] C5, A kilidini birakti
+[   11.435] C5, B kilidini birakti
+[   11.435] C2, A kilidini aldi
+[   11.435] C10, A kilidini bekliyor
+[   11.435] C3, B kilidini aldi (110.6 ms bekledi)
+[   11.445] C2, B kilidini bekliyor
+[   11.445] C3, A kilidini bekliyor
+[   11.504] *** KILITLENME #113 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   11.545] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   11.545] C3, B kilidini birakti
+[   11.546] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   11.546] C7, B kilidini aldi (511.7 ms bekledi)
+[   11.546] C6, B kilidini bekliyor
+[   11.556] C7, A kilidini bekliyor
+[   11.605] *** KILITLENME #114 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   11.606] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   11.606] C7, B kilidini birakti
+[   11.606] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   11.606] C2, B kilidini aldi (160.7 ms bekledi)
+[   11.606] C2 tuketti: 151 <- A (1/5)
+[   11.606] C2 uretti: 303 -> B (4/5)
+[   11.606] C2, B kilidini birakti
+[   11.606] C2, A kilidini birakti
+[   11.606] C6, B kilidini aldi (60.4 ms bekledi)
+[   11.606] P1, A kilidini aldi (682.6 ms bekledi)
+[   11.606] P1 uretti: 971 -> A (2/5)
+[   11.606] P1, A kilidini birakti
+[   11.606] C8, B kilidini bekliyor
+[   11.606] C9, A kilidini bekliyor
+[   11.606] C10, A kilidini aldi (170.9 ms bekledi)
+[   11.606] C10 tuketti: 391 <- A (1/5)
+[   11.606] C10, A kilidini birakti
+[   11.606] P2, A kilidini bekliyor
+[   11.606] P2, A kilidini aldi (0.1 ms bekledi)
+[   11.606] P2 uretti: 327 -> A (2/5)
+[   11.606] P2, A kilidini birakti
+[   11.606] C9, A kilidini aldi (0.1 ms bekledi)
+[   11.606] C9 tuketti: 971 <- A (1/5)
+[   11.606] C9, A kilidini birakti
+[   11.606] C4, B kilidini bekliyor
+[   11.606] C5, B kilidini bekliyor
+[   11.606] C1, A kilidini aldi
+[   11.616] C6, A kilidini bekliyor
+[   11.616] C1, B kilidini bekliyor
+[   11.705] *** KILITLENME #115 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   11.717] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   11.717] C1, A kilidini birakti
+[   11.717] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   11.717] C6, A kilidini aldi (100.5 ms bekledi)
+[   11.717] C6 tuketti: 807 <- B (3/5)
+[   11.717] C6 uretti: 615 -> A (2/5)
+[   11.717] C6, A kilidini birakti
+[   11.717] C6, B kilidini birakti
+[   11.717] C2, A kilidini aldi
+[   11.717] C9, A kilidini bekliyor
+[   11.717] C8, B kilidini aldi (110.7 ms bekledi)
+[   11.727] C2, B kilidini bekliyor
+[   11.727] C8, A kilidini bekliyor
+[   11.805] *** KILITLENME #116 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   11.827] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   11.827] C8, B kilidini birakti
+[   11.827] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   11.827] C3, B kilidini aldi
+[   11.837] C3, A kilidini bekliyor
+[   11.905] *** KILITLENME #117 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   11.927] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   11.927] C2, A kilidini birakti
+[   11.927] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   11.927] C3, A kilidini aldi (90.2 ms bekledi)
+[   11.927] C3 tuketti: 157 <- B (2/5)
+[   11.927] C3 uretti: 315 -> A (3/5)
+[   11.927] C1, A kilidini bekliyor
+[   11.927] C3, A kilidini birakti
+[   11.927] C3, B kilidini birakti
+[   11.927] C5, B kilidini aldi (321.3 ms bekledi)
+[   11.927] C9, A kilidini aldi (210.8 ms bekledi)
+[   11.927] C9 tuketti: 327 <- A (2/5)
+[   11.927] C9, A kilidini birakti
+[   11.927] C1, A kilidini aldi (0.1 ms bekledi)
+[   11.927] P1, A kilidini bekliyor
+[   11.928] C10, A kilidini bekliyor
+[   11.938] C5, A kilidini bekliyor
+[   11.938] C1, B kilidini bekliyor
+[   12.006] *** KILITLENME #118 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   12.038] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   12.038] C5, B kilidini birakti
+[   12.038] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   12.038] C8, B kilidini aldi
+[   12.048] C8, A kilidini bekliyor
+[   12.106] *** KILITLENME #119 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   12.148] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   12.148] C8, B kilidini birakti
+[   12.149] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   12.149] C4, B kilidini aldi (542.5 ms bekledi)
+[   12.149] C5, B kilidini bekliyor
+[   12.159] C4, A kilidini bekliyor
+[   12.206] *** KILITLENME #120 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   12.209] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   12.209] C4, B kilidini birakti
+[   12.209] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   12.209] C1, B kilidini aldi (271.3 ms bekledi)
+[   12.209] C1 tuketti: 615 <- A (1/5)
+[   12.209] C1 uretti: 231 -> B (3/5)
+[   12.209] C1, B kilidini birakti
+[   12.209] C6, B kilidini bekliyor
+[   12.209] C6, B kilidini aldi (0.0 ms bekledi)
+[   12.209] C1, A kilidini birakti
+[   12.209] P1, A kilidini aldi (281.5 ms bekledi)
+[   12.209] P1 uretti: 336 -> A (2/5)
+[   12.209] P1, A kilidini birakti
+[   12.209] C7, B kilidini bekliyor
+[   12.209] C10, A kilidini aldi (281.5 ms bekledi)
+[   12.209] C10 tuketti: 315 <- A (1/5)
+[   12.209] C10, A kilidini birakti
+[   12.209] P2, A kilidini aldi
+[   12.209] P2 uretti: 538 -> A (2/5)
+[   12.209] P2, A kilidini birakti
+[   12.209] C9, A kilidini bekliyor
+[   12.209] C9, A kilidini aldi (0.0 ms bekledi)
+[   12.209] C9 tuketti: 336 <- A (1/5)
+[   12.209] C9, A kilidini birakti
+[   12.209] C2, A kilidini aldi
+[   12.219] C6, A kilidini bekliyor
+[   12.219] C2, B kilidini bekliyor
+[   12.306] *** KILITLENME #121 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   12.309] P1, A kilidini bekliyor
+[   12.319] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   12.319] C6, B kilidini birakti
+[   12.319] C2, B kilidini aldi (100.2 ms bekledi)
+[   12.319] C2 tuketti: 538 <- A (0/5)
+[   12.319] C2 uretti: 77 -> B (4/5)
+[   12.319] C2, B kilidini birakti
+[   12.319] C2, A kilidini birakti
+[   12.319] C5, B kilidini aldi (170.8 ms bekledi)
+[   12.319] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   12.319] P2, A kilidini bekliyor
+[   12.319] P1, A kilidini aldi (10.2 ms bekledi)
+[   12.319] P1 uretti: 139 -> A (1/5)
+[   12.319] P1, A kilidini birakti
+[   12.319] P2, A kilidini aldi (0.0 ms bekledi)
+[   12.319] P2 uretti: 433 -> A (2/5)
+[   12.319] P2, A kilidini birakti
+[   12.319] C1, A kilidini aldi
+[   12.319] C8, B kilidini bekliyor
+[   12.319] C10, A kilidini bekliyor
+[   12.330] C5, A kilidini bekliyor
+[   12.330] C1, B kilidini bekliyor
+[   12.406] *** KILITLENME #122 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   12.430] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   12.430] C1, A kilidini birakti
+[   12.430] C5, A kilidini aldi (100.3 ms bekledi)
+[   12.430] C5 tuketti: 271 <- B (3/5)
+[   12.430] C5 uretti: 543 -> A (3/5)
+[   12.430] C5, A kilidini birakti
+[   12.430] C5, B kilidini birakti
+[   12.430] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   12.430] C10, A kilidini aldi (110.4 ms bekledi)
+[   12.430] C10 tuketti: 139 <- A (2/5)
+[   12.430] C10, A kilidini birakti
+[   12.430] C2, A kilidini aldi
+[   12.430] C7, B kilidini aldi (220.9 ms bekledi)
+[   12.430] P1, A kilidini bekliyor
+[   12.430] C9, A kilidini bekliyor
+[   12.440] C2, B kilidini bekliyor
+[   12.440] C7, A kilidini bekliyor
+[   12.507] *** KILITLENME #123 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   12.540] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   12.540] C7, B kilidini birakti
+[   12.541] C8, B kilidini aldi (221.1 ms bekledi)
+[   12.541] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   12.541] C4, B kilidini bekliyor
+[   12.551] C8, A kilidini bekliyor
+[   12.607] *** KILITLENME #124 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   12.641] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   12.641] C2, A kilidini birakti
+[   12.641] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   12.641] C8, A kilidini aldi (89.9 ms bekledi)
+[   12.641] C8 tuketti: 303 <- B (2/5)
+[   12.641] C8 uretti: 607 -> A (3/5)
+[   12.641] C8, A kilidini birakti
+[   12.641] C8, B kilidini birakti
+[   12.641] C10, A kilidini aldi
+[   12.641] C10 tuketti: 433 <- A (2/5)
+[   12.641] C10, A kilidini birakti
+[   12.641] C1, A kilidini aldi
+[   12.641] P2, A kilidini bekliyor
+[   12.641] C4, B kilidini aldi (100.0 ms bekledi)
+[   12.651] C4, A kilidini bekliyor
+[   12.651] C1, B kilidini bekliyor
+[   12.707] *** KILITLENME #125 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   12.751] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   12.751] C4, B kilidini birakti
+[   12.751] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   12.751] C1, B kilidini aldi (100.3 ms bekledi)
+[   12.751] C1 tuketti: 543 <- A (1/5)
+[   12.751] C1 uretti: 87 -> B (3/5)
+[   12.751] C1, B kilidini birakti
+[   12.751] C1, A kilidini birakti
+[   12.751] C6, B kilidini bekliyor
+[   12.751] C6, B kilidini aldi (0.0 ms bekledi)
+[   12.751] C3, B kilidini bekliyor
+[   12.751] C9, A kilidini aldi (321.3 ms bekledi)
+[   12.751] C9 tuketti: 607 <- A (0/5)
+[   12.751] C9, A kilidini birakti
+[   12.751] P1, A kilidini aldi (321.3 ms bekledi)
+[   12.751] P1 uretti: 597 -> A (1/5)
+[   12.751] P1, A kilidini birakti
+[   12.751] C5, B kilidini bekliyor
+[   12.751] P2, A kilidini aldi (110.6 ms bekledi)
+[   12.751] P2 uretti: 711 -> A (2/5)
+[   12.751] P2, A kilidini birakti
+[   12.751] C2, A kilidini aldi
+[   12.751] C10, A kilidini bekliyor
+[   12.761] C6, A kilidini bekliyor
+[   12.761] C2, B kilidini bekliyor
+[   12.807] *** KILITLENME #126 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   12.811] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   12.811] C6, B kilidini birakti
+[   12.811] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   12.811] C8, B kilidini aldi
+[   12.822] C8, A kilidini bekliyor
+[   12.908] *** KILITLENME #127 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   12.922] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   12.922] C8, B kilidini birakti
+[   12.922] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   12.922] C3, B kilidini aldi (171.0 ms bekledi)
+[   12.922] C7, B kilidini bekliyor
+[   12.932] C3, A kilidini bekliyor
+[   13.008] *** KILITLENME #128 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   13.033] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   13.033] C3, B kilidini birakti
+[   13.033] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   13.033] C5, B kilidini aldi (281.6 ms bekledi)
+[   13.033] P1, A kilidini bekliyor
+[   13.043] C5, A kilidini bekliyor
+[   13.108] *** KILITLENME #129 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   13.143] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   13.143] C5, B kilidini birakti
+[   13.143] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   13.143] P2, A kilidini bekliyor
+[   13.143] C2, B kilidini aldi (382.0 ms bekledi)
+[   13.143] C2 tuketti: 597 <- A (1/5)
+[   13.143] C2 uretti: 195 -> B (4/5)
+[   13.143] C2, B kilidini birakti
+[   13.143] C2, A kilidini birakti
+[   13.143] C7, B kilidini aldi (221.2 ms bekledi)
+[   13.143] C6, B kilidini bekliyor
+[   13.143] C10, A kilidini aldi (392.2 ms bekledi)
+[   13.143] C10 tuketti: 711 <- A (0/5)
+[   13.143] C10, A kilidini birakti
+[   13.143] C4, B kilidini bekliyor
+[   13.143] P1, A kilidini aldi (110.7 ms bekledi)
+[   13.143] P1 uretti: 758 -> A (1/5)
+[   13.143] P1, A kilidini birakti
+[   13.144] P2, A kilidini aldi (0.2 ms bekledi)
+[   13.144] P2 uretti: 135 -> A (2/5)
+[   13.144] P2, A kilidini birakti
+[   13.144] C1, A kilidini bekliyor
+[   13.144] C1, A kilidini aldi (0.0 ms bekledi)
+[   13.144] C9, A kilidini bekliyor
+[   13.154] C7, A kilidini bekliyor
+[   13.154] C1, B kilidini bekliyor
+[   13.208] *** KILITLENME #130 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   13.254] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   13.254] C1, A kilidini birakti
+[   13.254] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   13.254] C9, A kilidini aldi (110.4 ms bekledi)
+[   13.254] C9 tuketti: 758 <- A (1/5)
+[   13.254] C9, A kilidini birakti
+[   13.254] C2, A kilidini bekliyor
+[   13.254] C2, A kilidini aldi (0.1 ms bekledi)
+[   13.254] C8, B kilidini bekliyor
+[   13.264] C2, B kilidini bekliyor
+[   13.309] *** KILITLENME #131 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   13.314] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   13.314] C2, A kilidini birakti
+[   13.314] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   13.314] C7, A kilidini aldi (160.8 ms bekledi)
+[   13.314] C7 tuketti: 231 <- B (3/5)
+[   13.314] C7 uretti: 463 -> A (2/5)
+[   13.314] C7, A kilidini birakti
+[   13.314] C7, B kilidini birakti
+[   13.314] C10, A kilidini bekliyor
+[   13.314] C10, A kilidini aldi (0.0 ms bekledi)
+[   13.314] C10 tuketti: 135 <- A (1/5)
+[   13.314] C10, A kilidini birakti
+[   13.314] C9, A kilidini aldi
+[   13.314] C9 tuketti: 463 <- A (0/5)
+[   13.314] C9, A kilidini birakti
+[   13.314] C6, B kilidini aldi (171.0 ms bekledi)
+[   13.315] P1, A kilidini aldi
+[   13.315] P1 uretti: 497 -> A (1/5)
+[   13.315] P1, A kilidini birakti
+[   13.315] P2, A kilidini aldi
+[   13.315] P2 uretti: 208 -> A (2/5)
+[   13.315] P2, A kilidini birakti
+[   13.315] C1, A kilidini aldi
+[   13.320] C2, A kilidini bekliyor
+[   13.325] C6, A kilidini bekliyor
+[   13.325] C1, B kilidini bekliyor
+[   13.409] *** KILITLENME #132 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   13.425] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   13.425] C6, B kilidini birakti
+[   13.425] C1, B kilidini aldi (100.3 ms bekledi)
+[   13.425] P2, A kilidini bekliyor
+[   13.425] C1 tuketti: 497 <- A (1/5)
+[   13.425] C1 uretti: 995 -> B (4/5)
+[   13.425] C1, B kilidini birakti
+[   13.425] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   13.425] C1, A kilidini birakti
+[   13.425] C4, B kilidini aldi (281.5 ms bekledi)
+[   13.425] C2, A kilidini aldi (104.6 ms bekledi)
+[   13.425] P1, A kilidini bekliyor
+[   13.435] C4, A kilidini bekliyor
+[   13.435] C2, B kilidini bekliyor
+[   13.509] *** KILITLENME #133 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   13.535] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   13.535] C4, B kilidini birakti
+[   13.536] C8, B kilidini aldi (281.5 ms bekledi)
+[   13.536] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   13.536] C7, B kilidini bekliyor
+[   13.546] C8, A kilidini bekliyor
+[   13.609] *** KILITLENME #134 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   13.646] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   13.646] C8, B kilidini birakti
+[   13.646] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   13.646] C2, B kilidini aldi (210.9 ms bekledi)
+[   13.646] C2 tuketti: 208 <- A (0/5)
+[   13.646] C2 uretti: 417 -> B (5/5)
+[   13.646] C2, B kilidini birakti
+[   13.646] C2, A kilidini birakti
+[   13.646] C4, B kilidini aldi
+[   13.646] P2, A kilidini aldi (221.1 ms bekledi)
+[   13.646] P2 uretti: 137 -> A (1/5)
+[   13.646] P2, A kilidini birakti
+[   13.646] C3, B kilidini bekliyor
+[   13.646] P1, A kilidini aldi (221.1 ms bekledi)
+[   13.646] P1 uretti: 318 -> A (2/5)
+[   13.646] P1, A kilidini birakti
+[   13.646] C10, A kilidini aldi
+[   13.646] C10 tuketti: 137 <- A (1/5)
+[   13.646] C10, A kilidini birakti
+[   13.646] C9, A kilidini aldi
+[   13.646] C9 tuketti: 318 <- A (0/5)
+[   13.646] C9, A kilidini birakti
+[   13.649] C5, B kilidini bekliyor
+[   13.649] C6, B kilidini bekliyor
+[   13.656] C4, A kilidini aldi
+[   13.656] C4 tuketti: 77 <- B (4/5)
+[   13.656] C4 uretti: 155 -> A (1/5)
+[   13.656] C4, A kilidini birakti
+[   13.656] C4, B kilidini birakti
+[   13.656] C10, A kilidini aldi
+[   13.656] C10 tuketti: 155 <- A (0/5)
+[   13.656] C10, A kilidini birakti
+[   13.656] C3, B kilidini aldi (10.3 ms bekledi)
+[   13.667] C3, A kilidini aldi
+[   13.667] C3 tuketti: 87 <- B (3/5)
+[   13.667] C3 uretti: 175 -> A (1/5)
+[   13.667] C3, A kilidini birakti
+[   13.667] C3, B kilidini birakti
+[   13.667] C2, A kilidini aldi
+[   13.667] C7, B kilidini aldi (131.1 ms bekledi)
+[   13.677] C2, B kilidini bekliyor
+[   13.677] C7, A kilidini bekliyor
+[   13.710] *** KILITLENME #135 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   13.727] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   13.727] C7, B kilidini birakti
+[   13.727] C5, B kilidini aldi (78.4 ms bekledi)
+[   13.727] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   13.727] C8, B kilidini bekliyor
+[   13.737] C5, A kilidini bekliyor
+[   13.746] P2, A kilidini bekliyor
+[   13.810] *** KILITLENME #136 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   13.838] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   13.838] C5, B kilidini birakti
+[   13.838] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   13.838] C6, B kilidini aldi (189.0 ms bekledi)
+[   13.838] P1, A kilidini bekliyor
+[   13.848] C6, A kilidini bekliyor
+[   13.910] *** KILITLENME #137 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   13.948] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   13.948] C6, B kilidini birakti
+[   13.948] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   13.948] C2, B kilidini aldi (271.4 ms bekledi)
+[   13.948] C2 tuketti: 175 <- A (0/5)
+[   13.948] C2 uretti: 351 -> B (4/5)
+[   13.948] C2, B kilidini birakti
+[   13.948] C2, A kilidini birakti
+[   13.948] C4, B kilidini aldi
+[   13.948] P1, A kilidini aldi (110.5 ms bekledi)
+[   13.948] P1 uretti: 111 -> A (1/5)
+[   13.948] P1, A kilidini birakti
+[   13.948] C3, B kilidini bekliyor
+[   13.948] P2, A kilidini aldi (202.0 ms bekledi)
+[   13.948] P2 uretti: 331 -> A (2/5)
+[   13.948] P2, A kilidini birakti
+[   13.948] C9, A kilidini aldi
+[   13.948] C9 tuketti: 111 <- A (1/5)
+[   13.948] C9, A kilidini birakti
+[   13.948] C7, B kilidini bekliyor
+[   13.948] C10, A kilidini aldi
+[   13.948] C10 tuketti: 331 <- A (0/5)
+[   13.948] C10, A kilidini birakti
+[   13.958] C4, A kilidini aldi
+[   13.958] C4 tuketti: 195 <- B (3/5)
+[   13.958] C4 uretti: 391 -> A (1/5)
+[   13.958] C4, A kilidini birakti
+[   13.958] C4, B kilidini birakti
+[   13.958] C10, A kilidini aldi
+[   13.958] C10 tuketti: 391 <- A (0/5)
+[   13.958] C10, A kilidini birakti
+[   13.958] C8, B kilidini aldi (231.3 ms bekledi)
+[   13.969] C8, A kilidini aldi
+[   13.969] C8 tuketti: 995 <- B (2/5)
+[   13.969] C8 uretti: 991 -> A (1/5)
+[   13.969] C8, A kilidini birakti
+[   13.969] C8, B kilidini birakti
+[   13.969] C3, B kilidini aldi (20.4 ms bekledi)
+[   13.969] C2, A kilidini aldi
+[   13.979] C3, A kilidini bekliyor
+[   13.979] C2, B kilidini bekliyor
+[   14.010] *** KILITLENME #138 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   14.029] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   14.029] C3, B kilidini birakti
+[   14.029] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   14.029] C7, B kilidini aldi (80.7 ms bekledi)
+[   14.029] C5, B kilidini bekliyor
+[   14.039] C7, A kilidini bekliyor
+[   14.048] P1, A kilidini bekliyor
+[   14.048] P2, A kilidini bekliyor
+[   14.110] *** KILITLENME #139 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   14.139] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   14.139] C7, B kilidini birakti
+[   14.139] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   14.140] C2, B kilidini aldi (160.6 ms bekledi)
+[   14.140] C2 tuketti: 991 <- A (0/5)
+[   14.140] C2 uretti: 983 -> B (3/5)
+[   14.140] C2, B kilidini birakti
+[   14.140] C2, A kilidini birakti
+[   14.140] C4, B kilidini aldi
+[   14.140] C6, B kilidini bekliyor
+[   14.140] P1, A kilidini aldi (91.2 ms bekledi)
+[   14.140] P1 uretti: 508 -> A (1/5)
+[   14.140] P1, A kilidini birakti
+[   14.140] P2, A kilidini aldi (91.2 ms bekledi)
+[   14.140] P2 uretti: 37 -> A (2/5)
+[   14.140] P2, A kilidini birakti
+[   14.140] C9, A kilidini aldi
+[   14.140] C9 tuketti: 508 <- A (1/5)
+[   14.140] C9, A kilidini birakti
+[   14.140] C10, A kilidini aldi
+[   14.140] C10 tuketti: 37 <- A (0/5)
+[   14.140] C10, A kilidini birakti
+[   14.150] C4, A kilidini aldi
+[   14.150] C4 tuketti: 417 <- B (2/5)
+[   14.150] C4 uretti: 835 -> A (1/5)
+[   14.150] C4, A kilidini birakti
+[   14.150] C4, B kilidini birakti
+[   14.150] C1, A kilidini aldi
+[   14.150] C6, B kilidini aldi (10.2 ms bekledi)
+[   14.160] C1, B kilidini bekliyor
+[   14.160] C6, A kilidini bekliyor
+[   14.211] *** KILITLENME #140 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   14.240] P2, A kilidini bekliyor
+[   14.240] P1, A kilidini bekliyor
+[   14.260] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   14.260] C1, A kilidini birakti
+[   14.260] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   14.260] P2, A kilidini aldi (20.5 ms bekledi)
+[   14.260] P2 uretti: 853 -> A (2/5)
+[   14.260] P2, A kilidini birakti
+[   14.260] C2, A kilidini aldi
+[   14.260] C10, A kilidini bekliyor
+[   14.270] C2, B kilidini bekliyor
+[   14.311] *** KILITLENME #141 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   14.321] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   14.321] C2, A kilidini birakti
+[   14.321] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   14.321] P1, A kilidini aldi (80.8 ms bekledi)
+[   14.321] P1 uretti: 301 -> A (3/5)
+[   14.321] P1, A kilidini birakti
+[   14.321] C9, A kilidini aldi
+[   14.321] C9 tuketti: 835 <- A (2/5)
+[   14.321] C9, A kilidini birakti
+[   14.321] C1, A kilidini aldi
+[   14.331] C1, B kilidini bekliyor
+[   14.360] P2, A kilidini bekliyor
+[   14.411] *** KILITLENME #142 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   14.431] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   14.431] C1, A kilidini birakti
+[   14.431] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   14.431] C2, A kilidini aldi
+[   14.441] C2, B kilidini bekliyor
+[   14.511] *** KILITLENME #143 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   14.541] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   14.542] C2, A kilidini birakti
+[   14.542] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   14.542] C1, A kilidini aldi
+[   14.552] C1, B kilidini bekliyor
+[   14.611] *** KILITLENME #144 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   14.611] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   14.611] C6, B kilidini birakti
+[   14.611] C5, B kilidini aldi (582.3 ms bekledi)
+[   14.611] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   14.611] P1, A kilidini bekliyor
+[   14.622] C5, A kilidini bekliyor
+[   14.711] *** KILITLENME #145 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   14.722] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   14.722] C5, B kilidini birakti
+[   14.722] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   14.722] C3, B kilidini aldi
+[   14.732] C3, A kilidini bekliyor
+[   14.812] *** KILITLENME #146 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   14.832] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   14.832] C3, B kilidini birakti
+[   14.832] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   14.833] C1, B kilidini aldi (280.9 ms bekledi)
+[   14.833] C1 tuketti: 853 <- A (1/5)
+[   14.833] C1 uretti: 707 -> B (3/5)
+[   14.833] C1, B kilidini birakti
+[   14.833] C1, A kilidini birakti
+[   14.833] C4, B kilidini aldi
+[   14.833] P2, A kilidini aldi (472.1 ms bekledi)
+[   14.833] P2 uretti: 965 -> A (2/5)
+[   14.833] P2, A kilidini birakti
+[   14.833] P1, A kilidini aldi (221.2 ms bekledi)
+[   14.833] C2, A kilidini bekliyor
+[   14.833] C7, B kilidini bekliyor
+[   14.833] P1 uretti: 768 -> A (3/5)
+[   14.833] P1, A kilidini birakti
+[   14.833] C10, A kilidini aldi (572.4 ms bekledi)
+[   14.833] C10 tuketti: 301 <- A (2/5)
+[   14.833] C10, A kilidini birakti
+[   14.833] C9, A kilidini aldi
+[   14.833] C9 tuketti: 965 <- A (1/5)
+[   14.833] C9, A kilidini birakti
+[   14.833] C2, A kilidini aldi (0.1 ms bekledi)
+[   14.833] C5, B kilidini bekliyor
+[   14.843] C4, A kilidini bekliyor
+[   14.843] C2, B kilidini bekliyor
+[   14.912] *** KILITLENME #147 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   14.933] P2, A kilidini bekliyor
+[   14.943] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   14.943] C4, B kilidini birakti
+[   14.943] C2, B kilidini aldi (100.3 ms bekledi)
+[   14.943] C2 tuketti: 768 <- A (0/5)
+[   14.943] C2 uretti: 537 -> B (4/5)
+[   14.943] C2, B kilidini birakti
+[   14.943] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   14.943] C2, A kilidini birakti
+[   14.943] P2, A kilidini aldi (10.4 ms bekledi)
+[   14.943] P2 uretti: 317 -> A (1/5)
+[   14.943] P2, A kilidini birakti
+[   14.943] C7, B kilidini aldi (110.6 ms bekledi)
+[   14.943] C3, B kilidini bekliyor
+[   14.943] C1, A kilidini aldi
+[   14.943] C8, B kilidini bekliyor
+[   14.953] C1, B kilidini bekliyor
+[   14.953] C7, A kilidini bekliyor
+[   15.012] *** KILITLENME #148 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   15.054] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   15.054] C7, B kilidini birakti
+[   15.054] C5, B kilidini aldi (220.8 ms bekledi)
+[   15.054] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   15.054] C6, B kilidini bekliyor
+[   15.064] C5, A kilidini bekliyor
+[   15.112] *** KILITLENME #149 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   15.114] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   15.114] C5, B kilidini birakti
+[   15.114] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   15.114] C8, B kilidini aldi (170.7 ms bekledi)
+[   15.114] P2, A kilidini bekliyor
+[   15.124] C8, A kilidini bekliyor
+[   15.153] Durum:  A: ?/5  B: ?/5  (kilitlenme: 149)
+[   15.253] *** KILITLENME #150 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   15.274] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   15.274] C8, B kilidini birakti
+[   15.274] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   15.274] C3, B kilidini aldi (331.3 ms bekledi)
+[   15.274] C4, B kilidini bekliyor
+[   15.285] C3, A kilidini bekliyor
+[   15.353] *** KILITLENME #151 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   15.385] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   15.385] C3, B kilidini birakti
+[   15.385] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   15.385] C1, B kilidini aldi (431.7 ms bekledi)
+[   15.385] C1 tuketti: 317 <- A (0/5)
+[   15.385] C1 uretti: 635 -> B (5/5)
+[   15.385] C1, B kilidini birakti
+[   15.385] C8, B kilidini bekliyor
+[   15.385] C6, B kilidini aldi (331.4 ms bekledi)
+[   15.385] C1, A kilidini birakti
+[   15.385] P2, A kilidini aldi (271.2 ms bekledi)
+[   15.385] P2 uretti: 465 -> A (1/5)
+[   15.385] P2, A kilidini birakti
+[   15.385] C10, A kilidini aldi
+[   15.385] C10 tuketti: 465 <- A (0/5)
+[   15.385] C10, A kilidini birakti
+[   15.385] C5, B kilidini bekliyor
+[   15.385] C7, B kilidini bekliyor
+[   15.395] C6, A kilidini aldi
+[   15.395] C6 tuketti: 351 <- B (4/5)
+[   15.395] C6 uretti: 703 -> A (1/5)
+[   15.395] C6, A kilidini birakti
+[   15.395] C6, B kilidini birakti
+[   15.395] C4, B kilidini aldi (120.6 ms bekledi)
+[   15.395] C9, A kilidini aldi
+[   15.395] C9 tuketti: 703 <- A (0/5)
+[   15.395] C9, A kilidini birakti
+[   15.395] P1, A kilidini aldi
+[   15.395] P1 uretti: 862 -> A (1/5)
+[   15.395] P1, A kilidini birakti
+[   15.395] C2, A kilidini aldi
+[   15.405] C4, A kilidini bekliyor
+[   15.405] C2, B kilidini bekliyor
+[   15.453] *** KILITLENME #152 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   15.455] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   15.455] C4, B kilidini birakti
+[   15.455] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   15.455] C2, B kilidini aldi (50.1 ms bekledi)
+[   15.455] C2 tuketti: 862 <- A (0/5)
+[   15.455] C2 uretti: 725 -> B (5/5)
+[   15.455] C2, B kilidini birakti
+[   15.456] C3, B kilidini aldi
+[   15.456] C2, A kilidini birakti
+[   15.456] C6, B kilidini bekliyor
+[   15.466] C3, A kilidini aldi
+[   15.466] C3 tuketti: 983 <- B (4/5)
+[   15.466] C3 uretti: 967 -> A (1/5)
+[   15.466] C3, A kilidini birakti
+[   15.466] C3, B kilidini birakti
+[   15.466] C5, B kilidini aldi (80.5 ms bekledi)
+[   15.466] C1, A kilidini aldi
+[   15.476] C5, A kilidini bekliyor
+[   15.476] C1, B kilidini bekliyor
+[   15.553] *** KILITLENME #153 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   15.576] C1, B kilidini almaktan vazgecti (kurban secildi)
+[   15.576] C1, A kilidini birakti
+[   15.576] C5, A kilidini aldi (100.3 ms bekledi)
+[   15.576] C5 tuketti: 707 <- B (3/5)
+[   15.576] C5 uretti: 415 -> A (2/5)
+[   15.576] C5, A kilidini birakti
+[   15.576] C5, B kilidini birakti
+[   15.576] C1 geri adim atti, tekrar deneyecek (A -> B)
+[   15.576] C9, A kilidini aldi
+[   15.576] C9 tuketti: 967 <- A (1/5)
+[   15.576] C9, A kilidini birakti
+[   15.576] P2, A kilidini aldi
+[   15.576] C10, A kilidini bekliyor
+[   15.576] C8, B kilidini aldi (191.2 ms bekledi)
+[   15.576] P2 uretti: 220 -> A (2/5)
+[   15.576] P2, A kilidini birakti
+[   15.576] C10, A kilidini aldi (0.1 ms bekledi)
+[   15.576] C10 tuketti: 415 <- A (1/5)
+[   15.576] C10, A kilidini birakti
+[   15.576] P1, A kilidini aldi
+[   15.576] P1 uretti: 867 -> A (2/5)
+[   15.576] P1, A kilidini birakti
+[   15.576] C2, A kilidini aldi
+[   15.582] C1, A kilidini bekliyor
+[   15.586] C8, A kilidini bekliyor
+[   15.586] C2, B kilidini bekliyor
+[   15.653] *** KILITLENME #154 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   15.687] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   15.687] C2, A kilidini birakti
+[   15.687] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   15.687] C1, A kilidini aldi (104.4 ms bekledi)
+[   15.687] C9, A kilidini bekliyor
+[   15.697] C1, B kilidini bekliyor
+[   15.754] *** KILITLENME #155 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   15.787] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   15.787] C8, B kilidini birakti
+[   15.787] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   15.787] C3, B kilidini aldi
+[   15.797] C3, A kilidini bekliyor
+[   15.854] *** KILITLENME #156 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   15.897] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   15.897] C3, B kilidini birakti
+[   15.897] C6, B kilidini aldi (441.8 ms bekledi)
+[   15.897] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   15.897] P2, A kilidini bekliyor
+[   15.908] C6, A kilidini bekliyor
+[   15.954] *** KILITLENME #157 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   15.958] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   15.958] C6, B kilidini birakti
+[   15.958] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   15.958] C5, B kilidini aldi
+[   15.968] C5, A kilidini bekliyor
+[   16.054] *** KILITLENME #158 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   16.068] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   16.069] C5, B kilidini birakti
+[   16.069] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   16.069] C7, B kilidini aldi (683.5 ms bekledi)
+[   16.069] C8, B kilidini bekliyor
+[   16.079] C7, A kilidini bekliyor
+[   16.155] *** KILITLENME #159 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   16.179] C7, A kilidini almaktan vazgecti (kurban secildi)
+[   16.179] C7, B kilidini birakti
+[   16.179] C7 geri adim atti, tekrar deneyecek (B -> A)
+[   16.179] C4, B kilidini aldi
+[   16.189] C4, A kilidini bekliyor
+[   16.255] *** KILITLENME #160 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   16.290] C4, A kilidini almaktan vazgecti (kurban secildi)
+[   16.290] C4, B kilidini birakti
+[   16.290] C4 geri adim atti, tekrar deneyecek (B -> A)
+[   16.290] C1, B kilidini aldi (592.8 ms bekledi)
+[   16.290] C1 tuketti: 220 <- A (1/5)
+[   16.290] C1 uretti: 441 -> B (4/5)
+[   16.290] C1, B kilidini birakti
+[   16.290] C1, A kilidini birakti
+[   16.290] C7, B kilidini aldi
+[   16.290] C6, B kilidini bekliyor
+[   16.290] P2, A kilidini aldi (392.3 ms bekledi)
+[   16.290] P2 uretti: 723 -> A (2/5)
+[   16.290] P2, A kilidini birakti
+[   16.290] C2, A kilidini aldi
+[   16.300] C7, A kilidini bekliyor
+[   16.300] C2, B kilidini bekliyor
+[   16.355] *** KILITLENME #161 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   16.401] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   16.401] C2, A kilidini birakti
+[   16.401] C2 geri adim atti, tekrar deneyecek (A -> B)
+[   16.401] C9, A kilidini aldi (713.9 ms bekledi)
+[   16.401] C9 tuketti: 867 <- A (1/5)
+[   16.401] C9, A kilidini birakti
+[   16.401] C10, A kilidini aldi
+[   16.401] C10 tuketti: 723 <- A (0/5)
+[   16.401] C10, A kilidini birakti
+[   16.401] P1, A kilidini aldi
+[   16.401] P1 uretti: 810 -> A (1/5)
+[   16.401] P1, A kilidini birakti
+[   16.401] C3, B kilidini bekliyor
+[   16.401] C7, A kilidini aldi (100.8 ms bekledi)
+[   16.401] C7 tuketti: 537 <- B (3/5)
+[   16.401] C7 uretti: 75 -> A (2/5)
+[   16.401] C7, A kilidini birakti
+[   16.401] C7, B kilidini birakti
+[   16.401] C1, A kilidini aldi
+[   16.401] C8, B kilidini aldi (332.0 ms bekledi)
+[   16.411] C9, A kilidini bekliyor
+[   16.411] C1, B kilidini bekliyor
+[   16.411] C8, A kilidini bekliyor
+[   16.455] *** KILITLENME #162 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   16.461] C8, A kilidini almaktan vazgecti (kurban secildi)
+[   16.461] C8, B kilidini birakti
+[   16.461] C5, B kilidini aldi
+[   16.461] C8 geri adim atti, tekrar deneyecek (B -> A)
+[   16.471] C5, A kilidini bekliyor
+[   16.555] *** KILITLENME #163 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   16.571] C5, A kilidini almaktan vazgecti (kurban secildi)
+[   16.572] C5, B kilidini birakti
+[   16.572] C5 geri adim atti, tekrar deneyecek (B -> A)
+[   16.572] C6, B kilidini aldi (281.9 ms bekledi)
+[   16.572] C7, B kilidini bekliyor
+[   16.582] C6, A kilidini bekliyor
+[   16.656] *** KILITLENME #164 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   16.682] C6, A kilidini almaktan vazgecti (kurban secildi)
+[   16.682] C6, B kilidini birakti
+[   16.682] C6 geri adim atti, tekrar deneyecek (B -> A)
+[   16.682] C3, B kilidini aldi (281.5 ms bekledi)
+[   16.682] P2, A kilidini bekliyor
+[   16.692] C3, A kilidini bekliyor
+[   16.756] *** KILITLENME #165 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   16.793] C3, A kilidini almaktan vazgecti (kurban secildi)
+[   16.793] C3, B kilidini birakti
+[   16.793] C3 geri adim atti, tekrar deneyecek (B -> A)
+[   16.793] C1, B kilidini aldi (381.8 ms bekledi)
+[   16.793] C1 tuketti: 810 <- A (1/5)
+[   16.793] C1 uretti: 621 -> B (4/5)
+[   16.793] C1, B kilidini birakti
+[   16.793] C8, B kilidini aldi
+[   16.793] C1, A kilidini birakti
+[   16.793] C9, A kilidini aldi (381.9 ms bekledi)
+[   16.793] C9 tuketti: 75 <- A (0/5)
+[   16.793] C9, A kilidini birakti
+[   16.793] C4, B kilidini bekliyor
+[   16.793] P2, A kilidini aldi (110.5 ms bekledi)
+[   16.793] P2 uretti: 853 -> A (1/5)
+[   16.793] P2, A kilidini birakti
+[   16.793] P1, A kilidini aldi
+[   16.793] P1 uretti: 288 -> A (2/5)
+[   16.793] P1, A kilidini birakti
+[   16.793] C2, A kilidini aldi
+[   16.793] C10, A kilidini bekliyor
+[   16.803] C8, A kilidini bekliyor
+[   16.803] C2, B kilidini bekliyor
+[   16.856] *** KILITLENME #166 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   16.903] C2, B kilidini almaktan vazgecti (kurban secildi)
+[   16.903] C2, A kilidini birakti
+[   16.904] C10, A kilidini aldi (111.1 ms bekledi)
+[   16.904] C10 tuketti: 853 <- A (1/5)
+[   16.904] C10, A kilidini birakti

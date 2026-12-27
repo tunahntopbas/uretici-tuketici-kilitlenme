@@ -1,0 +1,3000 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 6
+P1    uretici           -> A       her 10 ms
+P2    uretici           -> A       her 10 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney1.log
+[    0.010] P1, A kilidini aldi
+[    0.010] P1 uretti: 606 -> A (1/6)
+[    0.010] P1, A kilidini birakti
+[    0.010] C1, A kilidini aldi
+[    0.010] C1 tuketti: 606 <- A (0/6)
+[    0.010] C1, A kilidini birakti
+[    0.010] P2, A kilidini aldi
+[    0.010] P2 uretti: 31 -> A (1/6)
+[    0.010] P2, A kilidini birakti
+[    0.010] C2, A kilidini aldi
+[    0.010] C2 tuketti: 31 <- A (0/6)
+[    0.010] C2, A kilidini birakti
+[    0.020] P1, A kilidini aldi
+[    0.020] P1 uretti: 342 -> A (1/6)
+[    0.020] P1, A kilidini birakti
+[    0.020] C1, A kilidini aldi
+[    0.020] C1 tuketti: 342 <- A (0/6)
+[    0.020] P2, A kilidini bekliyor
+[    0.020] C1, A kilidini birakti
+[    0.021] P2, A kilidini aldi (0.0 ms bekledi)
+[    0.021] P2 uretti: 539 -> A (1/6)
+[    0.021] P2, A kilidini birakti
+[    0.021] C2, A kilidini aldi
+[    0.021] C2 tuketti: 539 <- A (0/6)
+[    0.021] C2, A kilidini birakti
+[    0.031] P1, A kilidini aldi
+[    0.031] P1 uretti: 931 -> A (1/6)
+[    0.031] P1, A kilidini birakti
+[    0.031] C1, A kilidini aldi
+[    0.031] C1 tuketti: 931 <- A (0/6)
+[    0.031] C1, A kilidini birakti
+[    0.031] P2, A kilidini aldi
+[    0.031] P2 uretti: 307 -> A (1/6)
+[    0.031] P2, A kilidini birakti
+[    0.031] C2, A kilidini aldi
+[    0.031] C2 tuketti: 307 <- A (0/6)
+[    0.031] C2, A kilidini birakti
+[    0.041] P1, A kilidini aldi
+[    0.041] P1 uretti: 272 -> A (1/6)
+[    0.041] P1, A kilidini birakti
+[    0.041] P2, A kilidini aldi
+[    0.041] P2 uretti: 400 -> A (2/6)
+[    0.041] P2, A kilidini birakti
+[    0.041] C1, A kilidini aldi
+[    0.041] C1 tuketti: 272 <- A (1/6)
+[    0.041] C1, A kilidini birakti
+[    0.041] C2, A kilidini aldi
+[    0.041] C2 tuketti: 400 <- A (0/6)
+[    0.041] C2, A kilidini birakti
+[    0.051] P2, A kilidini aldi
+[    0.051] P1, A kilidini bekliyor
+[    0.051] P2 uretti: 617 -> A (1/6)
+[    0.051] P2, A kilidini birakti
+[    0.051] P1, A kilidini aldi (0.0 ms bekledi)
+[    0.051] P1 uretti: 102 -> A (2/6)
+[    0.051] P1, A kilidini birakti
+[    0.051] C1, A kilidini aldi
+[    0.051] C1 tuketti: 617 <- A (1/6)
+[    0.051] C1, A kilidini birakti
+[    0.051] C2, A kilidini aldi
+[    0.051] C2 tuketti: 102 <- A (0/6)
+[    0.051] C2, A kilidini birakti
+[    0.061] P2, A kilidini aldi
+[    0.061] P2 uretti: 802 -> A (1/6)
+[    0.061] P2, A kilidini birakti
+[    0.061] P1, A kilidini aldi
+[    0.061] P1 uretti: 475 -> A (2/6)
+[    0.061] P1, A kilidini birakti
+[    0.061] C1, A kilidini aldi
+[    0.061] C1 tuketti: 802 <- A (1/6)
+[    0.061] C1, A kilidini birakti
+[    0.061] C2, A kilidini aldi
+[    0.061] C2 tuketti: 475 <- A (0/6)
+[    0.061] C2, A kilidini birakti
+[    0.071] P2, A kilidini aldi
+[    0.071] P2 uretti: 238 -> A (1/6)
+[    0.071] P2, A kilidini birakti
+[    0.071] C1, A kilidini aldi
+[    0.071] C1 tuketti: 238 <- A (0/6)
+[    0.071] C1, A kilidini birakti
+[    0.071] P1, A kilidini aldi
+[    0.071] P1 uretti: 36 -> A (1/6)
+[    0.071] P1, A kilidini birakti
+[    0.071] C2, A kilidini aldi
+[    0.071] C2 tuketti: 36 <- A (0/6)
+[    0.071] C2, A kilidini birakti
+[    0.081] P1, A kilidini aldi
+[    0.081] P1 uretti: 560 -> A (1/6)
+[    0.081] P1, A kilidini birakti
+[    0.081] P2, A kilidini bekliyor
+[    0.081] P2, A kilidini aldi (0.0 ms bekledi)
+[    0.081] P2 uretti: 220 -> A (2/6)
+[    0.081] P2, A kilidini birakti
+[    0.081] C1, A kilidini aldi
+[    0.081] C1 tuketti: 560 <- A (1/6)
+[    0.081] C1, A kilidini birakti
+[    0.082] C2, A kilidini aldi
+[    0.082] C2 tuketti: 220 <- A (0/6)
+[    0.082] C2, A kilidini birakti
+[    0.092] P2, A kilidini aldi
+[    0.092] P2 uretti: 11 -> A (1/6)
+[    0.092] P2, A kilidini birakti
+[    0.092] P1, A kilidini bekliyor
+[    0.092] P1, A kilidini aldi (0.0 ms bekledi)
+[    0.092] P1 uretti: 228 -> A (2/6)
+[    0.092] P1, A kilidini birakti
+[    0.092] C1, A kilidini aldi
+[    0.092] C1 tuketti: 11 <- A (1/6)
+[    0.092] C1, A kilidini birakti
+[    0.092] C2, A kilidini aldi
+[    0.092] C2 tuketti: 228 <- A (0/6)
+[    0.092] C2, A kilidini birakti
+[    0.102] P2, A kilidini aldi
+[    0.102] P2 uretti: 165 -> A (1/6)
+[    0.102] P2, A kilidini birakti
+[    0.102] P1, A kilidini bekliyor
+[    0.102] P1, A kilidini aldi (0.0 ms bekledi)
+[    0.102] P1 uretti: 98 -> A (2/6)
+[    0.102] P1, A kilidini birakti
+[    0.102] C1, A kilidini aldi
+[    0.102] C1 tuketti: 165 <- A (1/6)
+[    0.102] C1, A kilidini birakti
+[    0.102] C2, A kilidini aldi
+[    0.102] C2 tuketti: 98 <- A (0/6)
+[    0.102] C2, A kilidini birakti
+[    0.112] P2, A kilidini aldi
+[    0.112] P2 uretti: 1 -> A (1/6)
+[    0.112] P2, A kilidini birakti
+[    0.112] C2, A kilidini aldi
+[    0.112] C2 tuketti: 1 <- A (0/6)
+[    0.112] C2, A kilidini birakti
+[    0.112] P1, A kilidini aldi
+[    0.112] P1 uretti: 529 -> A (1/6)
+[    0.112] P1, A kilidini birakti
+[    0.112] C1, A kilidini aldi
+[    0.112] C1 tuketti: 529 <- A (0/6)
+[    0.112] C1, A kilidini birakti
+[    0.122] P2, A kilidini aldi
+[    0.122] P2 uretti: 682 -> A (1/6)
+[    0.122] P2, A kilidini birakti
+[    0.122] C1, A kilidini aldi
+[    0.122] C1 tuketti: 682 <- A (0/6)
+[    0.122] C1, A kilidini birakti
+[    0.122] P1, A kilidini aldi
+[    0.122] P1 uretti: 138 -> A (1/6)
+[    0.122] P1, A kilidini birakti
+[    0.122] C2, A kilidini aldi
+[    0.122] C2 tuketti: 138 <- A (0/6)
+[    0.122] C2, A kilidini birakti
+[    0.132] P2, A kilidini aldi
+[    0.132] P2 uretti: 942 -> A (1/6)
+[    0.132] P2, A kilidini birakti
+[    0.132] C1, A kilidini aldi
+[    0.132] C1 tuketti: 942 <- A (0/6)
+[    0.132] C1, A kilidini birakti
+[    0.132] P1, A kilidini aldi
+[    0.132] P1 uretti: 523 -> A (1/6)
+[    0.132] P1, A kilidini birakti
+[    0.132] C2, A kilidini aldi
+[    0.132] C2 tuketti: 523 <- A (0/6)
+[    0.132] C2, A kilidini birakti
+[    0.142] P2, A kilidini aldi
+[    0.142] P2 uretti: 556 -> A (1/6)
+[    0.142] P2, A kilidini birakti
+[    0.142] C1, A kilidini aldi
+[    0.142] C1 tuketti: 556 <- A (0/6)
+[    0.142] C1, A kilidini birakti
+[    0.142] P1, A kilidini aldi
+[    0.142] P1 uretti: 915 -> A (1/6)
+[    0.142] P1, A kilidini birakti
+[    0.142] C2, A kilidini aldi
+[    0.142] C2 tuketti: 915 <- A (0/6)
+[    0.142] C2, A kilidini birakti
+[    0.152] P2, A kilidini aldi
+[    0.152] P2 uretti: 519 -> A (1/6)
+[    0.152] P2, A kilidini birakti
+[    0.152] C1, A kilidini aldi
+[    0.152] C1 tuketti: 519 <- A (0/6)
+[    0.152] C1, A kilidini birakti
+[    0.152] P1, A kilidini aldi
+[    0.152] P1 uretti: 84 -> A (1/6)
+[    0.152] P1, A kilidini birakti
+[    0.152] C2, A kilidini aldi
+[    0.152] C2 tuketti: 84 <- A (0/6)
+[    0.152] C2, A kilidini birakti
+[    0.162] P2, A kilidini aldi
+[    0.162] P2 uretti: 11 -> A (1/6)
+[    0.162] P2, A kilidini birakti
+[    0.162] C1, A kilidini aldi
+[    0.162] C1 tuketti: 11 <- A (0/6)
+[    0.162] C1, A kilidini birakti
+[    0.162] P1, A kilidini aldi
+[    0.162] P1 uretti: 198 -> A (1/6)
+[    0.162] P1, A kilidini birakti
+[    0.163] C2, A kilidini aldi
+[    0.163] C2 tuketti: 198 <- A (0/6)
+[    0.163] C2, A kilidini birakti
+[    0.172] P2, A kilidini aldi
+[    0.172] P2 uretti: 346 -> A (1/6)
+[    0.172] P2, A kilidini birakti
+[    0.172] C1, A kilidini aldi
+[    0.172] C1 tuketti: 346 <- A (0/6)
+[    0.172] C1, A kilidini birakti
+[    0.173] P1, A kilidini aldi
+[    0.173] P1 uretti: 257 -> A (1/6)
+[    0.173] P1, A kilidini birakti
+[    0.173] C2, A kilidini aldi
+[    0.173] C2 tuketti: 257 <- A (0/6)
+[    0.173] C2, A kilidini birakti
+[    0.183] P2, A kilidini aldi
+[    0.183] P2 uretti: 486 -> A (1/6)
+[    0.183] P2, A kilidini birakti
+[    0.183] C1, A kilidini aldi
+[    0.183] C1 tuketti: 486 <- A (0/6)
+[    0.183] C1, A kilidini birakti
+[    0.183] P1, A kilidini aldi
+[    0.183] P1 uretti: 222 -> A (1/6)
+[    0.183] P1, A kilidini birakti
+[    0.183] C2, A kilidini aldi
+[    0.183] C2 tuketti: 222 <- A (0/6)
+[    0.183] C2, A kilidini birakti
+[    0.193] P2, A kilidini aldi
+[    0.193] P2 uretti: 350 -> A (1/6)
+[    0.193] P2, A kilidini birakti
+[    0.193] C1, A kilidini aldi
+[    0.193] C1 tuketti: 350 <- A (0/6)
+[    0.193] C1, A kilidini birakti
+[    0.193] P1, A kilidini aldi
+[    0.193] P1 uretti: 109 -> A (1/6)
+[    0.193] P1, A kilidini birakti
+[    0.193] C2, A kilidini aldi
+[    0.193] C2 tuketti: 109 <- A (0/6)
+[    0.193] C2, A kilidini birakti
+[    0.203] P2, A kilidini aldi
+[    0.203] P2 uretti: 553 -> A (1/6)
+[    0.203] P2, A kilidini birakti
+[    0.203] C1, A kilidini aldi
+[    0.203] C1 tuketti: 553 <- A (0/6)
+[    0.203] C1, A kilidini birakti
+[    0.203] P1, A kilidini aldi
+[    0.203] P1 uretti: 722 -> A (1/6)
+[    0.203] P1, A kilidini birakti
+[    0.203] C2, A kilidini aldi
+[    0.203] C2 tuketti: 722 <- A (0/6)
+[    0.203] C2, A kilidini birakti
+[    0.213] P2, A kilidini aldi
+[    0.213] P2 uretti: 530 -> A (1/6)
+[    0.213] P2, A kilidini birakti
+[    0.213] C1, A kilidini aldi
+[    0.213] C1 tuketti: 530 <- A (0/6)
+[    0.213] C1, A kilidini birakti
+[    0.213] P1, A kilidini aldi
+[    0.213] P1 uretti: 378 -> A (1/6)
+[    0.213] P1, A kilidini birakti
+[    0.213] C2, A kilidini aldi
+[    0.213] C2 tuketti: 378 <- A (0/6)
+[    0.213] C2, A kilidini birakti
+[    0.223] P2, A kilidini aldi
+[    0.223] P2 uretti: 219 -> A (1/6)
+[    0.223] P2, A kilidini birakti
+[    0.223] C1, A kilidini aldi
+[    0.223] C1 tuketti: 219 <- A (0/6)
+[    0.223] C1, A kilidini birakti
+[    0.223] P1, A kilidini aldi
+[    0.223] P1 uretti: 444 -> A (1/6)
+[    0.223] P1, A kilidini birakti
+[    0.223] C2, A kilidini aldi
+[    0.223] C2 tuketti: 444 <- A (0/6)
+[    0.223] C2, A kilidini birakti
+[    0.233] P2, A kilidini aldi
+[    0.233] P2 uretti: 911 -> A (1/6)
+[    0.233] P2, A kilidini birakti
+[    0.233] C1, A kilidini aldi
+[    0.233] C1 tuketti: 911 <- A (0/6)
+[    0.233] C1, A kilidini birakti
+[    0.233] P1, A kilidini aldi
+[    0.233] P1 uretti: 948 -> A (1/6)
+[    0.233] P1, A kilidini birakti
+[    0.233] C2, A kilidini aldi
+[    0.233] C2 tuketti: 948 <- A (0/6)
+[    0.233] C2, A kilidini birakti
+[    0.243] P2, A kilidini aldi
+[    0.243] P2 uretti: 799 -> A (1/6)
+[    0.243] P2, A kilidini birakti
+[    0.243] C2, A kilidini aldi
+[    0.243] C2 tuketti: 799 <- A (0/6)
+[    0.243] C2, A kilidini birakti
+[    0.243] P1, A kilidini aldi
+[    0.243] P1 uretti: 500 -> A (1/6)
+[    0.243] P1, A kilidini birakti
+[    0.243] C1, A kilidini aldi
+[    0.243] C1 tuketti: 500 <- A (0/6)
+[    0.243] C1, A kilidini birakti
+[    0.253] P1, A kilidini aldi
+[    0.253] P1 uretti: 704 -> A (1/6)
+[    0.253] P1, A kilidini birakti
+[    0.253] C2, A kilidini aldi
+[    0.253] C2 tuketti: 704 <- A (0/6)
+[    0.253] C2, A kilidini birakti
+[    0.253] P2, A kilidini aldi
+[    0.253] P2 uretti: 449 -> A (1/6)
+[    0.253] P2, A kilidini birakti
+[    0.253] C1, A kilidini aldi
+[    0.253] C1 tuketti: 449 <- A (0/6)
+[    0.253] C1, A kilidini birakti
+[    0.264] P1, A kilidini aldi
+[    0.264] P1 uretti: 213 -> A (1/6)
+[    0.264] P1, A kilidini birakti
+[    0.264] C1, A kilidini aldi
+[    0.264] C1 tuketti: 213 <- A (0/6)
+[    0.264] C1, A kilidini birakti
+[    0.264] P2, A kilidini aldi
+[    0.264] P2 uretti: 914 -> A (1/6)
+[    0.264] P2, A kilidini birakti
+[    0.264] C2, A kilidini aldi
+[    0.264] C2 tuketti: 914 <- A (0/6)
+[    0.264] C2, A kilidini birakti
+[    0.274] P1, A kilidini aldi
+[    0.274] P1 uretti: 384 -> A (1/6)
+[    0.274] P1, A kilidini birakti
+[    0.274] C1, A kilidini aldi
+[    0.274] C1 tuketti: 384 <- A (0/6)
+[    0.274] C1, A kilidini birakti
+[    0.274] P2, A kilidini aldi
+[    0.274] P2 uretti: 311 -> A (1/6)
+[    0.274] P2, A kilidini birakti
+[    0.274] C2, A kilidini aldi
+[    0.274] C2 tuketti: 311 <- A (0/6)
+[    0.274] C2, A kilidini birakti
+[    0.284] P1, A kilidini aldi
+[    0.284] P1 uretti: 121 -> A (1/6)
+[    0.284] P1, A kilidini birakti
+[    0.284] P2, A kilidini aldi
+[    0.284] P2 uretti: 244 -> A (2/6)
+[    0.284] P2, A kilidini birakti
+[    0.284] C2, A kilidini aldi
+[    0.284] C2 tuketti: 121 <- A (1/6)
+[    0.284] C2, A kilidini birakti
+[    0.284] C1, A kilidini aldi
+[    0.284] C1 tuketti: 244 <- A (0/6)
+[    0.284] C1, A kilidini birakti
+[    0.294] P1, A kilidini aldi
+[    0.294] P1 uretti: 461 -> A (1/6)
+[    0.294] P1, A kilidini birakti
+[    0.294] P2, A kilidini aldi
+[    0.294] P2 uretti: 403 -> A (2/6)
+[    0.294] P2, A kilidini birakti
+[    0.294] C2, A kilidini aldi
+[    0.294] C2 tuketti: 461 <- A (1/6)
+[    0.294] C2, A kilidini birakti
+[    0.294] C1, A kilidini aldi
+[    0.294] C1 tuketti: 403 <- A (0/6)
+[    0.294] C1, A kilidini birakti
+[    0.304] P1, A kilidini aldi
+[    0.304] P1 uretti: 980 -> A (1/6)
+[    0.304] P1, A kilidini birakti
+[    0.304] C1, A kilidini aldi
+[    0.304] C1 tuketti: 980 <- A (0/6)
+[    0.304] C1, A kilidini birakti
+[    0.304] P2, A kilidini aldi
+[    0.304] P2 uretti: 475 -> A (1/6)
+[    0.304] P2, A kilidini birakti
+[    0.304] C2, A kilidini aldi
+[    0.304] C2 tuketti: 475 <- A (0/6)
+[    0.304] C2, A kilidini birakti
+[    0.314] P1, A kilidini aldi
+[    0.314] P1 uretti: 866 -> A (1/6)
+[    0.314] P1, A kilidini birakti
+[    0.314] C1, A kilidini aldi
+[    0.314] C1 tuketti: 866 <- A (0/6)
+[    0.314] C1, A kilidini birakti
+[    0.314] P2, A kilidini aldi
+[    0.314] P2 uretti: 491 -> A (1/6)
+[    0.314] P2, A kilidini birakti
+[    0.314] C2, A kilidini aldi
+[    0.314] C2 tuketti: 491 <- A (0/6)
+[    0.314] C2, A kilidini birakti
+[    0.324] P1, A kilidini aldi
+[    0.324] P1 uretti: 82 -> A (1/6)
+[    0.324] P1, A kilidini birakti
+[    0.324] P2, A kilidini aldi
+[    0.324] P2 uretti: 542 -> A (2/6)
+[    0.324] P2, A kilidini birakti
+[    0.324] C1, A kilidini aldi
+[    0.324] C1 tuketti: 82 <- A (1/6)
+[    0.324] C1, A kilidini birakti
+[    0.324] C2, A kilidini aldi
+[    0.324] C2 tuketti: 542 <- A (0/6)
+[    0.324] C2, A kilidini birakti
+[    0.334] P1, A kilidini aldi
+[    0.334] P1 uretti: 509 -> A (1/6)
+[    0.334] P1, A kilidini birakti
+[    0.334] P2, A kilidini aldi
+[    0.334] P2 uretti: 299 -> A (2/6)
+[    0.334] P2, A kilidini birakti
+[    0.334] C1, A kilidini aldi
+[    0.334] C1 tuketti: 509 <- A (1/6)
+[    0.334] C1, A kilidini birakti
+[    0.334] C2, A kilidini aldi
+[    0.334] C2 tuketti: 299 <- A (0/6)
+[    0.334] C2, A kilidini birakti
+[    0.344] P1, A kilidini aldi
+[    0.344] P1 uretti: 252 -> A (1/6)
+[    0.344] P1, A kilidini birakti
+[    0.344] P2, A kilidini aldi
+[    0.344] P2 uretti: 532 -> A (2/6)
+[    0.344] P2, A kilidini birakti
+[    0.344] C1, A kilidini aldi
+[    0.344] C1 tuketti: 252 <- A (1/6)
+[    0.344] C1, A kilidini birakti
+[    0.345] C2, A kilidini aldi
+[    0.345] C2 tuketti: 532 <- A (0/6)
+[    0.345] C2, A kilidini birakti
+[    0.355] P1, A kilidini aldi
+[    0.355] P1 uretti: 536 -> A (1/6)
+[    0.355] P1, A kilidini birakti
+[    0.355] P2, A kilidini aldi
+[    0.355] P2 uretti: 557 -> A (2/6)
+[    0.355] P2, A kilidini birakti
+[    0.355] C1, A kilidini aldi
+[    0.355] C1 tuketti: 536 <- A (1/6)
+[    0.355] C1, A kilidini birakti
+[    0.355] C2, A kilidini aldi
+[    0.355] C2 tuketti: 557 <- A (0/6)
+[    0.355] C2, A kilidini birakti
+[    0.365] P1, A kilidini aldi
+[    0.365] P1 uretti: 788 -> A (1/6)
+[    0.365] P1, A kilidini birakti
+[    0.365] C1, A kilidini aldi
+[    0.365] C1 tuketti: 788 <- A (0/6)
+[    0.365] C1, A kilidini birakti
+[    0.365] P2, A kilidini aldi
+[    0.365] P2 uretti: 975 -> A (1/6)
+[    0.365] P2, A kilidini birakti
+[    0.365] C2, A kilidini aldi
+[    0.365] C2 tuketti: 975 <- A (0/6)
+[    0.365] C2, A kilidini birakti
+[    0.375] P1, A kilidini aldi
+[    0.375] P1 uretti: 221 -> A (1/6)
+[    0.375] P1, A kilidini birakti
+[    0.375] P2, A kilidini aldi
+[    0.375] P2 uretti: 800 -> A (2/6)
+[    0.375] P2, A kilidini birakti
+[    0.375] C1, A kilidini aldi
+[    0.375] C1 tuketti: 221 <- A (1/6)
+[    0.375] C1, A kilidini birakti
+[    0.375] C2, A kilidini aldi
+[    0.375] C2 tuketti: 800 <- A (0/6)
+[    0.375] C2, A kilidini birakti
+[    0.385] P2, A kilidini aldi
+[    0.385] P2 uretti: 955 -> A (1/6)
+[    0.385] P2, A kilidini birakti
+[    0.385] P1, A kilidini aldi
+[    0.385] P1 uretti: 545 -> A (2/6)
+[    0.385] P1, A kilidini birakti
+[    0.385] C1, A kilidini aldi
+[    0.385] C1 tuketti: 955 <- A (1/6)
+[    0.385] C1, A kilidini birakti
+[    0.385] C2, A kilidini aldi
+[    0.385] C2 tuketti: 545 <- A (0/6)
+[    0.385] C2, A kilidini birakti
+[    0.395] P1, A kilidini aldi
+[    0.395] P1 uretti: 945 -> A (1/6)
+[    0.395] P1, A kilidini birakti
+[    0.395] C2, A kilidini aldi
+[    0.395] C2 tuketti: 945 <- A (0/6)
+[    0.395] C2, A kilidini birakti
+[    0.395] P2, A kilidini bekliyor
+[    0.395] P2, A kilidini aldi (0.1 ms bekledi)
+[    0.395] P2 uretti: 241 -> A (1/6)
+[    0.395] P2, A kilidini birakti
+[    0.395] C1, A kilidini aldi
+[    0.395] C1 tuketti: 241 <- A (0/6)
+[    0.395] C1, A kilidini birakti
+[    0.405] P1, A kilidini aldi
+[    0.405] P1 uretti: 388 -> A (1/6)
+[    0.405] P1, A kilidini birakti
+[    0.405] C1, A kilidini aldi
+[    0.405] C1 tuketti: 388 <- A (0/6)
+[    0.405] C1, A kilidini birakti
+[    0.405] P2, A kilidini aldi
+[    0.405] P2 uretti: 130 -> A (1/6)
+[    0.405] P2, A kilidini birakti
+[    0.405] C2, A kilidini aldi
+[    0.405] C2 tuketti: 130 <- A (0/6)
+[    0.405] C2, A kilidini birakti
+[    0.415] P1, A kilidini aldi
+[    0.415] P1 uretti: 373 -> A (1/6)
+[    0.415] P1, A kilidini birakti
+[    0.415] P2, A kilidini aldi
+[    0.416] P2 uretti: 806 -> A (2/6)
+[    0.416] P2, A kilidini birakti
+[    0.416] C1, A kilidini aldi
+[    0.416] C1 tuketti: 373 <- A (1/6)
+[    0.416] C1, A kilidini birakti
+[    0.416] C2, A kilidini aldi
+[    0.416] C2 tuketti: 806 <- A (0/6)
+[    0.416] C2, A kilidini birakti
+[    0.426] P2, A kilidini aldi
+[    0.426] P2 uretti: 206 -> A (1/6)
+[    0.426] P2, A kilidini birakti
+[    0.426] P1, A kilidini aldi
+[    0.426] P1 uretti: 214 -> A (2/6)
+[    0.426] P1, A kilidini birakti
+[    0.426] C2, A kilidini aldi
+[    0.426] C2 tuketti: 206 <- A (1/6)
+[    0.426] C2, A kilidini birakti
+[    0.426] C1, A kilidini aldi
+[    0.426] C1 tuketti: 214 <- A (0/6)
+[    0.426] C1, A kilidini birakti
+[    0.436] P2, A kilidini aldi
+[    0.436] P2 uretti: 277 -> A (1/6)
+[    0.436] P2, A kilidini birakti
+[    0.436] P1, A kilidini aldi
+[    0.436] P1 uretti: 956 -> A (2/6)
+[    0.436] P1, A kilidini birakti
+[    0.436] C1, A kilidini aldi
+[    0.436] C1 tuketti: 277 <- A (1/6)
+[    0.436] C1, A kilidini birakti
+[    0.436] C2, A kilidini aldi
+[    0.436] C2 tuketti: 956 <- A (0/6)
+[    0.436] C2, A kilidini birakti
+[    0.446] P2, A kilidini aldi
+[    0.446] P2 uretti: 498 -> A (1/6)
+[    0.446] P2, A kilidini birakti
+[    0.446] P1, A kilidini aldi
+[    0.446] P1 uretti: 715 -> A (2/6)
+[    0.446] P1, A kilidini birakti
+[    0.446] C2, A kilidini aldi
+[    0.446] C2 tuketti: 498 <- A (1/6)
+[    0.446] C2, A kilidini birakti
+[    0.446] C1, A kilidini aldi
+[    0.446] C1 tuketti: 715 <- A (0/6)
+[    0.446] C1, A kilidini birakti
+[    0.456] P1, A kilidini aldi
+[    0.456] P1 uretti: 949 -> A (1/6)
+[    0.456] P1, A kilidini birakti
+[    0.456] P2, A kilidini aldi
+[    0.456] P2 uretti: 133 -> A (2/6)
+[    0.456] P2, A kilidini birakti
+[    0.456] C1, A kilidini aldi
+[    0.456] C1 tuketti: 949 <- A (1/6)
+[    0.456] C1, A kilidini birakti
+[    0.456] C2, A kilidini aldi
+[    0.456] C2 tuketti: 133 <- A (0/6)
+[    0.456] C2, A kilidini birakti
+[    0.466] P2, A kilidini aldi
+[    0.466] P2 uretti: 356 -> A (1/6)
+[    0.466] P2, A kilidini birakti
+[    0.466] C2, A kilidini bekliyor
+[    0.466] P1, A kilidini aldi
+[    0.466] P1 uretti: 241 -> A (2/6)
+[    0.466] P1, A kilidini birakti
+[    0.466] C2, A kilidini aldi (0.1 ms bekledi)
+[    0.466] C2 tuketti: 356 <- A (1/6)
+[    0.466] C2, A kilidini birakti
+[    0.466] C1, A kilidini aldi
+[    0.466] C1 tuketti: 241 <- A (0/6)
+[    0.466] C1, A kilidini birakti
+[    0.476] P2, A kilidini aldi
+[    0.476] P2 uretti: 52 -> A (1/6)
+[    0.476] P2, A kilidini birakti
+[    0.476] P1, A kilidini aldi
+[    0.476] P1 uretti: 375 -> A (2/6)
+[    0.476] P1, A kilidini birakti
+[    0.476] C2, A kilidini aldi
+[    0.476] C2 tuketti: 52 <- A (1/6)
+[    0.476] C2, A kilidini birakti
+[    0.476] C1, A kilidini aldi
+[    0.476] C1 tuketti: 375 <- A (0/6)
+[    0.476] C1, A kilidini birakti
+[    0.486] P2, A kilidini aldi
+[    0.486] P2 uretti: 391 -> A (1/6)
+[    0.486] P2, A kilidini birakti
+[    0.487] P1, A kilidini aldi
+[    0.487] P1 uretti: 575 -> A (2/6)
+[    0.487] P1, A kilidini birakti
+[    0.487] C2, A kilidini aldi
+[    0.487] C2 tuketti: 391 <- A (1/6)
+[    0.487] C2, A kilidini birakti
+[    0.487] C1, A kilidini aldi
+[    0.487] C1 tuketti: 575 <- A (0/6)
+[    0.487] C1, A kilidini birakti
+[    0.497] P2, A kilidini aldi
+[    0.497] P2 uretti: 356 -> A (1/6)
+[    0.497] P2, A kilidini birakti
+[    0.497] P1, A kilidini aldi
+[    0.497] P1 uretti: 705 -> A (2/6)
+[    0.497] P1, A kilidini birakti
+[    0.497] C2, A kilidini aldi
+[    0.497] C2 tuketti: 356 <- A (1/6)
+[    0.497] C2, A kilidini birakti
+[    0.497] C1, A kilidini aldi
+[    0.497] C1 tuketti: 705 <- A (0/6)
+[    0.497] C1, A kilidini birakti
+[    0.507] P2, A kilidini aldi
+[    0.507] P2 uretti: 690 -> A (1/6)
+[    0.507] P2, A kilidini birakti
+[    0.507] P1, A kilidini aldi
+[    0.507] P1 uretti: 552 -> A (2/6)
+[    0.507] P1, A kilidini birakti
+[    0.507] C2, A kilidini bekliyor
+[    0.507] C2, A kilidini aldi (0.0 ms bekledi)
+[    0.507] C2 tuketti: 690 <- A (1/6)
+[    0.507] C2, A kilidini birakti
+[    0.507] C1, A kilidini aldi
+[    0.507] C1 tuketti: 552 <- A (0/6)
+[    0.507] C1, A kilidini birakti
+[    0.517] P2, A kilidini aldi
+[    0.517] P2 uretti: 848 -> A (1/6)
+[    0.517] P2, A kilidini birakti
+[    0.517] P1, A kilidini aldi
+[    0.517] P1 uretti: 841 -> A (2/6)
+[    0.517] P1, A kilidini birakti
+[    0.517] C2, A kilidini aldi
+[    0.517] C2 tuketti: 848 <- A (1/6)
+[    0.517] C2, A kilidini birakti
+[    0.517] C1, A kilidini aldi
+[    0.517] C1 tuketti: 841 <- A (0/6)
+[    0.517] C1, A kilidini birakti
+[    0.527] P2, A kilidini aldi
+[    0.527] P2 uretti: 64 -> A (1/6)
+[    0.527] P2, A kilidini birakti
+[    0.527] P1, A kilidini aldi
+[    0.527] C2, A kilidini bekliyor
+[    0.527] P1 uretti: 133 -> A (2/6)
+[    0.527] P1, A kilidini birakti
+[    0.527] C1, A kilidini aldi
+[    0.527] C1 tuketti: 64 <- A (1/6)
+[    0.527] C1, A kilidini birakti
+[    0.527] C2, A kilidini aldi (0.1 ms bekledi)
+[    0.527] C2 tuketti: 133 <- A (0/6)
+[    0.527] C2, A kilidini birakti
+[    0.537] P2, A kilidini aldi
+[    0.537] P2 uretti: 363 -> A (1/6)
+[    0.537] P2, A kilidini birakti
+[    0.537] P1, A kilidini aldi
+[    0.537] P1 uretti: 669 -> A (2/6)
+[    0.537] P1, A kilidini birakti
+[    0.537] C1, A kilidini aldi
+[    0.537] C1 tuketti: 363 <- A (1/6)
+[    0.537] C1, A kilidini birakti
+[    0.537] C2, A kilidini aldi
+[    0.537] C2 tuketti: 669 <- A (0/6)
+[    0.537] C2, A kilidini birakti
+[    0.547] P2, A kilidini aldi
+[    0.547] P2 uretti: 886 -> A (1/6)
+[    0.547] P2, A kilidini birakti
+[    0.547] P1, A kilidini aldi
+[    0.547] P1 uretti: 627 -> A (2/6)
+[    0.547] P1, A kilidini birakti
+[    0.547] C1, A kilidini aldi
+[    0.547] C1 tuketti: 886 <- A (1/6)
+[    0.547] C1, A kilidini birakti
+[    0.547] C2, A kilidini aldi
+[    0.547] C2 tuketti: 627 <- A (0/6)
+[    0.547] C2, A kilidini birakti
+[    0.557] P2, A kilidini aldi
+[    0.557] P2 uretti: 987 -> A (1/6)
+[    0.557] P2, A kilidini birakti
+[    0.557] P1, A kilidini aldi
+[    0.557] P1 uretti: 832 -> A (2/6)
+[    0.557] P1, A kilidini birakti
+[    0.557] C1, A kilidini aldi
+[    0.557] C1 tuketti: 987 <- A (1/6)
+[    0.557] C1, A kilidini birakti
+[    0.557] C2, A kilidini bekliyor
+[    0.558] C2, A kilidini aldi (0.0 ms bekledi)
+[    0.558] C2 tuketti: 832 <- A (0/6)
+[    0.558] C2, A kilidini birakti
+[    0.568] P2, A kilidini aldi
+[    0.568] P2 uretti: 504 -> A (1/6)
+[    0.568] P2, A kilidini birakti
+[    0.568] P1, A kilidini aldi
+[    0.568] P1 uretti: 576 -> A (2/6)
+[    0.568] P1, A kilidini birakti
+[    0.568] C2, A kilidini aldi
+[    0.568] C2 tuketti: 504 <- A (1/6)
+[    0.568] C2, A kilidini birakti
+[    0.568] C1, A kilidini aldi
+[    0.568] C1 tuketti: 576 <- A (0/6)
+[    0.568] C1, A kilidini birakti
+[    0.578] P2, A kilidini aldi
+[    0.578] P2 uretti: 371 -> A (1/6)
+[    0.578] P2, A kilidini birakti
+[    0.578] C1, A kilidini aldi
+[    0.578] C1 tuketti: 371 <- A (0/6)
+[    0.578] C1, A kilidini birakti
+[    0.578] P1, A kilidini aldi
+[    0.578] P1 uretti: 983 -> A (1/6)
+[    0.578] P1, A kilidini birakti
+[    0.578] C2, A kilidini aldi
+[    0.578] C2 tuketti: 983 <- A (0/6)
+[    0.578] C2, A kilidini birakti
+[    0.588] P2, A kilidini aldi
+[    0.588] P2 uretti: 933 -> A (1/6)
+[    0.588] P2, A kilidini birakti
+[    0.588] C1, A kilidini aldi
+[    0.588] C1 tuketti: 933 <- A (0/6)
+[    0.588] C1, A kilidini birakti
+[    0.588] P1, A kilidini aldi
+[    0.588] P1 uretti: 894 -> A (1/6)
+[    0.588] P1, A kilidini birakti
+[    0.588] C2, A kilidini aldi
+[    0.588] C2 tuketti: 894 <- A (0/6)
+[    0.588] C2, A kilidini birakti
+[    0.598] P2, A kilidini aldi
+[    0.598] P2 uretti: 748 -> A (1/6)
+[    0.598] P2, A kilidini birakti
+[    0.598] C2, A kilidini aldi
+[    0.598] C2 tuketti: 748 <- A (0/6)
+[    0.598] C2, A kilidini birakti
+[    0.598] P1, A kilidini aldi
+[    0.598] P1 uretti: 8 -> A (1/6)
+[    0.598] P1, A kilidini birakti
+[    0.598] C1, A kilidini aldi
+[    0.598] C1 tuketti: 8 <- A (0/6)
+[    0.598] C1, A kilidini birakti
+[    0.608] P2, A kilidini aldi
+[    0.608] P2 uretti: 105 -> A (1/6)
+[    0.608] P2, A kilidini birakti
+[    0.608] C2, A kilidini aldi
+[    0.608] C2 tuketti: 105 <- A (0/6)
+[    0.608] C2, A kilidini birakti
+[    0.608] P1, A kilidini aldi
+[    0.608] P1 uretti: 738 -> A (1/6)
+[    0.608] P1, A kilidini birakti
+[    0.608] C1, A kilidini aldi
+[    0.608] C1 tuketti: 738 <- A (0/6)
+[    0.608] C1, A kilidini birakti
+[    0.618] P2, A kilidini aldi
+[    0.618] P2 uretti: 830 -> A (1/6)
+[    0.618] P2, A kilidini birakti
+[    0.618] C2, A kilidini aldi
+[    0.618] C2 tuketti: 830 <- A (0/6)
+[    0.618] C2, A kilidini birakti
+[    0.618] P1, A kilidini aldi
+[    0.618] P1 uretti: 568 -> A (1/6)
+[    0.618] P1, A kilidini birakti
+[    0.618] C1, A kilidini aldi
+[    0.618] C1 tuketti: 568 <- A (0/6)
+[    0.618] C1, A kilidini birakti
+[    0.628] P2, A kilidini aldi
+[    0.628] P2 uretti: 500 -> A (1/6)
+[    0.628] P2, A kilidini birakti
+[    0.628] P1, A kilidini aldi
+[    0.628] P1 uretti: 132 -> A (2/6)
+[    0.628] P1, A kilidini birakti
+[    0.628] C2, A kilidini aldi
+[    0.628] C2 tuketti: 500 <- A (1/6)
+[    0.628] C2, A kilidini birakti
+[    0.628] C1, A kilidini aldi
+[    0.628] C1 tuketti: 132 <- A (0/6)
+[    0.628] C1, A kilidini birakti
+[    0.638] P2, A kilidini aldi
+[    0.638] P2 uretti: 138 -> A (1/6)
+[    0.638] P2, A kilidini birakti
+[    0.639] P1, A kilidini aldi
+[    0.639] P1 uretti: 608 -> A (2/6)
+[    0.639] P1, A kilidini birakti
+[    0.639] C2, A kilidini aldi
+[    0.639] C2 tuketti: 138 <- A (1/6)
+[    0.639] C2, A kilidini birakti
+[    0.639] C1, A kilidini aldi
+[    0.639] C1 tuketti: 608 <- A (0/6)
+[    0.639] C1, A kilidini birakti
+[    0.649] P2, A kilidini aldi
+[    0.649] P2 uretti: 362 -> A (1/6)
+[    0.649] P2, A kilidini birakti
+[    0.649] P1, A kilidini aldi
+[    0.649] P1 uretti: 669 -> A (2/6)
+[    0.649] P1, A kilidini birakti
+[    0.649] C2, A kilidini aldi
+[    0.649] C2 tuketti: 362 <- A (1/6)
+[    0.649] C2, A kilidini birakti
+[    0.649] C1, A kilidini aldi
+[    0.649] C1 tuketti: 669 <- A (0/6)
+[    0.649] C1, A kilidini birakti
+[    0.659] P2, A kilidini aldi
+[    0.659] P2 uretti: 581 -> A (1/6)
+[    0.659] P2, A kilidini birakti
+[    0.659] P1, A kilidini aldi
+[    0.659] P1 uretti: 25 -> A (2/6)
+[    0.659] P1, A kilidini birakti
+[    0.659] C2, A kilidini aldi
+[    0.659] C2 tuketti: 581 <- A (1/6)
+[    0.659] C2, A kilidini birakti
+[    0.659] C1, A kilidini aldi
+[    0.659] C1 tuketti: 25 <- A (0/6)
+[    0.659] C1, A kilidini birakti
+[    0.669] P2, A kilidini aldi
+[    0.669] P2 uretti: 447 -> A (1/6)
+[    0.669] P2, A kilidini birakti
+[    0.669] P1, A kilidini aldi
+[    0.669] P1 uretti: 461 -> A (2/6)
+[    0.669] P1, A kilidini birakti
+[    0.669] C2, A kilidini aldi
+[    0.669] C2 tuketti: 447 <- A (1/6)
+[    0.669] C2, A kilidini birakti
+[    0.669] C1, A kilidini aldi
+[    0.669] C1 tuketti: 461 <- A (0/6)
+[    0.669] C1, A kilidini birakti
+[    0.679] P2, A kilidini aldi
+[    0.679] P2 uretti: 450 -> A (1/6)
+[    0.679] P2, A kilidini birakti
+[    0.679] P1, A kilidini aldi
+[    0.679] P1 uretti: 901 -> A (2/6)
+[    0.679] P1, A kilidini birakti
+[    0.679] C2, A kilidini aldi
+[    0.679] C2 tuketti: 450 <- A (1/6)
+[    0.679] C2, A kilidini birakti
+[    0.679] C1, A kilidini aldi
+[    0.679] C1 tuketti: 901 <- A (0/6)
+[    0.679] C1, A kilidini birakti
+[    0.689] P2, A kilidini aldi
+[    0.689] P2 uretti: 17 -> A (1/6)
+[    0.689] P2, A kilidini birakti
+[    0.689] P1, A kilidini aldi
+[    0.689] P1 uretti: 528 -> A (2/6)
+[    0.689] P1, A kilidini birakti
+[    0.689] C2, A kilidini aldi
+[    0.689] C2 tuketti: 17 <- A (1/6)
+[    0.689] C2, A kilidini birakti
+[    0.689] C1, A kilidini aldi
+[    0.689] C1 tuketti: 528 <- A (0/6)
+[    0.689] C1, A kilidini birakti
+[    0.699] P2, A kilidini aldi
+[    0.699] P2 uretti: 629 -> A (1/6)
+[    0.699] P2, A kilidini birakti
+[    0.699] P1, A kilidini aldi
+[    0.699] P1 uretti: 454 -> A (2/6)
+[    0.699] P1, A kilidini birakti
+[    0.699] C2, A kilidini aldi
+[    0.699] C2 tuketti: 629 <- A (1/6)
+[    0.699] C2, A kilidini birakti
+[    0.699] C1, A kilidini aldi
+[    0.699] C1 tuketti: 454 <- A (0/6)
+[    0.699] C1, A kilidini birakti
+[    0.709] P2, A kilidini aldi
+[    0.709] P2 uretti: 635 -> A (1/6)
+[    0.709] P2, A kilidini birakti
+[    0.709] P1, A kilidini aldi
+[    0.709] P1 uretti: 890 -> A (2/6)
+[    0.709] P1, A kilidini birakti
+[    0.709] C2, A kilidini aldi
+[    0.709] C2 tuketti: 635 <- A (1/6)
+[    0.709] C2, A kilidini birakti
+[    0.710] C1, A kilidini aldi
+[    0.710] C1 tuketti: 890 <- A (0/6)
+[    0.710] C1, A kilidini birakti
+[    0.719] P2, A kilidini aldi
+[    0.719] P2 uretti: 104 -> A (1/6)
+[    0.719] P2, A kilidini birakti
+[    0.719] P1, A kilidini aldi
+[    0.719] P1 uretti: 933 -> A (2/6)
+[    0.719] P1, A kilidini birakti
+[    0.720] C2, A kilidini aldi
+[    0.720] C2 tuketti: 104 <- A (1/6)
+[    0.720] C2, A kilidini birakti
+[    0.720] C1, A kilidini aldi
+[    0.720] C1 tuketti: 933 <- A (0/6)
+[    0.720] C1, A kilidini birakti
+[    0.730] P2, A kilidini aldi
+[    0.730] P2 uretti: 431 -> A (1/6)
+[    0.730] P2, A kilidini birakti
+[    0.730] P1, A kilidini aldi
+[    0.730] P1 uretti: 394 -> A (2/6)
+[    0.730] P1, A kilidini birakti
+[    0.730] C2, A kilidini aldi
+[    0.730] C2 tuketti: 431 <- A (1/6)
+[    0.730] C2, A kilidini birakti
+[    0.730] C1, A kilidini aldi
+[    0.730] C1 tuketti: 394 <- A (0/6)
+[    0.730] C1, A kilidini birakti
+[    0.740] P2, A kilidini aldi
+[    0.740] P2 uretti: 33 -> A (1/6)
+[    0.740] P2, A kilidini birakti
+[    0.740] P1, A kilidini aldi
+[    0.740] P1 uretti: 364 -> A (2/6)
+[    0.740] P1, A kilidini birakti
+[    0.740] C2, A kilidini aldi
+[    0.740] C2 tuketti: 33 <- A (1/6)
+[    0.740] C2, A kilidini birakti
+[    0.740] C1, A kilidini aldi
+[    0.740] C1 tuketti: 364 <- A (0/6)
+[    0.740] C1, A kilidini birakti
+[    0.750] P2, A kilidini aldi
+[    0.750] P2 uretti: 164 -> A (1/6)
+[    0.750] P2, A kilidini birakti
+[    0.750] P1, A kilidini aldi
+[    0.750] P1 uretti: 943 -> A (2/6)
+[    0.750] P1, A kilidini birakti
+[    0.750] C2, A kilidini aldi
+[    0.750] C2 tuketti: 164 <- A (1/6)
+[    0.750] C2, A kilidini birakti
+[    0.750] C1, A kilidini aldi
+[    0.750] C1 tuketti: 943 <- A (0/6)
+[    0.750] C1, A kilidini birakti
+[    0.760] P2, A kilidini aldi
+[    0.760] P2 uretti: 982 -> A (1/6)
+[    0.760] P2, A kilidini birakti
+[    0.760] P1, A kilidini aldi
+[    0.760] P1 uretti: 498 -> A (2/6)
+[    0.760] P1, A kilidini birakti
+[    0.760] C2, A kilidini aldi
+[    0.760] C2 tuketti: 982 <- A (1/6)
+[    0.760] C2, A kilidini birakti
+[    0.760] C1, A kilidini aldi
+[    0.760] C1 tuketti: 498 <- A (0/6)
+[    0.760] C1, A kilidini birakti
+[    0.770] P2, A kilidini aldi
+[    0.770] P2 uretti: 807 -> A (1/6)
+[    0.770] P2, A kilidini birakti
+[    0.770] C2, A kilidini aldi
+[    0.770] C2 tuketti: 807 <- A (0/6)
+[    0.770] C2, A kilidini birakti
+[    0.770] P1, A kilidini aldi
+[    0.770] P1 uretti: 392 -> A (1/6)
+[    0.770] P1, A kilidini birakti
+[    0.770] C1, A kilidini aldi
+[    0.770] C1 tuketti: 392 <- A (0/6)
+[    0.770] C1, A kilidini birakti
+[    0.780] P2, A kilidini aldi
+[    0.780] P2 uretti: 517 -> A (1/6)
+[    0.780] P2, A kilidini birakti
+[    0.780] C2, A kilidini bekliyor
+[    0.780] P1, A kilidini aldi
+[    0.780] P1 uretti: 410 -> A (2/6)
+[    0.780] P1, A kilidini birakti
+[    0.780] C2, A kilidini aldi (0.1 ms bekledi)
+[    0.780] C2 tuketti: 517 <- A (1/6)
+[    0.780] C2, A kilidini birakti
+[    0.780] C1, A kilidini aldi
+[    0.780] C1 tuketti: 410 <- A (0/6)
+[    0.780] C1, A kilidini birakti
+[    0.790] P2, A kilidini aldi
+[    0.790] P2 uretti: 695 -> A (1/6)
+[    0.790] P2, A kilidini birakti
+[    0.790] P1, A kilidini aldi
+[    0.790] P1 uretti: 766 -> A (2/6)
+[    0.790] P1, A kilidini birakti
+[    0.790] C1, A kilidini aldi
+[    0.790] C1 tuketti: 695 <- A (1/6)
+[    0.790] C1, A kilidini birakti
+[    0.790] C2, A kilidini aldi
+[    0.790] C2 tuketti: 766 <- A (0/6)
+[    0.790] C2, A kilidini birakti
+[    0.800] P2, A kilidini aldi
+[    0.800] P2 uretti: 671 -> A (1/6)
+[    0.800] P2, A kilidini birakti
+[    0.801] C1, A kilidini aldi
+[    0.801] C1 tuketti: 671 <- A (0/6)
+[    0.801] C1, A kilidini birakti
+[    0.801] P1, A kilidini aldi
+[    0.801] P1 uretti: 139 -> A (1/6)
+[    0.801] P1, A kilidini birakti
+[    0.801] C2, A kilidini aldi
+[    0.801] C2 tuketti: 139 <- A (0/6)
+[    0.801] C2, A kilidini birakti
+[    0.811] P2, A kilidini aldi
+[    0.811] P2 uretti: 909 -> A (1/6)
+[    0.811] P2, A kilidini birakti
+[    0.811] C1, A kilidini aldi
+[    0.811] C1 tuketti: 909 <- A (0/6)
+[    0.811] C1, A kilidini birakti
+[    0.811] P1, A kilidini aldi
+[    0.811] P1 uretti: 765 -> A (1/6)
+[    0.811] P1, A kilidini birakti
+[    0.811] C2, A kilidini aldi
+[    0.811] C2 tuketti: 765 <- A (0/6)
+[    0.811] C2, A kilidini birakti
+[    0.821] P2, A kilidini aldi
+[    0.821] P2 uretti: 512 -> A (1/6)
+[    0.821] P2, A kilidini birakti
+[    0.821] C1, A kilidini aldi
+[    0.821] C1 tuketti: 512 <- A (0/6)
+[    0.821] C1, A kilidini birakti
+[    0.821] P1, A kilidini aldi
+[    0.821] P1 uretti: 42 -> A (1/6)
+[    0.821] P1, A kilidini birakti
+[    0.821] C2, A kilidini aldi
+[    0.821] C2 tuketti: 42 <- A (0/6)
+[    0.821] C2, A kilidini birakti
+[    0.831] P2, A kilidini aldi
+[    0.831] P2 uretti: 998 -> A (1/6)
+[    0.831] P2, A kilidini birakti
+[    0.831] C1, A kilidini aldi
+[    0.831] C1 tuketti: 998 <- A (0/6)
+[    0.831] C1, A kilidini birakti
+[    0.831] P1, A kilidini aldi
+[    0.831] P1 uretti: 490 -> A (1/6)
+[    0.831] P1, A kilidini birakti
+[    0.831] C2, A kilidini aldi
+[    0.831] C2 tuketti: 490 <- A (0/6)
+[    0.831] C2, A kilidini birakti
+[    0.841] P2, A kilidini aldi
+[    0.841] P2 uretti: 27 -> A (1/6)
+[    0.841] P2, A kilidini birakti
+[    0.841] C1, A kilidini aldi
+[    0.841] C1 tuketti: 27 <- A (0/6)
+[    0.841] C1, A kilidini birakti
+[    0.841] P1, A kilidini aldi
+[    0.841] P1 uretti: 906 -> A (1/6)
+[    0.841] P1, A kilidini birakti
+[    0.841] C2, A kilidini aldi
+[    0.841] C2 tuketti: 906 <- A (0/6)
+[    0.841] C2, A kilidini birakti
+[    0.851] P2, A kilidini aldi
+[    0.851] P2 uretti: 495 -> A (1/6)
+[    0.851] P2, A kilidini birakti
+[    0.851] C1, A kilidini aldi
+[    0.851] C1 tuketti: 495 <- A (0/6)
+[    0.851] C1, A kilidini birakti
+[    0.851] P1, A kilidini aldi
+[    0.851] P1 uretti: 254 -> A (1/6)
+[    0.851] P1, A kilidini birakti
+[    0.851] C2, A kilidini aldi
+[    0.851] C2 tuketti: 254 <- A (0/6)
+[    0.851] C2, A kilidini birakti
+[    0.861] P2, A kilidini aldi
+[    0.861] P2 uretti: 759 -> A (1/6)
+[    0.861] P2, A kilidini birakti
+[    0.861] C1, A kilidini aldi
+[    0.861] C1 tuketti: 759 <- A (0/6)
+[    0.861] C1, A kilidini birakti
+[    0.861] P1, A kilidini aldi
+[    0.861] P1 uretti: 117 -> A (1/6)
+[    0.861] P1, A kilidini birakti
+[    0.861] C2, A kilidini aldi
+[    0.861] C2 tuketti: 117 <- A (0/6)
+[    0.861] C2, A kilidini birakti
+[    0.871] P2, A kilidini aldi
+[    0.871] P2 uretti: 789 -> A (1/6)
+[    0.871] P2, A kilidini birakti
+[    0.871] C1, A kilidini aldi
+[    0.871] C1 tuketti: 789 <- A (0/6)
+[    0.871] C1, A kilidini birakti
+[    0.871] P1, A kilidini aldi
+[    0.871] P1 uretti: 633 -> A (1/6)
+[    0.871] P1, A kilidini birakti
+[    0.872] C2, A kilidini aldi
+[    0.872] C2 tuketti: 633 <- A (0/6)
+[    0.872] C2, A kilidini birakti
+[    0.881] P2, A kilidini aldi
+[    0.881] P2 uretti: 255 -> A (1/6)
+[    0.881] P2, A kilidini birakti
+[    0.881] C1, A kilidini aldi
+[    0.882] C1 tuketti: 255 <- A (0/6)
+[    0.882] C1, A kilidini birakti
+[    0.882] P1, A kilidini aldi
+[    0.882] P1 uretti: 517 -> A (1/6)
+[    0.882] P1, A kilidini birakti
+[    0.882] C2, A kilidini aldi
+[    0.882] C2 tuketti: 517 <- A (0/6)
+[    0.882] C2, A kilidini birakti
+[    0.892] P2, A kilidini aldi
+[    0.892] P2 uretti: 421 -> A (1/6)
+[    0.892] P2, A kilidini birakti
+[    0.892] C1, A kilidini aldi
+[    0.892] C1 tuketti: 421 <- A (0/6)
+[    0.892] C1, A kilidini birakti
+[    0.892] P1, A kilidini aldi
+[    0.892] P1 uretti: 90 -> A (1/6)
+[    0.892] P1, A kilidini birakti
+[    0.892] C2, A kilidini aldi
+[    0.892] C2 tuketti: 90 <- A (0/6)
+[    0.892] C2, A kilidini birakti
+[    0.902] P2, A kilidini aldi
+[    0.902] P2 uretti: 576 -> A (1/6)
+[    0.902] P2, A kilidini birakti
+[    0.902] C1, A kilidini aldi
+[    0.902] C1 tuketti: 576 <- A (0/6)
+[    0.902] C1, A kilidini birakti
+[    0.902] P1, A kilidini aldi
+[    0.902] P1 uretti: 944 -> A (1/6)
+[    0.902] P1, A kilidini birakti
+[    0.902] C2, A kilidini aldi
+[    0.902] C2 tuketti: 944 <- A (0/6)
+[    0.902] C2, A kilidini birakti
+[    0.912] P2, A kilidini aldi
+[    0.912] P2 uretti: 432 -> A (1/6)
+[    0.912] P2, A kilidini birakti
+[    0.912] P1, A kilidini aldi
+[    0.912] P1 uretti: 201 -> A (2/6)
+[    0.912] P1, A kilidini birakti
+[    0.912] C2, A kilidini aldi
+[    0.912] C2 tuketti: 432 <- A (1/6)
+[    0.912] C2, A kilidini birakti
+[    0.912] C1, A kilidini aldi
+[    0.912] C1 tuketti: 201 <- A (0/6)
+[    0.912] C1, A kilidini birakti
+[    0.922] P2, A kilidini aldi
+[    0.922] P2 uretti: 900 -> A (1/6)
+[    0.922] P2, A kilidini birakti
+[    0.922] P1, A kilidini aldi
+[    0.922] C2, A kilidini bekliyor
+[    0.922] P1 uretti: 46 -> A (2/6)
+[    0.922] P1, A kilidini birakti
+[    0.922] C1, A kilidini aldi
+[    0.922] C1 tuketti: 900 <- A (1/6)
+[    0.922] C1, A kilidini birakti
+[    0.922] C2, A kilidini aldi (0.0 ms bekledi)
+[    0.922] C2 tuketti: 46 <- A (0/6)
+[    0.922] C2, A kilidini birakti
+[    0.932] P2, A kilidini aldi
+[    0.932] P2 uretti: 272 -> A (1/6)
+[    0.932] P2, A kilidini birakti
+[    0.932] P1, A kilidini aldi
+[    0.932] P1 uretti: 140 -> A (2/6)
+[    0.932] P1, A kilidini birakti
+[    0.932] C1, A kilidini aldi
+[    0.932] C1 tuketti: 272 <- A (1/6)
+[    0.932] C1, A kilidini birakti
+[    0.932] C2, A kilidini aldi
+[    0.932] C2 tuketti: 140 <- A (0/6)
+[    0.932] C2, A kilidini birakti
+[    0.942] P2, A kilidini aldi
+[    0.942] P2 uretti: 965 -> A (1/6)
+[    0.942] P2, A kilidini birakti
+[    0.942] P1, A kilidini aldi
+[    0.942] P1 uretti: 362 -> A (2/6)
+[    0.942] P1, A kilidini birakti
+[    0.942] C1, A kilidini aldi
+[    0.942] C1 tuketti: 965 <- A (1/6)
+[    0.942] C1, A kilidini birakti
+[    0.942] C2, A kilidini aldi
+[    0.942] C2 tuketti: 362 <- A (0/6)
+[    0.942] C2, A kilidini birakti
+[    0.952] P2, A kilidini aldi
+[    0.952] P2 uretti: 602 -> A (1/6)
+[    0.952] P2, A kilidini birakti
+[    0.952] P1, A kilidini aldi
+[    0.952] P1 uretti: 126 -> A (2/6)
+[    0.952] P1, A kilidini birakti
+[    0.952] C1, A kilidini aldi
+[    0.952] C1 tuketti: 602 <- A (1/6)
+[    0.952] C1, A kilidini birakti
+[    0.952] C2, A kilidini aldi
+[    0.952] C2 tuketti: 126 <- A (0/6)
+[    0.952] C2, A kilidini birakti
+[    0.962] P2, A kilidini aldi
+[    0.962] P2 uretti: 52 -> A (1/6)
+[    0.962] P2, A kilidini birakti
+[    0.962] C1, A kilidini aldi
+[    0.962] C1 tuketti: 52 <- A (0/6)
+[    0.962] C1, A kilidini birakti
+[    0.962] P1, A kilidini aldi
+[    0.962] P1 uretti: 179 -> A (1/6)
+[    0.962] P1, A kilidini birakti
+[    0.963] C2, A kilidini aldi
+[    0.963] C2 tuketti: 179 <- A (0/6)
+[    0.963] C2, A kilidini birakti
+[    0.973] P2, A kilidini aldi
+[    0.973] P2 uretti: 549 -> A (1/6)
+[    0.973] P2, A kilidini birakti
+[    0.973] C1, A kilidini aldi
+[    0.973] C1 tuketti: 549 <- A (0/6)
+[    0.973] C1, A kilidini birakti
+[    0.973] P1, A kilidini aldi
+[    0.973] P1 uretti: 504 -> A (1/6)
+[    0.973] P1, A kilidini birakti
+[    0.973] C2, A kilidini aldi
+[    0.973] C2 tuketti: 504 <- A (0/6)
+[    0.973] C2, A kilidini birakti
+[    0.983] P2, A kilidini aldi
+[    0.983] P2 uretti: 732 -> A (1/6)
+[    0.983] P2, A kilidini birakti
+[    0.983] C1, A kilidini aldi
+[    0.983] C1 tuketti: 732 <- A (0/6)
+[    0.983] C1, A kilidini birakti
+[    0.983] P1, A kilidini aldi
+[    0.983] P1 uretti: 369 -> A (1/6)
+[    0.983] P1, A kilidini birakti
+[    0.983] C2, A kilidini aldi
+[    0.983] C2 tuketti: 369 <- A (0/6)
+[    0.983] C2, A kilidini birakti
+[    0.993] P1, A kilidini aldi
+[    0.993] P1 uretti: 929 -> A (1/6)
+[    0.993] P2, A kilidini bekliyor
+[    0.993] P1, A kilidini birakti
+[    0.993] C1, A kilidini aldi
+[    0.993] C1 tuketti: 929 <- A (0/6)
+[    0.993] C1, A kilidini birakti
+[    0.993] P2, A kilidini aldi (0.1 ms bekledi)
+[    0.993] P2 uretti: 284 -> A (1/6)
+[    0.993] P2, A kilidini birakti
+[    0.993] C2, A kilidini aldi
+[    0.993] C2 tuketti: 284 <- A (0/6)
+[    0.993] C2, A kilidini birakti
+[    1.003] P1, A kilidini aldi
+[    1.003] P1 uretti: 12 -> A (1/6)
+[    1.003] P1, A kilidini birakti
+[    1.003] C1, A kilidini aldi
+[    1.003] P2, A kilidini bekliyor
+[    1.003] C1 tuketti: 12 <- A (0/6)
+[    1.003] C1, A kilidini birakti
+[    1.003] P2, A kilidini aldi (0.1 ms bekledi)
+[    1.003] P2 uretti: 851 -> A (1/6)
+[    1.003] P2, A kilidini birakti
+[    1.003] C2, A kilidini aldi
+[    1.003] C2 tuketti: 851 <- A (0/6)
+[    1.003] C2, A kilidini birakti
+[    1.013] P1, A kilidini aldi
+[    1.013] P1 uretti: 159 -> A (1/6)
+[    1.013] P1, A kilidini birakti
+[    1.013] C1, A kilidini aldi
+[    1.013] C1 tuketti: 159 <- A (0/6)
+[    1.013] C1, A kilidini birakti
+[    1.013] P2, A kilidini aldi
+[    1.013] P2 uretti: 503 -> A (1/6)
+[    1.013] P2, A kilidini birakti
+[    1.013] C2, A kilidini aldi
+[    1.013] C2 tuketti: 503 <- A (0/6)
+[    1.013] C2, A kilidini birakti
+[    1.023] P1, A kilidini aldi
+[    1.023] P1 uretti: 280 -> A (1/6)
+[    1.023] P1, A kilidini birakti
+[    1.023] C1, A kilidini aldi
+[    1.023] C1 tuketti: 280 <- A (0/6)
+[    1.023] C1, A kilidini birakti
+[    1.024] P2, A kilidini aldi
+[    1.024] P2 uretti: 209 -> A (1/6)
+[    1.024] P2, A kilidini birakti
+[    1.024] C2, A kilidini aldi
+[    1.024] C2 tuketti: 209 <- A (0/6)
+[    1.024] C2, A kilidini birakti
+[    1.034] P1, A kilidini aldi
+[    1.034] P1 uretti: 825 -> A (1/6)
+[    1.034] P1, A kilidini birakti
+[    1.034] C1, A kilidini aldi
+[    1.034] C1 tuketti: 825 <- A (0/6)
+[    1.034] C1, A kilidini birakti
+[    1.034] P2, A kilidini aldi
+[    1.034] P2 uretti: 107 -> A (1/6)
+[    1.034] P2, A kilidini birakti
+[    1.034] C2, A kilidini aldi
+[    1.034] C2 tuketti: 107 <- A (0/6)
+[    1.034] C2, A kilidini birakti
+[    1.044] P1, A kilidini aldi
+[    1.044] P1 uretti: 494 -> A (1/6)
+[    1.044] P1, A kilidini birakti
+[    1.044] C1, A kilidini aldi
+[    1.044] C1 tuketti: 494 <- A (0/6)
+[    1.044] C1, A kilidini birakti
+[    1.044] P2, A kilidini aldi
+[    1.044] P2 uretti: 315 -> A (1/6)
+[    1.044] P2, A kilidini birakti
+[    1.044] C2, A kilidini aldi
+[    1.044] C2 tuketti: 315 <- A (0/6)
+[    1.044] C2, A kilidini birakti
+[    1.054] P1, A kilidini aldi
+[    1.054] P1 uretti: 490 -> A (1/6)
+[    1.054] P1, A kilidini birakti
+[    1.054] C1, A kilidini aldi
+[    1.054] C1 tuketti: 490 <- A (0/6)
+[    1.054] C1, A kilidini birakti
+[    1.054] P2, A kilidini aldi
+[    1.054] P2 uretti: 438 -> A (1/6)
+[    1.054] P2, A kilidini birakti
+[    1.054] C2, A kilidini aldi
+[    1.054] C2 tuketti: 438 <- A (0/6)
+[    1.054] C2, A kilidini birakti
+[    1.064] P1, A kilidini aldi
+[    1.064] P1 uretti: 89 -> A (1/6)
+[    1.064] P1, A kilidini birakti
+[    1.064] C1, A kilidini aldi
+[    1.064] C1 tuketti: 89 <- A (0/6)
+[    1.064] C1, A kilidini birakti
+[    1.064] P2, A kilidini aldi
+[    1.064] P2 uretti: 338 -> A (1/6)
+[    1.064] P2, A kilidini birakti
+[    1.064] C2, A kilidini aldi
+[    1.064] C2 tuketti: 338 <- A (0/6)
+[    1.064] C2, A kilidini birakti
+[    1.074] P1, A kilidini aldi
+[    1.074] P1 uretti: 973 -> A (1/6)
+[    1.074] P1, A kilidini birakti
+[    1.074] C1, A kilidini aldi
+[    1.074] C1 tuketti: 973 <- A (0/6)
+[    1.074] C1, A kilidini birakti
+[    1.074] P2, A kilidini aldi
+[    1.074] P2 uretti: 735 -> A (1/6)
+[    1.074] P2, A kilidini birakti
+[    1.074] C2, A kilidini aldi
+[    1.074] C2 tuketti: 735 <- A (0/6)
+[    1.074] C2, A kilidini birakti
+[    1.084] P1, A kilidini aldi
+[    1.084] P1 uretti: 51 -> A (1/6)
+[    1.084] P1, A kilidini birakti
+[    1.084] C1, A kilidini aldi
+[    1.084] C1 tuketti: 51 <- A (0/6)
+[    1.084] C1, A kilidini birakti
+[    1.084] P2, A kilidini aldi
+[    1.084] P2 uretti: 502 -> A (1/6)
+[    1.084] P2, A kilidini birakti
+[    1.084] C2, A kilidini aldi
+[    1.084] C2 tuketti: 502 <- A (0/6)
+[    1.084] C2, A kilidini birakti
+[    1.094] P1, A kilidini aldi
+[    1.094] P1 uretti: 952 -> A (1/6)
+[    1.094] P1, A kilidini birakti
+[    1.094] C1, A kilidini aldi
+[    1.094] C1 tuketti: 952 <- A (0/6)
+[    1.094] C1, A kilidini birakti
+[    1.094] P2, A kilidini aldi
+[    1.094] P2 uretti: 50 -> A (1/6)
+[    1.094] P2, A kilidini birakti
+[    1.094] C2, A kilidini aldi
+[    1.094] C2 tuketti: 50 <- A (0/6)
+[    1.094] C2, A kilidini birakti
+[    1.104] P1, A kilidini aldi
+[    1.104] P1 uretti: 627 -> A (1/6)
+[    1.104] P1, A kilidini birakti
+[    1.104] C1, A kilidini aldi
+[    1.104] C1 tuketti: 627 <- A (0/6)
+[    1.104] C1, A kilidini birakti
+[    1.104] P2, A kilidini aldi
+[    1.104] P2 uretti: 790 -> A (1/6)
+[    1.104] P2, A kilidini birakti
+[    1.104] C2, A kilidini aldi
+[    1.104] C2 tuketti: 790 <- A (0/6)
+[    1.104] C2, A kilidini birakti
+[    1.115] P1, A kilidini aldi
+[    1.115] P1 uretti: 896 -> A (1/6)
+[    1.115] P1, A kilidini birakti
+[    1.115] C1, A kilidini aldi
+[    1.115] C1 tuketti: 896 <- A (0/6)
+[    1.115] C1, A kilidini birakti
+[    1.115] P2, A kilidini aldi
+[    1.115] P2 uretti: 75 -> A (1/6)
+[    1.115] P2, A kilidini birakti
+[    1.115] C2, A kilidini aldi
+[    1.115] C2 tuketti: 75 <- A (0/6)
+[    1.115] C2, A kilidini birakti
+[    1.125] P1, A kilidini aldi
+[    1.125] P1 uretti: 406 -> A (1/6)
+[    1.125] P1, A kilidini birakti
+[    1.125] C1, A kilidini aldi
+[    1.125] C1 tuketti: 406 <- A (0/6)
+[    1.125] C1, A kilidini birakti
+[    1.125] P2, A kilidini aldi
+[    1.125] P2 uretti: 49 -> A (1/6)
+[    1.125] P2, A kilidini birakti
+[    1.125] C2, A kilidini aldi
+[    1.125] C2 tuketti: 49 <- A (0/6)
+[    1.125] C2, A kilidini birakti
+[    1.135] P1, A kilidini aldi
+[    1.135] P1 uretti: 504 -> A (1/6)
+[    1.135] P1, A kilidini birakti
+[    1.135] C1, A kilidini aldi
+[    1.135] C1 tuketti: 504 <- A (0/6)
+[    1.135] C1, A kilidini birakti
+[    1.135] P2, A kilidini aldi
+[    1.135] P2 uretti: 846 -> A (1/6)
+[    1.135] P2, A kilidini birakti
+[    1.135] C2, A kilidini aldi
+[    1.135] C2 tuketti: 846 <- A (0/6)
+[    1.135] C2, A kilidini birakti
+[    1.145] P1, A kilidini aldi
+[    1.145] P1 uretti: 595 -> A (1/6)
+[    1.145] P1, A kilidini birakti
+[    1.145] C1, A kilidini aldi
+[    1.145] C1 tuketti: 595 <- A (0/6)
+[    1.145] C1, A kilidini birakti
+[    1.145] P2, A kilidini aldi
+[    1.145] P2 uretti: 580 -> A (1/6)
+[    1.145] P2, A kilidini birakti
+[    1.145] C2, A kilidini aldi
+[    1.145] C2 tuketti: 580 <- A (0/6)
+[    1.145] C2, A kilidini birakti
+[    1.155] P1, A kilidini aldi
+[    1.155] P1 uretti: 987 -> A (1/6)
+[    1.155] P1, A kilidini birakti
+[    1.155] C1, A kilidini aldi
+[    1.155] C1 tuketti: 987 <- A (0/6)
+[    1.155] C1, A kilidini birakti
+[    1.155] P2, A kilidini aldi
+[    1.155] P2 uretti: 16 -> A (1/6)
+[    1.155] P2, A kilidini birakti
+[    1.155] C2, A kilidini aldi
+[    1.155] C2 tuketti: 16 <- A (0/6)
+[    1.155] C2, A kilidini birakti
+[    1.165] P1, A kilidini aldi
+[    1.165] P1 uretti: 968 -> A (1/6)
+[    1.165] P1, A kilidini birakti
+[    1.165] C1, A kilidini aldi
+[    1.165] C1 tuketti: 968 <- A (0/6)
+[    1.165] C1, A kilidini birakti
+[    1.165] P2, A kilidini aldi
+[    1.165] P2 uretti: 708 -> A (1/6)
+[    1.165] P2, A kilidini birakti
+[    1.165] C2, A kilidini aldi
+[    1.165] C2 tuketti: 708 <- A (0/6)
+[    1.165] C2, A kilidini birakti
+[    1.175] P1, A kilidini aldi
+[    1.175] P1 uretti: 140 -> A (1/6)
+[    1.175] P1, A kilidini birakti
+[    1.175] P2, A kilidini bekliyor
+[    1.175] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.175] P2 uretti: 781 -> A (2/6)
+[    1.175] P2, A kilidini birakti
+[    1.175] C1, A kilidini aldi
+[    1.175] C1 tuketti: 140 <- A (1/6)
+[    1.175] C1, A kilidini birakti
+[    1.175] C2, A kilidini aldi
+[    1.175] C2 tuketti: 781 <- A (0/6)
+[    1.175] C2, A kilidini birakti
+[    1.185] P1, A kilidini aldi
+[    1.185] P1 uretti: 139 -> A (1/6)
+[    1.185] P1, A kilidini birakti
+[    1.185] P2, A kilidini aldi
+[    1.185] P2 uretti: 108 -> A (2/6)
+[    1.185] C2, A kilidini bekliyor
+[    1.185] P2, A kilidini birakti
+[    1.186] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.186] C2 tuketti: 139 <- A (1/6)
+[    1.186] C2, A kilidini birakti
+[    1.186] C1, A kilidini aldi
+[    1.186] C1 tuketti: 108 <- A (0/6)
+[    1.186] C1, A kilidini birakti
+[    1.196] P1, A kilidini aldi
+[    1.196] P1 uretti: 233 -> A (1/6)
+[    1.196] P1, A kilidini birakti
+[    1.196] C1, A kilidini aldi
+[    1.196] C1 tuketti: 233 <- A (0/6)
+[    1.196] C1, A kilidini birakti
+[    1.196] P2, A kilidini aldi
+[    1.196] P2 uretti: 529 -> A (1/6)
+[    1.196] P2, A kilidini birakti
+[    1.196] C2, A kilidini aldi
+[    1.196] C2 tuketti: 529 <- A (0/6)
+[    1.196] C2, A kilidini birakti
+[    1.206] P1, A kilidini aldi
+[    1.206] P1 uretti: 660 -> A (1/6)
+[    1.206] P1, A kilidini birakti
+[    1.206] C1, A kilidini aldi
+[    1.206] C1 tuketti: 660 <- A (0/6)
+[    1.206] C1, A kilidini birakti
+[    1.206] P2, A kilidini aldi
+[    1.206] P2 uretti: 988 -> A (1/6)
+[    1.206] P2, A kilidini birakti
+[    1.206] C2, A kilidini aldi
+[    1.206] C2 tuketti: 988 <- A (0/6)
+[    1.206] C2, A kilidini birakti
+[    1.216] P1, A kilidini aldi
+[    1.216] P1 uretti: 443 -> A (1/6)
+[    1.216] P1, A kilidini birakti
+[    1.216] C1, A kilidini aldi
+[    1.216] C1 tuketti: 443 <- A (0/6)
+[    1.216] C1, A kilidini birakti
+[    1.216] P2, A kilidini aldi
+[    1.216] P2 uretti: 823 -> A (1/6)
+[    1.216] P2, A kilidini birakti
+[    1.216] C2, A kilidini aldi
+[    1.216] C2 tuketti: 823 <- A (0/6)
+[    1.216] C2, A kilidini birakti
+[    1.226] P1, A kilidini aldi
+[    1.226] P1 uretti: 212 -> A (1/6)
+[    1.226] P1, A kilidini birakti
+[    1.226] C1, A kilidini aldi
+[    1.226] C1 tuketti: 212 <- A (0/6)
+[    1.226] C1, A kilidini birakti
+[    1.226] P2, A kilidini aldi
+[    1.226] P2 uretti: 976 -> A (1/6)
+[    1.226] P2, A kilidini birakti
+[    1.226] C2, A kilidini aldi
+[    1.226] C2 tuketti: 976 <- A (0/6)
+[    1.226] C2, A kilidini birakti
+[    1.236] P1, A kilidini aldi
+[    1.236] P1 uretti: 972 -> A (1/6)
+[    1.236] P1, A kilidini birakti
+[    1.236] C1, A kilidini aldi
+[    1.236] C1 tuketti: 972 <- A (0/6)
+[    1.236] C1, A kilidini birakti
+[    1.236] P2, A kilidini aldi
+[    1.236] P2 uretti: 541 -> A (1/6)
+[    1.236] P2, A kilidini birakti
+[    1.236] C2, A kilidini aldi
+[    1.236] C2 tuketti: 541 <- A (0/6)
+[    1.236] C2, A kilidini birakti
+[    1.246] P1, A kilidini aldi
+[    1.246] P1 uretti: 268 -> A (1/6)
+[    1.246] P1, A kilidini birakti
+[    1.246] C1, A kilidini aldi
+[    1.246] C1 tuketti: 268 <- A (0/6)
+[    1.246] C1, A kilidini birakti
+[    1.246] P2, A kilidini aldi
+[    1.246] P2 uretti: 253 -> A (1/6)
+[    1.246] P2, A kilidini birakti
+[    1.246] C2, A kilidini aldi
+[    1.246] C2 tuketti: 253 <- A (0/6)
+[    1.246] C2, A kilidini birakti
+[    1.256] P1, A kilidini aldi
+[    1.256] P1 uretti: 645 -> A (1/6)
+[    1.256] P1, A kilidini birakti
+[    1.256] C1, A kilidini aldi
+[    1.256] C1 tuketti: 645 <- A (0/6)
+[    1.256] C1, A kilidini birakti
+[    1.256] P2, A kilidini aldi
+[    1.256] P2 uretti: 697 -> A (1/6)
+[    1.256] P2, A kilidini birakti
+[    1.256] C2, A kilidini aldi
+[    1.256] C2 tuketti: 697 <- A (0/6)
+[    1.256] C2, A kilidini birakti
+[    1.266] P1, A kilidini aldi
+[    1.266] P1 uretti: 851 -> A (1/6)
+[    1.266] P1, A kilidini birakti
+[    1.266] P2, A kilidini aldi
+[    1.266] P2 uretti: 840 -> A (2/6)
+[    1.266] P2, A kilidini birakti
+[    1.266] C2, A kilidini bekliyor
+[    1.266] C2, A kilidini aldi (0.1 ms bekledi)
+[    1.266] C2 tuketti: 851 <- A (1/6)
+[    1.266] C2, A kilidini birakti
+[    1.266] C1, A kilidini aldi
+[    1.266] C1 tuketti: 840 <- A (0/6)
+[    1.266] C1, A kilidini birakti
+[    1.276] P1, A kilidini aldi
+[    1.276] P1 uretti: 227 -> A (1/6)
+[    1.276] P1, A kilidini birakti
+[    1.277] P2, A kilidini aldi
+[    1.277] P2 uretti: 302 -> A (2/6)
+[    1.277] P2, A kilidini birakti
+[    1.277] C2, A kilidini aldi
+[    1.277] C2 tuketti: 227 <- A (1/6)
+[    1.277] C2, A kilidini birakti
+[    1.277] C1, A kilidini aldi
+[    1.277] C1 tuketti: 302 <- A (0/6)
+[    1.277] C1, A kilidini birakti
+[    1.287] P1, A kilidini aldi
+[    1.287] P1 uretti: 97 -> A (1/6)
+[    1.287] P1, A kilidini birakti
+[    1.287] P2, A kilidini aldi
+[    1.287] P2 uretti: 392 -> A (2/6)
+[    1.287] P2, A kilidini birakti
+[    1.287] C2, A kilidini bekliyor
+[    1.287] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.287] C2 tuketti: 97 <- A (1/6)
+[    1.287] C2, A kilidini birakti
+[    1.287] C1, A kilidini aldi
+[    1.287] C1 tuketti: 392 <- A (0/6)
+[    1.287] C1, A kilidini birakti
+[    1.297] P1, A kilidini aldi
+[    1.297] P1 uretti: 228 -> A (1/6)
+[    1.297] P1, A kilidini birakti
+[    1.297] P2, A kilidini aldi
+[    1.297] P2 uretti: 70 -> A (2/6)
+[    1.297] P2, A kilidini birakti
+[    1.297] C2, A kilidini aldi
+[    1.297] C2 tuketti: 228 <- A (1/6)
+[    1.297] C2, A kilidini birakti
+[    1.297] C1, A kilidini aldi
+[    1.297] C1 tuketti: 70 <- A (0/6)
+[    1.297] C1, A kilidini birakti
+[    1.307] P1, A kilidini aldi
+[    1.307] P1 uretti: 38 -> A (1/6)
+[    1.307] P1, A kilidini birakti
+[    1.307] P2, A kilidini aldi
+[    1.307] P2 uretti: 609 -> A (2/6)
+[    1.307] P2, A kilidini birakti
+[    1.307] C2, A kilidini aldi
+[    1.307] C2 tuketti: 38 <- A (1/6)
+[    1.307] C2, A kilidini birakti
+[    1.307] C1, A kilidini aldi
+[    1.307] C1 tuketti: 609 <- A (0/6)
+[    1.307] C1, A kilidini birakti
+[    1.317] P1, A kilidini aldi
+[    1.317] P1 uretti: 920 -> A (1/6)
+[    1.317] P1, A kilidini birakti
+[    1.317] P2, A kilidini aldi
+[    1.317] P2 uretti: 621 -> A (2/6)
+[    1.317] P2, A kilidini birakti
+[    1.317] C2, A kilidini aldi
+[    1.317] C2 tuketti: 920 <- A (1/6)
+[    1.317] C2, A kilidini birakti
+[    1.317] C1, A kilidini aldi
+[    1.317] C1 tuketti: 621 <- A (0/6)
+[    1.317] C1, A kilidini birakti
+[    1.327] P2, A kilidini aldi
+[    1.327] P2 uretti: 568 -> A (1/6)
+[    1.327] P2, A kilidini birakti
+[    1.327] P1, A kilidini aldi
+[    1.327] P1 uretti: 771 -> A (2/6)
+[    1.327] P1, A kilidini birakti
+[    1.327] C2, A kilidini aldi
+[    1.327] C2 tuketti: 568 <- A (1/6)
+[    1.327] C2, A kilidini birakti
+[    1.327] C1, A kilidini aldi
+[    1.327] C1 tuketti: 771 <- A (0/6)
+[    1.327] C1, A kilidini birakti
+[    1.337] P2, A kilidini aldi
+[    1.337] P2 uretti: 528 -> A (1/6)
+[    1.337] P2, A kilidini birakti
+[    1.337] P1, A kilidini aldi
+[    1.337] P1 uretti: 943 -> A (2/6)
+[    1.337] P1, A kilidini birakti
+[    1.337] C2, A kilidini aldi
+[    1.337] C2 tuketti: 528 <- A (1/6)
+[    1.337] C2, A kilidini birakti
+[    1.337] C1, A kilidini aldi
+[    1.337] C1 tuketti: 943 <- A (0/6)
+[    1.337] C1, A kilidini birakti
+[    1.347] P2, A kilidini aldi
+[    1.347] P2 uretti: 738 -> A (1/6)
+[    1.347] P2, A kilidini birakti
+[    1.347] P1, A kilidini aldi
+[    1.347] P1 uretti: 979 -> A (2/6)
+[    1.347] P1, A kilidini birakti
+[    1.347] C1, A kilidini aldi
+[    1.347] C1 tuketti: 738 <- A (1/6)
+[    1.347] C1, A kilidini birakti
+[    1.347] C2, A kilidini aldi
+[    1.347] C2 tuketti: 979 <- A (0/6)
+[    1.347] C2, A kilidini birakti
+[    1.357] P2, A kilidini aldi
+[    1.357] P2 uretti: 251 -> A (1/6)
+[    1.357] P2, A kilidini birakti
+[    1.357] P1, A kilidini aldi
+[    1.357] P1 uretti: 51 -> A (2/6)
+[    1.357] P1, A kilidini birakti
+[    1.358] C1, A kilidini aldi
+[    1.358] C1 tuketti: 251 <- A (1/6)
+[    1.358] C1, A kilidini birakti
+[    1.358] C2, A kilidini aldi
+[    1.358] C2 tuketti: 51 <- A (0/6)
+[    1.358] C2, A kilidini birakti
+[    1.368] P2, A kilidini aldi
+[    1.368] P2 uretti: 723 -> A (1/6)
+[    1.368] P2, A kilidini birakti
+[    1.368] P1, A kilidini aldi
+[    1.368] P1 uretti: 13 -> A (2/6)
+[    1.368] P1, A kilidini birakti
+[    1.368] C1, A kilidini aldi
+[    1.368] C1 tuketti: 723 <- A (1/6)
+[    1.368] C1, A kilidini birakti
+[    1.368] C2, A kilidini aldi
+[    1.368] C2 tuketti: 13 <- A (0/6)
+[    1.368] C2, A kilidini birakti
+[    1.378] P2, A kilidini aldi
+[    1.378] P2 uretti: 556 -> A (1/6)
+[    1.378] P2, A kilidini birakti
+[    1.378] P1, A kilidini aldi
+[    1.378] P1 uretti: 470 -> A (2/6)
+[    1.378] P1, A kilidini birakti
+[    1.378] C1, A kilidini aldi
+[    1.378] C1 tuketti: 556 <- A (1/6)
+[    1.378] C1, A kilidini birakti
+[    1.378] C2, A kilidini aldi
+[    1.378] C2 tuketti: 470 <- A (0/6)
+[    1.378] C2, A kilidini birakti
+[    1.388] P2, A kilidini aldi
+[    1.388] P2 uretti: 947 -> A (1/6)
+[    1.388] P2, A kilidini birakti
+[    1.388] P1, A kilidini aldi
+[    1.388] P1 uretti: 37 -> A (2/6)
+[    1.388] P1, A kilidini birakti
+[    1.388] C1, A kilidini aldi
+[    1.388] C1 tuketti: 947 <- A (1/6)
+[    1.388] C1, A kilidini birakti
+[    1.388] C2, A kilidini aldi
+[    1.388] C2 tuketti: 37 <- A (0/6)
+[    1.388] C2, A kilidini birakti
+[    1.398] P2, A kilidini aldi
+[    1.398] P2 uretti: 759 -> A (1/6)
+[    1.398] P2, A kilidini birakti
+[    1.398] P1, A kilidini aldi
+[    1.398] P1 uretti: 928 -> A (2/6)
+[    1.398] P1, A kilidini birakti
+[    1.398] C1, A kilidini aldi
+[    1.398] C1 tuketti: 759 <- A (1/6)
+[    1.398] C1, A kilidini birakti
+[    1.398] C2, A kilidini aldi
+[    1.398] C2 tuketti: 928 <- A (0/6)
+[    1.398] C2, A kilidini birakti
+[    1.408] P2, A kilidini aldi
+[    1.408] P2 uretti: 859 -> A (1/6)
+[    1.408] P2, A kilidini birakti
+[    1.408] P1, A kilidini aldi
+[    1.408] P1 uretti: 895 -> A (2/6)
+[    1.408] P1, A kilidini birakti
+[    1.408] C1, A kilidini aldi
+[    1.408] C1 tuketti: 859 <- A (1/6)
+[    1.408] C2, A kilidini bekliyor
+[    1.408] C1, A kilidini birakti
+[    1.408] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.408] C2 tuketti: 895 <- A (0/6)
+[    1.408] C2, A kilidini birakti
+[    1.418] P2, A kilidini aldi
+[    1.418] P2 uretti: 346 -> A (1/6)
+[    1.418] P2, A kilidini birakti
+[    1.418] P1, A kilidini aldi
+[    1.418] P1 uretti: 484 -> A (2/6)
+[    1.418] P1, A kilidini birakti
+[    1.418] C2, A kilidini aldi
+[    1.418] C2 tuketti: 346 <- A (1/6)
+[    1.418] C2, A kilidini birakti
+[    1.418] C1, A kilidini bekliyor
+[    1.418] C1, A kilidini aldi (0.0 ms bekledi)
+[    1.418] C1 tuketti: 484 <- A (0/6)
+[    1.418] C1, A kilidini birakti
+[    1.428] P2, A kilidini aldi
+[    1.428] P2 uretti: 126 -> A (1/6)
+[    1.428] P2, A kilidini birakti
+[    1.428] P1, A kilidini aldi
+[    1.428] P1 uretti: 375 -> A (2/6)
+[    1.428] P1, A kilidini birakti
+[    1.428] C2, A kilidini aldi
+[    1.428] C2 tuketti: 126 <- A (1/6)
+[    1.428] C2, A kilidini birakti
+[    1.428] C1, A kilidini aldi
+[    1.428] C1 tuketti: 375 <- A (0/6)
+[    1.428] C1, A kilidini birakti
+[    1.438] P2, A kilidini aldi
+[    1.438] P1, A kilidini bekliyor
+[    1.438] P2 uretti: 673 -> A (1/6)
+[    1.438] P2, A kilidini birakti
+[    1.438] P1, A kilidini aldi (0.1 ms bekledi)
+[    1.438] P1 uretti: 704 -> A (2/6)
+[    1.438] P1, A kilidini birakti
+[    1.439] C2, A kilidini aldi
+[    1.439] C2 tuketti: 673 <- A (1/6)
+[    1.439] C2, A kilidini birakti
+[    1.439] C1, A kilidini bekliyor
+[    1.439] C1, A kilidini aldi (0.0 ms bekledi)
+[    1.439] C1 tuketti: 704 <- A (0/6)
+[    1.439] C1, A kilidini birakti
+[    1.449] P2, A kilidini aldi
+[    1.449] P2 uretti: 266 -> A (1/6)
+[    1.449] P2, A kilidini birakti
+[    1.449] C2, A kilidini aldi
+[    1.449] C2 tuketti: 266 <- A (0/6)
+[    1.449] C2, A kilidini birakti
+[    1.449] P1, A kilidini bekliyor
+[    1.449] P1, A kilidini aldi (0.0 ms bekledi)
+[    1.449] P1 uretti: 689 -> A (1/6)
+[    1.449] P1, A kilidini birakti
+[    1.449] C1, A kilidini aldi
+[    1.449] C1 tuketti: 689 <- A (0/6)
+[    1.449] C1, A kilidini birakti
+[    1.459] P2, A kilidini aldi
+[    1.459] P2 uretti: 625 -> A (1/6)
+[    1.459] P2, A kilidini birakti
+[    1.459] C2, A kilidini aldi
+[    1.459] C2 tuketti: 625 <- A (0/6)
+[    1.459] C2, A kilidini birakti
+[    1.459] P1, A kilidini aldi
+[    1.459] P1 uretti: 199 -> A (1/6)
+[    1.459] P1, A kilidini birakti
+[    1.459] C1, A kilidini aldi
+[    1.459] C1 tuketti: 199 <- A (0/6)
+[    1.459] C1, A kilidini birakti
+[    1.469] P2, A kilidini aldi
+[    1.469] P2 uretti: 2 -> A (1/6)
+[    1.469] P2, A kilidini birakti
+[    1.469] P1, A kilidini bekliyor
+[    1.469] P1, A kilidini aldi (0.0 ms bekledi)
+[    1.469] C2, A kilidini bekliyor
+[    1.469] P1 uretti: 125 -> A (2/6)
+[    1.469] P1, A kilidini birakti
+[    1.469] C2, A kilidini aldi (0.1 ms bekledi)
+[    1.469] C2 tuketti: 2 <- A (1/6)
+[    1.469] C2, A kilidini birakti
+[    1.469] C1, A kilidini aldi
+[    1.469] C1 tuketti: 125 <- A (0/6)
+[    1.469] C1, A kilidini birakti
+[    1.479] P2, A kilidini aldi
+[    1.479] P2 uretti: 737 -> A (1/6)
+[    1.479] P2, A kilidini birakti
+[    1.479] P1, A kilidini aldi
+[    1.479] P1 uretti: 714 -> A (2/6)
+[    1.479] P1, A kilidini birakti
+[    1.479] C2, A kilidini aldi
+[    1.479] C2 tuketti: 737 <- A (1/6)
+[    1.479] C2, A kilidini birakti
+[    1.479] C1, A kilidini aldi
+[    1.479] C1 tuketti: 714 <- A (0/6)
+[    1.479] C1, A kilidini birakti
+[    1.489] P2, A kilidini aldi
+[    1.489] P2 uretti: 662 -> A (1/6)
+[    1.489] P2, A kilidini birakti
+[    1.489] P1, A kilidini aldi
+[    1.489] P1 uretti: 955 -> A (2/6)
+[    1.489] P1, A kilidini birakti
+[    1.489] C2, A kilidini aldi
+[    1.489] C2 tuketti: 662 <- A (1/6)
+[    1.489] C2, A kilidini birakti
+[    1.489] C1, A kilidini aldi
+[    1.489] C1 tuketti: 955 <- A (0/6)
+[    1.489] C1, A kilidini birakti
+[    1.499] P2, A kilidini aldi
+[    1.499] P2 uretti: 611 -> A (1/6)
+[    1.499] P2, A kilidini birakti
+[    1.499] P1, A kilidini aldi
+[    1.499] P1 uretti: 368 -> A (2/6)
+[    1.499] P1, A kilidini birakti
+[    1.499] C1, A kilidini aldi
+[    1.499] C1 tuketti: 611 <- A (1/6)
+[    1.499] C1, A kilidini birakti
+[    1.499] C2, A kilidini aldi
+[    1.499] C2 tuketti: 368 <- A (0/6)
+[    1.499] C2, A kilidini birakti
+[    1.509] P2, A kilidini aldi
+[    1.509] P2 uretti: 4 -> A (1/6)
+[    1.509] P2, A kilidini birakti
+[    1.509] P1, A kilidini aldi
+[    1.509] P1 uretti: 6 -> A (2/6)
+[    1.509] P1, A kilidini birakti
+[    1.509] C1, A kilidini aldi
+[    1.509] C1 tuketti: 4 <- A (1/6)
+[    1.509] C1, A kilidini birakti
+[    1.509] C2, A kilidini aldi
+[    1.509] C2 tuketti: 6 <- A (0/6)
+[    1.509] C2, A kilidini birakti
+[    1.519] P2, A kilidini aldi
+[    1.519] P2 uretti: 728 -> A (1/6)
+[    1.519] P2, A kilidini birakti
+[    1.519] P1, A kilidini aldi
+[    1.519] P1 uretti: 496 -> A (2/6)
+[    1.519] P1, A kilidini birakti
+[    1.520] C1, A kilidini aldi
+[    1.520] C1 tuketti: 728 <- A (1/6)
+[    1.520] C1, A kilidini birakti
+[    1.520] C2, A kilidini aldi
+[    1.520] C2 tuketti: 496 <- A (0/6)
+[    1.520] C2, A kilidini birakti
+[    1.530] P2, A kilidini aldi
+[    1.530] P2 uretti: 378 -> A (1/6)
+[    1.530] P2, A kilidini birakti
+[    1.530] C1, A kilidini aldi
+[    1.530] C1 tuketti: 378 <- A (0/6)
+[    1.530] C1, A kilidini birakti
+[    1.530] P1, A kilidini aldi
+[    1.530] P1 uretti: 814 -> A (1/6)
+[    1.530] P1, A kilidini birakti
+[    1.530] C2, A kilidini aldi
+[    1.530] C2 tuketti: 814 <- A (0/6)
+[    1.530] C2, A kilidini birakti
+[    1.540] P2, A kilidini aldi
+[    1.540] P2 uretti: 356 -> A (1/6)
+[    1.540] P2, A kilidini birakti
+[    1.540] C1, A kilidini aldi
+[    1.540] C1 tuketti: 356 <- A (0/6)
+[    1.540] C1, A kilidini birakti
+[    1.540] P1, A kilidini aldi
+[    1.540] P1 uretti: 211 -> A (1/6)
+[    1.540] P1, A kilidini birakti
+[    1.540] C2, A kilidini aldi
+[    1.540] C2 tuketti: 211 <- A (0/6)
+[    1.540] C2, A kilidini birakti
+[    1.550] P2, A kilidini aldi
+[    1.550] P2 uretti: 308 -> A (1/6)
+[    1.550] P2, A kilidini birakti
+[    1.550] C1, A kilidini aldi
+[    1.550] C1 tuketti: 308 <- A (0/6)
+[    1.550] C1, A kilidini birakti
+[    1.550] P1, A kilidini aldi
+[    1.550] P1 uretti: 114 -> A (1/6)
+[    1.550] P1, A kilidini birakti
+[    1.550] C2, A kilidini aldi
+[    1.550] C2 tuketti: 114 <- A (0/6)
+[    1.550] C2, A kilidini birakti
+[    1.560] P2, A kilidini aldi
+[    1.560] P2 uretti: 938 -> A (1/6)
+[    1.560] P2, A kilidini birakti
+[    1.560] C1, A kilidini aldi
+[    1.560] C1 tuketti: 938 <- A (0/6)
+[    1.560] C1, A kilidini birakti
+[    1.560] P1, A kilidini aldi
+[    1.560] P1 uretti: 553 -> A (1/6)
+[    1.560] P1, A kilidini birakti
+[    1.560] C2, A kilidini aldi
+[    1.560] C2 tuketti: 553 <- A (0/6)
+[    1.560] C2, A kilidini birakti
+[    1.570] P2, A kilidini aldi
+[    1.570] P2 uretti: 328 -> A (1/6)
+[    1.570] P2, A kilidini birakti
+[    1.570] C1, A kilidini aldi
+[    1.570] C1 tuketti: 328 <- A (0/6)
+[    1.570] C1, A kilidini birakti
+[    1.570] P1, A kilidini aldi
+[    1.570] P1 uretti: 104 -> A (1/6)
+[    1.570] P1, A kilidini birakti
+[    1.570] C2, A kilidini aldi
+[    1.570] C2 tuketti: 104 <- A (0/6)
+[    1.570] C2, A kilidini birakti
+[    1.580] P2, A kilidini aldi
+[    1.580] P2 uretti: 434 -> A (1/6)
+[    1.580] P2, A kilidini birakti
+[    1.580] C1, A kilidini aldi
+[    1.580] C1 tuketti: 434 <- A (0/6)
+[    1.580] C1, A kilidini birakti
+[    1.580] P1, A kilidini aldi
+[    1.580] P1 uretti: 629 -> A (1/6)
+[    1.580] P1, A kilidini birakti
+[    1.580] C2, A kilidini aldi
+[    1.580] C2 tuketti: 629 <- A (0/6)
+[    1.580] C2, A kilidini birakti
+[    1.590] P2, A kilidini aldi
+[    1.590] P2 uretti: 816 -> A (1/6)
+[    1.590] P2, A kilidini birakti
+[    1.590] C1, A kilidini aldi
+[    1.590] C1 tuketti: 816 <- A (0/6)
+[    1.590] C1, A kilidini birakti
+[    1.591] P1, A kilidini aldi
+[    1.591] P1 uretti: 300 -> A (1/6)
+[    1.591] P1, A kilidini birakti
+[    1.591] C2, A kilidini aldi
+[    1.591] C2 tuketti: 300 <- A (0/6)
+[    1.591] C2, A kilidini birakti
+[    1.601] P2, A kilidini aldi
+[    1.601] P2 uretti: 889 -> A (1/6)
+[    1.601] P2, A kilidini birakti
+[    1.601] C1, A kilidini aldi
+[    1.601] C1 tuketti: 889 <- A (0/6)
+[    1.601] C1, A kilidini birakti
+[    1.601] P1, A kilidini aldi
+[    1.601] P1 uretti: 249 -> A (1/6)
+[    1.601] P1, A kilidini birakti
+[    1.601] C2, A kilidini aldi
+[    1.601] C2 tuketti: 249 <- A (0/6)
+[    1.601] C2, A kilidini birakti
+[    1.611] P2, A kilidini aldi
+[    1.611] P2 uretti: 47 -> A (1/6)
+[    1.611] P2, A kilidini birakti
+[    1.611] C1, A kilidini aldi
+[    1.611] C1 tuketti: 47 <- A (0/6)
+[    1.611] C1, A kilidini birakti
+[    1.611] P1, A kilidini aldi
+[    1.611] P1 uretti: 139 -> A (1/6)
+[    1.611] P1, A kilidini birakti
+[    1.611] C2, A kilidini aldi
+[    1.611] C2 tuketti: 139 <- A (0/6)
+[    1.611] C2, A kilidini birakti
+[    1.621] P2, A kilidini aldi
+[    1.621] P2 uretti: 437 -> A (1/6)
+[    1.621] P2, A kilidini birakti
+[    1.621] C1, A kilidini aldi
+[    1.621] C1 tuketti: 437 <- A (0/6)
+[    1.621] C1, A kilidini birakti
+[    1.621] P1, A kilidini aldi
+[    1.621] P1 uretti: 241 -> A (1/6)
+[    1.621] P1, A kilidini birakti
+[    1.621] C2, A kilidini aldi
+[    1.621] C2 tuketti: 241 <- A (0/6)
+[    1.621] C2, A kilidini birakti
+[    1.631] P2, A kilidini aldi
+[    1.631] P2 uretti: 890 -> A (1/6)
+[    1.631] P2, A kilidini birakti
+[    1.631] C1, A kilidini aldi
+[    1.631] C1 tuketti: 890 <- A (0/6)
+[    1.631] C1, A kilidini birakti
+[    1.631] P1, A kilidini aldi
+[    1.631] P1 uretti: 255 -> A (1/6)
+[    1.631] P1, A kilidini birakti
+[    1.631] C2, A kilidini aldi
+[    1.631] C2 tuketti: 255 <- A (0/6)
+[    1.631] C2, A kilidini birakti
+[    1.641] P2, A kilidini aldi
+[    1.641] P2 uretti: 81 -> A (1/6)
+[    1.641] P2, A kilidini birakti
+[    1.641] C1, A kilidini aldi
+[    1.641] C1 tuketti: 81 <- A (0/6)
+[    1.641] C1, A kilidini birakti
+[    1.641] P1, A kilidini aldi
+[    1.641] P1 uretti: 147 -> A (1/6)
+[    1.641] P1, A kilidini birakti
+[    1.641] C2, A kilidini aldi
+[    1.641] C2 tuketti: 147 <- A (0/6)
+[    1.641] C2, A kilidini birakti
+[    1.651] P2, A kilidini aldi
+[    1.651] P2 uretti: 160 -> A (1/6)
+[    1.651] P2, A kilidini birakti
+[    1.651] C1, A kilidini aldi
+[    1.651] C1 tuketti: 160 <- A (0/6)
+[    1.651] C1, A kilidini birakti
+[    1.651] P1, A kilidini aldi
+[    1.651] P1 uretti: 339 -> A (1/6)
+[    1.651] P1, A kilidini birakti
+[    1.651] C2, A kilidini aldi
+[    1.651] C2 tuketti: 339 <- A (0/6)
+[    1.651] C2, A kilidini birakti
+[    1.661] P2, A kilidini aldi
+[    1.661] P2 uretti: 564 -> A (1/6)
+[    1.661] P2, A kilidini birakti
+[    1.661] C1, A kilidini aldi
+[    1.661] C1 tuketti: 564 <- A (0/6)
+[    1.661] C1, A kilidini birakti
+[    1.661] P1, A kilidini aldi
+[    1.661] P1 uretti: 153 -> A (1/6)
+[    1.661] P1, A kilidini birakti
+[    1.662] C2, A kilidini aldi
+[    1.662] C2 tuketti: 153 <- A (0/6)
+[    1.662] C2, A kilidini birakti
+[    1.672] P2, A kilidini aldi
+[    1.672] P2 uretti: 450 -> A (1/6)
+[    1.672] P2, A kilidini birakti
+[    1.672] C1, A kilidini aldi
+[    1.672] C1 tuketti: 450 <- A (0/6)
+[    1.672] C1, A kilidini birakti
+[    1.672] P1, A kilidini bekliyor
+[    1.672] P1, A kilidini aldi (0.0 ms bekledi)
+[    1.672] P1 uretti: 232 -> A (1/6)
+[    1.672] P1, A kilidini birakti
+[    1.672] C2, A kilidini aldi
+[    1.672] C2 tuketti: 232 <- A (0/6)
+[    1.672] C2, A kilidini birakti
+[    1.682] P1, A kilidini aldi
+[    1.682] P1 uretti: 481 -> A (1/6)
+[    1.682] P1, A kilidini birakti
+[    1.682] P2, A kilidini aldi
+[    1.682] P2 uretti: 979 -> A (2/6)
+[    1.682] P2, A kilidini birakti
+[    1.682] C1, A kilidini aldi
+[    1.682] C1 tuketti: 481 <- A (1/6)
+[    1.682] C1, A kilidini birakti
+[    1.682] C2, A kilidini aldi
+[    1.682] C2 tuketti: 979 <- A (0/6)
+[    1.682] C2, A kilidini birakti
+[    1.692] P1, A kilidini aldi
+[    1.692] P1 uretti: 10 -> A (1/6)
+[    1.692] P1, A kilidini birakti
+[    1.692] P2, A kilidini aldi
+[    1.692] P2 uretti: 792 -> A (2/6)
+[    1.692] P2, A kilidini birakti
+[    1.692] C2, A kilidini aldi
+[    1.692] C2 tuketti: 10 <- A (1/6)
+[    1.692] C2, A kilidini birakti
+[    1.692] C1, A kilidini aldi
+[    1.692] C1 tuketti: 792 <- A (0/6)
+[    1.692] C1, A kilidini birakti
+[    1.702] P2, A kilidini aldi
+[    1.702] P1, A kilidini bekliyor
+[    1.702] P2 uretti: 716 -> A (1/6)
+[    1.702] P2, A kilidini birakti
+[    1.702] P1, A kilidini aldi (0.0 ms bekledi)
+[    1.702] P1 uretti: 292 -> A (2/6)
+[    1.702] P1, A kilidini birakti
+[    1.702] C1, A kilidini aldi
+[    1.702] C1 tuketti: 716 <- A (1/6)
+[    1.702] C1, A kilidini birakti
+[    1.702] C2, A kilidini aldi
+[    1.702] C2 tuketti: 292 <- A (0/6)
+[    1.702] C2, A kilidini birakti
+[    1.712] P2, A kilidini aldi
+[    1.712] P2 uretti: 35 -> A (1/6)
+[    1.712] P1, A kilidini bekliyor
+[    1.712] P2, A kilidini birakti
+[    1.712] P1, A kilidini aldi (0.1 ms bekledi)
+[    1.712] P1 uretti: 224 -> A (2/6)
+[    1.712] P1, A kilidini birakti
+[    1.712] C1, A kilidini bekliyor
+[    1.712] C1, A kilidini aldi (0.0 ms bekledi)
+[    1.712] C1 tuketti: 35 <- A (1/6)
+[    1.712] C1, A kilidini birakti
+[    1.712] C2, A kilidini aldi
+[    1.712] C2 tuketti: 224 <- A (0/6)
+[    1.712] C2, A kilidini birakti
+[    1.722] P2, A kilidini aldi
+[    1.722] P2 uretti: 427 -> A (1/6)
+[    1.722] P2, A kilidini birakti
+[    1.722] P1, A kilidini aldi
+[    1.722] P1 uretti: 97 -> A (2/6)
+[    1.722] P1, A kilidini birakti
+[    1.722] C2, A kilidini aldi
+[    1.722] C2 tuketti: 427 <- A (1/6)
+[    1.722] C2, A kilidini birakti
+[    1.722] C1, A kilidini aldi
+[    1.722] C1 tuketti: 97 <- A (0/6)
+[    1.722] C1, A kilidini birakti
+[    1.732] P2, A kilidini aldi
+[    1.732] P2 uretti: 109 -> A (1/6)
+[    1.732] P2, A kilidini birakti
+[    1.732] P1, A kilidini aldi
+[    1.732] P1 uretti: 253 -> A (2/6)
+[    1.732] P1, A kilidini birakti
+[    1.732] C2, A kilidini aldi
+[    1.732] C1, A kilidini bekliyor
+[    1.732] C2 tuketti: 109 <- A (1/6)
+[    1.732] C2, A kilidini birakti
+[    1.732] C1, A kilidini aldi (0.0 ms bekledi)
+[    1.732] C1 tuketti: 253 <- A (0/6)
+[    1.732] C1, A kilidini birakti
+[    1.743] P2, A kilidini aldi
+[    1.743] P2 uretti: 7 -> A (1/6)
+[    1.743] P2, A kilidini birakti
+[    1.743] C2, A kilidini aldi
+[    1.743] C2 tuketti: 7 <- A (0/6)
+[    1.743] C2, A kilidini birakti
+[    1.743] P1, A kilidini bekliyor
+[    1.743] P1, A kilidini aldi (0.1 ms bekledi)
+[    1.743] P1 uretti: 571 -> A (1/6)
+[    1.743] P1, A kilidini birakti
+[    1.743] C1, A kilidini aldi
+[    1.743] C1 tuketti: 571 <- A (0/6)
+[    1.743] C1, A kilidini birakti
+[    1.753] P1, A kilidini aldi
+[    1.753] P1 uretti: 502 -> A (1/6)
+[    1.753] P1, A kilidini birakti
+[    1.753] P2, A kilidini aldi
+[    1.753] P2 uretti: 294 -> A (2/6)
+[    1.753] P2, A kilidini birakti
+[    1.753] C1, A kilidini aldi
+[    1.753] C1 tuketti: 502 <- A (1/6)
+[    1.753] C2, A kilidini bekliyor
+[    1.753] C1, A kilidini birakti
+[    1.753] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.753] C2 tuketti: 294 <- A (0/6)
+[    1.753] C2, A kilidini birakti
+[    1.763] P2, A kilidini aldi
+[    1.763] P2 uretti: 417 -> A (1/6)
+[    1.763] P2, A kilidini birakti
+[    1.763] P1, A kilidini aldi
+[    1.763] P1 uretti: 695 -> A (2/6)
+[    1.763] P1, A kilidini birakti
+[    1.763] C1, A kilidini aldi
+[    1.763] C1 tuketti: 417 <- A (1/6)
+[    1.763] C1, A kilidini birakti
+[    1.763] C2, A kilidini bekliyor
+[    1.763] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.763] C2 tuketti: 695 <- A (0/6)
+[    1.763] C2, A kilidini birakti
+[    1.773] P2, A kilidini aldi
+[    1.773] P2 uretti: 193 -> A (1/6)
+[    1.773] P2, A kilidini birakti
+[    1.773] P1, A kilidini aldi
+[    1.773] P1 uretti: 20 -> A (2/6)
+[    1.773] P1, A kilidini birakti
+[    1.773] C2, A kilidini aldi
+[    1.773] C2 tuketti: 193 <- A (1/6)
+[    1.773] C2, A kilidini birakti
+[    1.773] C1, A kilidini aldi
+[    1.773] C1 tuketti: 20 <- A (0/6)
+[    1.773] C1, A kilidini birakti
+[    1.783] P1, A kilidini aldi
+[    1.783] P1 uretti: 779 -> A (1/6)
+[    1.783] P1, A kilidini birakti
+[    1.783] P2, A kilidini aldi
+[    1.783] P2 uretti: 998 -> A (2/6)
+[    1.783] P2, A kilidini birakti
+[    1.783] C2, A kilidini aldi
+[    1.783] C2 tuketti: 779 <- A (1/6)
+[    1.783] C2, A kilidini birakti
+[    1.783] C1, A kilidini aldi
+[    1.783] C1 tuketti: 998 <- A (0/6)
+[    1.783] C1, A kilidini birakti
+[    1.793] P1, A kilidini aldi
+[    1.793] P1 uretti: 63 -> A (1/6)
+[    1.793] P1, A kilidini birakti
+[    1.793] P2, A kilidini aldi
+[    1.793] P2 uretti: 425 -> A (2/6)
+[    1.793] P2, A kilidini birakti
+[    1.793] C2, A kilidini aldi
+[    1.793] C2 tuketti: 63 <- A (1/6)
+[    1.793] C2, A kilidini birakti
+[    1.793] C1, A kilidini aldi
+[    1.793] C1 tuketti: 425 <- A (0/6)
+[    1.793] C1, A kilidini birakti
+[    1.803] P1, A kilidini aldi
+[    1.803] P1 uretti: 674 -> A (1/6)
+[    1.803] P1, A kilidini birakti
+[    1.803] P2, A kilidini aldi
+[    1.803] P2 uretti: 698 -> A (2/6)
+[    1.803] P2, A kilidini birakti
+[    1.803] C2, A kilidini aldi
+[    1.803] C2 tuketti: 674 <- A (1/6)
+[    1.803] C2, A kilidini birakti
+[    1.804] C1, A kilidini aldi
+[    1.804] C1 tuketti: 698 <- A (0/6)
+[    1.804] C1, A kilidini birakti
+[    1.814] P1, A kilidini aldi
+[    1.814] P1 uretti: 450 -> A (1/6)
+[    1.814] P1, A kilidini birakti
+[    1.814] P2, A kilidini aldi
+[    1.814] P2 uretti: 639 -> A (2/6)
+[    1.814] P2, A kilidini birakti
+[    1.814] C2, A kilidini aldi
+[    1.814] C2 tuketti: 450 <- A (1/6)
+[    1.814] C2, A kilidini birakti
+[    1.814] C1, A kilidini aldi
+[    1.814] C1 tuketti: 639 <- A (0/6)
+[    1.814] C1, A kilidini birakti
+[    1.824] P1, A kilidini aldi
+[    1.824] P1 uretti: 970 -> A (1/6)
+[    1.824] P1, A kilidini birakti
+[    1.824] C2, A kilidini aldi
+[    1.824] C2 tuketti: 970 <- A (0/6)
+[    1.824] C2, A kilidini birakti
+[    1.824] P2, A kilidini bekliyor
+[    1.824] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.824] P2 uretti: 344 -> A (1/6)
+[    1.824] P2, A kilidini birakti
+[    1.824] C1, A kilidini aldi
+[    1.824] C1 tuketti: 344 <- A (0/6)
+[    1.824] C1, A kilidini birakti
+[    1.834] P1, A kilidini aldi
+[    1.834] P1 uretti: 702 -> A (1/6)
+[    1.834] P1, A kilidini birakti
+[    1.834] P2, A kilidini aldi
+[    1.834] P2 uretti: 381 -> A (2/6)
+[    1.834] P2, A kilidini birakti
+[    1.834] C2, A kilidini bekliyor
+[    1.834] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.834] C2 tuketti: 702 <- A (1/6)
+[    1.834] C2, A kilidini birakti
+[    1.834] C1, A kilidini aldi
+[    1.834] C1 tuketti: 381 <- A (0/6)
+[    1.834] C1, A kilidini birakti
+[    1.844] P1, A kilidini aldi
+[    1.844] P1 uretti: 95 -> A (1/6)
+[    1.844] P1, A kilidini birakti
+[    1.844] C2, A kilidini aldi
+[    1.844] C2 tuketti: 95 <- A (0/6)
+[    1.844] C2, A kilidini birakti
+[    1.844] P2, A kilidini aldi
+[    1.844] P2 uretti: 226 -> A (1/6)
+[    1.844] P2, A kilidini birakti
+[    1.844] C1, A kilidini aldi
+[    1.844] C1 tuketti: 226 <- A (0/6)
+[    1.844] C1, A kilidini birakti
+[    1.854] P1, A kilidini aldi
+[    1.854] P1 uretti: 353 -> A (1/6)
+[    1.854] P1, A kilidini birakti
+[    1.854] C1, A kilidini aldi
+[    1.854] C1 tuketti: 353 <- A (0/6)
+[    1.854] C1, A kilidini birakti
+[    1.854] P2, A kilidini bekliyor
+[    1.854] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.854] P2 uretti: 872 -> A (1/6)
+[    1.854] P2, A kilidini birakti
+[    1.854] C2, A kilidini aldi
+[    1.854] C2 tuketti: 872 <- A (0/6)
+[    1.854] C2, A kilidini birakti
+[    1.864] P1, A kilidini aldi
+[    1.864] P1 uretti: 721 -> A (1/6)
+[    1.864] P1, A kilidini birakti
+[    1.864] C1, A kilidini aldi
+[    1.864] C1 tuketti: 721 <- A (0/6)
+[    1.864] C1, A kilidini birakti
+[    1.864] P2, A kilidini aldi
+[    1.864] P2 uretti: 415 -> A (1/6)
+[    1.864] P2, A kilidini birakti
+[    1.864] C2, A kilidini aldi
+[    1.864] C2 tuketti: 415 <- A (0/6)
+[    1.864] C2, A kilidini birakti
+[    1.874] P1, A kilidini aldi
+[    1.874] P1 uretti: 427 -> A (1/6)
+[    1.874] P1, A kilidini birakti
+[    1.874] P2, A kilidini aldi
+[    1.874] P2 uretti: 483 -> A (2/6)
+[    1.874] P2, A kilidini birakti
+[    1.874] C2, A kilidini aldi
+[    1.874] C2 tuketti: 427 <- A (1/6)
+[    1.874] C2, A kilidini birakti
+[    1.874] C1, A kilidini aldi
+[    1.874] C1 tuketti: 483 <- A (0/6)
+[    1.874] C1, A kilidini birakti
+[    1.884] P1, A kilidini aldi
+[    1.884] P1 uretti: 335 -> A (1/6)
+[    1.884] P2, A kilidini bekliyor
+[    1.885] P1, A kilidini birakti
+[    1.885] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.885] P2 uretti: 184 -> A (2/6)
+[    1.885] P2, A kilidini birakti
+[    1.885] C2, A kilidini aldi
+[    1.885] C2 tuketti: 335 <- A (1/6)
+[    1.885] C2, A kilidini birakti
+[    1.885] C1, A kilidini aldi
+[    1.885] C1 tuketti: 184 <- A (0/6)
+[    1.885] C1, A kilidini birakti
+[    1.895] P1, A kilidini aldi
+[    1.895] P1 uretti: 619 -> A (1/6)
+[    1.895] P1, A kilidini birakti
+[    1.895] P2, A kilidini aldi
+[    1.895] P2 uretti: 164 -> A (2/6)
+[    1.895] P2, A kilidini birakti
+[    1.895] C2, A kilidini aldi
+[    1.895] C2 tuketti: 619 <- A (1/6)
+[    1.895] C2, A kilidini birakti
+[    1.895] C1, A kilidini aldi
+[    1.895] C1 tuketti: 164 <- A (0/6)
+[    1.895] C1, A kilidini birakti
+[    1.905] P1, A kilidini aldi
+[    1.905] P1 uretti: 638 -> A (1/6)
+[    1.905] P1, A kilidini birakti
+[    1.905] P2, A kilidini aldi
+[    1.905] P2 uretti: 238 -> A (2/6)
+[    1.905] C2, A kilidini bekliyor
+[    1.905] P2, A kilidini birakti
+[    1.905] C2, A kilidini aldi (0.0 ms bekledi)
+[    1.905] C2 tuketti: 638 <- A (1/6)
+[    1.905] C2, A kilidini birakti
+[    1.905] C1, A kilidini aldi
+[    1.905] C1 tuketti: 238 <- A (0/6)
+[    1.905] C1, A kilidini birakti
+[    1.915] P2, A kilidini aldi
+[    1.915] P2 uretti: 99 -> A (1/6)
+[    1.915] P2, A kilidini birakti
+[    1.915] P1, A kilidini aldi
+[    1.915] P1 uretti: 516 -> A (2/6)
+[    1.915] P1, A kilidini birakti
+[    1.915] C2, A kilidini aldi
+[    1.915] C2 tuketti: 99 <- A (1/6)
+[    1.915] C2, A kilidini birakti
+[    1.915] C1, A kilidini aldi
+[    1.915] C1 tuketti: 516 <- A (0/6)
+[    1.915] C1, A kilidini birakti
+[    1.925] P2, A kilidini aldi
+[    1.925] P2 uretti: 601 -> A (1/6)
+[    1.925] P2, A kilidini birakti
+[    1.925] P1, A kilidini aldi
+[    1.925] P1 uretti: 410 -> A (2/6)
+[    1.925] P1, A kilidini birakti
+[    1.925] C2, A kilidini aldi
+[    1.925] C2 tuketti: 601 <- A (1/6)
+[    1.925] C2, A kilidini birakti
+[    1.925] C1, A kilidini bekliyor
+[    1.925] C1, A kilidini aldi (0.0 ms bekledi)
+[    1.925] C1 tuketti: 410 <- A (0/6)
+[    1.925] C1, A kilidini birakti
+[    1.935] P2, A kilidini aldi
+[    1.935] P1, A kilidini bekliyor
+[    1.935] P2 uretti: 457 -> A (1/6)
+[    1.935] P2, A kilidini birakti
+[    1.935] P1, A kilidini aldi (0.1 ms bekledi)
+[    1.935] P1 uretti: 649 -> A (2/6)
+[    1.935] P1, A kilidini birakti
+[    1.935] C2, A kilidini aldi
+[    1.935] C2 tuketti: 457 <- A (1/6)
+[    1.935] C2, A kilidini birakti
+[    1.935] C1, A kilidini aldi
+[    1.935] C1 tuketti: 649 <- A (0/6)
+[    1.935] C1, A kilidini birakti
+[    1.945] P1, A kilidini aldi
+[    1.945] P2, A kilidini bekliyor
+[    1.945] P1 uretti: 910 -> A (1/6)
+[    1.945] P1, A kilidini birakti
+[    1.945] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.945] P2 uretti: 819 -> A (2/6)
+[    1.945] P2, A kilidini birakti
+[    1.945] C2, A kilidini aldi
+[    1.945] C2 tuketti: 910 <- A (1/6)
+[    1.945] C2, A kilidini birakti
+[    1.945] C1, A kilidini aldi
+[    1.945] C1 tuketti: 819 <- A (0/6)
+[    1.945] C1, A kilidini birakti
+[    1.955] P1, A kilidini aldi
+[    1.955] P1 uretti: 212 -> A (1/6)
+[    1.955] P1, A kilidini birakti
+[    1.955] C1, A kilidini aldi
+[    1.955] C1 tuketti: 212 <- A (0/6)
+[    1.955] C1, A kilidini birakti
+[    1.955] P2, A kilidini aldi
+[    1.955] P2 uretti: 433 -> A (1/6)
+[    1.955] P2, A kilidini birakti
+[    1.955] C2, A kilidini aldi
+[    1.955] C2 tuketti: 433 <- A (0/6)
+[    1.955] C2, A kilidini birakti
+[    1.966] P1, A kilidini aldi
+[    1.966] P1 uretti: 944 -> A (1/6)
+[    1.966] P1, A kilidini birakti
+[    1.966] C2, A kilidini aldi
+[    1.966] C2 tuketti: 944 <- A (0/6)
+[    1.966] C2, A kilidini birakti
+[    1.966] P2, A kilidini bekliyor
+[    1.966] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.966] P2 uretti: 88 -> A (1/6)
+[    1.966] P2, A kilidini birakti
+[    1.966] C1, A kilidini aldi
+[    1.966] C1 tuketti: 88 <- A (0/6)
+[    1.966] C1, A kilidini birakti
+[    1.976] P1, A kilidini aldi
+[    1.976] P1 uretti: 797 -> A (1/6)
+[    1.976] P1, A kilidini birakti
+[    1.976] P2, A kilidini bekliyor
+[    1.976] P2, A kilidini aldi (0.0 ms bekledi)
+[    1.976] P2 uretti: 340 -> A (2/6)
+[    1.976] P2, A kilidini birakti
+[    1.976] C2, A kilidini aldi
+[    1.976] C2 tuketti: 797 <- A (1/6)
+[    1.976] C2, A kilidini birakti
+[    1.976] C1, A kilidini aldi
+[    1.976] C1 tuketti: 340 <- A (0/6)
+[    1.976] C1, A kilidini birakti
+[    1.986] P1, A kilidini aldi
+[    1.986] P1 uretti: 28 -> A (1/6)
+[    1.986] P1, A kilidini birakti
+[    1.986] P2, A kilidini aldi
+[    1.986] P2 uretti: 740 -> A (2/6)
+[    1.986] P2, A kilidini birakti
+[    1.986] C2, A kilidini aldi
+[    1.986] C2 tuketti: 28 <- A (1/6)
+[    1.986] C2, A kilidini birakti
+[    1.986] C1, A kilidini aldi
+[    1.986] C1 tuketti: 740 <- A (0/6)
+[    1.986] C1, A kilidini birakti
+[    1.996] P1, A kilidini aldi
+[    1.996] P1 uretti: 294 -> A (1/6)
+[    1.996] P1, A kilidini birakti
+[    1.996] P2, A kilidini aldi
+[    1.996] P2 uretti: 592 -> A (2/6)
+[    1.996] P2, A kilidini birakti
+[    1.996] C2, A kilidini aldi
+[    1.996] C2 tuketti: 294 <- A (1/6)
+[    1.996] C2, A kilidini birakti
+[    1.996] C1, A kilidini aldi
+[    1.996] C1 tuketti: 592 <- A (0/6)
+[    1.996] C1, A kilidini birakti
+[    2.006] P2, A kilidini aldi
+[    2.006] P2 uretti: 675 -> A (1/6)
+[    2.006] P2, A kilidini birakti
+[    2.006] C2, A kilidini aldi
+[    2.006] C2 tuketti: 675 <- A (0/6)
+[    2.006] C2, A kilidini birakti
+[    2.006] P1, A kilidini aldi
+[    2.006] P1 uretti: 524 -> A (1/6)
+[    2.006] P1, A kilidini birakti
+[    2.006] C1, A kilidini aldi
+[    2.006] C1 tuketti: 524 <- A (0/6)
+[    2.006] C1, A kilidini birakti
+[    2.016] P2, A kilidini aldi
+[    2.016] P2 uretti: 354 -> A (1/6)
+[    2.016] P2, A kilidini birakti
+[    2.016] C2, A kilidini aldi
+[    2.016] C2 tuketti: 354 <- A (0/6)
+[    2.016] C2, A kilidini birakti
+[    2.016] P1, A kilidini aldi
+[    2.016] P1 uretti: 302 -> A (1/6)
+[    2.016] P1, A kilidini birakti
+[    2.016] C1, A kilidini aldi
+[    2.016] C1 tuketti: 302 <- A (0/6)
+[    2.016] C1, A kilidini birakti
+[    2.026] P2, A kilidini aldi
+[    2.026] P2 uretti: 851 -> A (1/6)
+[    2.026] P2, A kilidini birakti
+[    2.026] C2, A kilidini aldi
+[    2.026] C2 tuketti: 851 <- A (0/6)
+[    2.026] C2, A kilidini birakti
+[    2.026] P1, A kilidini aldi
+[    2.026] P1 uretti: 421 -> A (1/6)
+[    2.026] P1, A kilidini birakti
+[    2.026] C1, A kilidini aldi
+[    2.026] C1 tuketti: 421 <- A (0/6)
+[    2.026] C1, A kilidini birakti
+[    2.036] P2, A kilidini aldi
+[    2.036] P2 uretti: 451 -> A (1/6)
+[    2.036] P2, A kilidini birakti
+[    2.036] C2, A kilidini aldi
+[    2.036] C2 tuketti: 451 <- A (0/6)
+[    2.036] C2, A kilidini birakti
+[    2.037] P1, A kilidini aldi
+[    2.037] P1 uretti: 912 -> A (1/6)
+[    2.037] P1, A kilidini birakti
+[    2.037] C1, A kilidini aldi
+[    2.037] C1 tuketti: 912 <- A (0/6)
+[    2.037] C1, A kilidini birakti
+[    2.047] P2, A kilidini aldi
+[    2.047] P2 uretti: 389 -> A (1/6)
+[    2.047] P2, A kilidini birakti
+[    2.047] C2, A kilidini aldi
+[    2.047] C2 tuketti: 389 <- A (0/6)
+[    2.047] C2, A kilidini birakti
+[    2.047] P1, A kilidini aldi
+[    2.047] P1 uretti: 574 -> A (1/6)
+[    2.047] P1, A kilidini birakti
+[    2.047] C1, A kilidini aldi
+[    2.047] C1 tuketti: 574 <- A (0/6)
+[    2.047] C1, A kilidini birakti
+[    2.057] P2, A kilidini aldi
+[    2.057] P2 uretti: 462 -> A (1/6)
+[    2.057] P2, A kilidini birakti
+[    2.057] C2, A kilidini aldi
+[    2.057] C2 tuketti: 462 <- A (0/6)
+[    2.057] C2, A kilidini birakti
+[    2.057] P1, A kilidini aldi
+[    2.057] P1 uretti: 351 -> A (1/6)
+[    2.057] P1, A kilidini birakti
+[    2.057] C1, A kilidini aldi
+[    2.057] C1 tuketti: 351 <- A (0/6)
+[    2.057] C1, A kilidini birakti
+[    2.067] P2, A kilidini aldi
+[    2.067] P2 uretti: 882 -> A (1/6)
+[    2.067] P2, A kilidini birakti
+[    2.067] C2, A kilidini aldi
+[    2.067] C2 tuketti: 882 <- A (0/6)
+[    2.067] C2, A kilidini birakti
+[    2.067] P1, A kilidini aldi
+[    2.067] P1 uretti: 270 -> A (1/6)
+[    2.067] P1, A kilidini birakti
+[    2.067] C1, A kilidini aldi
+[    2.067] C1 tuketti: 270 <- A (0/6)
+[    2.067] C1, A kilidini birakti
+[    2.077] P2, A kilidini aldi
+[    2.077] P2 uretti: 391 -> A (1/6)
+[    2.077] P2, A kilidini birakti
+[    2.077] C2, A kilidini aldi
+[    2.077] C2 tuketti: 391 <- A (0/6)
+[    2.077] C2, A kilidini birakti
+[    2.077] P1, A kilidini aldi
+[    2.077] P1 uretti: 705 -> A (1/6)
+[    2.077] P1, A kilidini birakti
+[    2.077] C1, A kilidini aldi
+[    2.077] C1 tuketti: 705 <- A (0/6)
+[    2.077] C1, A kilidini birakti
+[    2.087] P2, A kilidini aldi
+[    2.087] P2 uretti: 916 -> A (1/6)
+[    2.087] P2, A kilidini birakti
+[    2.087] C2, A kilidini aldi
+[    2.087] C2 tuketti: 916 <- A (0/6)
+[    2.087] C2, A kilidini birakti
+[    2.087] P1, A kilidini aldi
+[    2.087] P1 uretti: 220 -> A (1/6)
+[    2.087] P1, A kilidini birakti
+[    2.087] C1, A kilidini aldi
+[    2.087] C1 tuketti: 220 <- A (0/6)
+[    2.087] C1, A kilidini birakti
+[    2.097] P2, A kilidini aldi
+[    2.097] P2 uretti: 287 -> A (1/6)
+[    2.097] P2, A kilidini birakti
+[    2.097] C2, A kilidini aldi
+[    2.097] C2 tuketti: 287 <- A (0/6)
+[    2.097] C2, A kilidini birakti
+[    2.097] P1, A kilidini aldi
+[    2.097] P1 uretti: 583 -> A (1/6)
+[    2.097] P1, A kilidini birakti
+[    2.097] C1, A kilidini aldi
+[    2.097] C1 tuketti: 583 <- A (0/6)
+[    2.097] C1, A kilidini birakti
+[    2.107] P2, A kilidini aldi
+[    2.107] P2 uretti: 166 -> A (1/6)
+[    2.107] P2, A kilidini birakti
+[    2.107] C2, A kilidini aldi
+[    2.107] C2 tuketti: 166 <- A (0/6)
+[    2.107] C2, A kilidini birakti
+[    2.107] P1, A kilidini aldi
+[    2.107] P1 uretti: 428 -> A (1/6)
+[    2.107] P1, A kilidini birakti
+[    2.108] C1, A kilidini aldi
+[    2.108] C1 tuketti: 428 <- A (0/6)
+[    2.108] C1, A kilidini birakti
+[    2.117] P2, A kilidini aldi
+[    2.117] P2 uretti: 914 -> A (1/6)
+[    2.117] P2, A kilidini birakti
+[    2.117] C2, A kilidini aldi
+[    2.117] C2 tuketti: 914 <- A (0/6)
+[    2.117] C2, A kilidini birakti
+[    2.118] P1, A kilidini aldi
+[    2.118] P1 uretti: 394 -> A (1/6)
+[    2.118] P1, A kilidini birakti
+[    2.118] C1, A kilidini aldi
+[    2.118] C1 tuketti: 394 <- A (0/6)
+[    2.118] C1, A kilidini birakti
+[    2.127] P2, A kilidini aldi
+[    2.128] P2 uretti: 185 -> A (1/6)
+[    2.128] P2, A kilidini birakti
+[    2.128] C2, A kilidini aldi
+[    2.128] C2 tuketti: 185 <- A (0/6)
+[    2.128] C2, A kilidini birakti
+[    2.128] P1, A kilidini aldi
+[    2.128] P1 uretti: 264 -> A (1/6)
+[    2.128] P1, A kilidini birakti
+[    2.128] C1, A kilidini aldi
+[    2.128] C1 tuketti: 264 <- A (0/6)
+[    2.128] C1, A kilidini birakti
+[    2.138] P2, A kilidini aldi
+[    2.138] P2 uretti: 112 -> A (1/6)
+[    2.138] P2, A kilidini birakti
+[    2.138] C2, A kilidini aldi
+[    2.138] C2 tuketti: 112 <- A (0/6)
+[    2.138] C2, A kilidini birakti
+[    2.138] P1, A kilidini aldi
+[    2.138] P1 uretti: 655 -> A (1/6)
+[    2.138] P1, A kilidini birakti
+[    2.138] C1, A kilidini aldi
+[    2.138] C1 tuketti: 655 <- A (0/6)
+[    2.138] C1, A kilidini birakti
+[    2.148] P2, A kilidini aldi
+[    2.148] P2 uretti: 917 -> A (1/6)
+[    2.148] P2, A kilidini birakti
+[    2.148] C2, A kilidini aldi
+[    2.148] C2 tuketti: 917 <- A (0/6)
+[    2.148] C2, A kilidini birakti
+[    2.148] P1, A kilidini aldi
+[    2.148] P1 uretti: 897 -> A (1/6)
+[    2.148] P1, A kilidini birakti
+[    2.148] C1, A kilidini aldi
+[    2.148] C1 tuketti: 897 <- A (0/6)
+[    2.148] C1, A kilidini birakti
+[    2.158] P2, A kilidini aldi
+[    2.158] P2 uretti: 33 -> A (1/6)
+[    2.158] P2, A kilidini birakti
+[    2.158] P1, A kilidini aldi
+[    2.158] P1 uretti: 980 -> A (2/6)
+[    2.158] P1, A kilidini birakti
+[    2.158] C2, A kilidini aldi
+[    2.158] C2 tuketti: 33 <- A (1/6)
+[    2.158] C2, A kilidini birakti
+[    2.158] C1, A kilidini aldi
+[    2.158] C1 tuketti: 980 <- A (0/6)
+[    2.158] C1, A kilidini birakti
+[    2.168] P2, A kilidini aldi
+[    2.168] P2 uretti: 153 -> A (1/6)
+[    2.168] P2, A kilidini birakti
+[    2.168] C2, A kilidini aldi
+[    2.168] C2 tuketti: 153 <- A (0/6)
+[    2.168] C2, A kilidini birakti
+[    2.168] P1, A kilidini aldi
+[    2.168] P1 uretti: 127 -> A (1/6)
+[    2.168] P1, A kilidini birakti
+[    2.168] C1, A kilidini aldi
+[    2.168] C1 tuketti: 127 <- A (0/6)
+[    2.168] C1, A kilidini birakti
+[    2.178] P2, A kilidini aldi
+[    2.178] P2 uretti: 887 -> A (1/6)
+[    2.178] P2, A kilidini birakti
+[    2.178] C2, A kilidini aldi
+[    2.178] C2 tuketti: 887 <- A (0/6)
+[    2.178] C2, A kilidini birakti
+[    2.178] P1, A kilidini bekliyor
+[    2.178] P1, A kilidini aldi (0.0 ms bekledi)
+[    2.178] P1 uretti: 710 -> A (1/6)
+[    2.178] P1, A kilidini birakti
+[    2.178] C1, A kilidini aldi
+[    2.178] C1 tuketti: 710 <- A (0/6)
+[    2.178] C1, A kilidini birakti
+[    2.188] P1, A kilidini aldi
+[    2.188] P1 uretti: 398 -> A (1/6)
+[    2.188] P1, A kilidini birakti
+[    2.188] P2, A kilidini aldi
+[    2.188] P2 uretti: 446 -> A (2/6)
+[    2.188] P2, A kilidini birakti
+[    2.188] C2, A kilidini aldi
+[    2.188] C2 tuketti: 398 <- A (1/6)
+[    2.188] C2, A kilidini birakti
+[    2.188] C1, A kilidini aldi
+[    2.188] C1 tuketti: 446 <- A (0/6)
+[    2.188] C1, A kilidini birakti
+[    2.198] P1, A kilidini aldi
+[    2.198] P1 uretti: 926 -> A (1/6)
+[    2.198] P1, A kilidini birakti
+[    2.198] P2, A kilidini aldi
+[    2.198] P2 uretti: 588 -> A (2/6)
+[    2.198] P2, A kilidini birakti
+[    2.198] C1, A kilidini aldi
+[    2.198] C1 tuketti: 926 <- A (1/6)
+[    2.198] C1, A kilidini birakti
+[    2.198] C2, A kilidini bekliyor
+[    2.198] C2, A kilidini aldi (0.0 ms bekledi)
+[    2.198] C2 tuketti: 588 <- A (0/6)
+[    2.198] C2, A kilidini birakti
+[    2.208] P2, A kilidini aldi
+[    2.208] P2 uretti: 735 -> A (1/6)
+[    2.208] P2, A kilidini birakti
+[    2.208] C1, A kilidini aldi
+[    2.208] C1 tuketti: 735 <- A (0/6)
+[    2.208] C1, A kilidini birakti
+[    2.209] P1, A kilidini bekliyor
+[    2.209] P1, A kilidini aldi (0.0 ms bekledi)
+[    2.209] P1 uretti: 487 -> A (1/6)
+[    2.209] P1, A kilidini birakti
+[    2.209] C2, A kilidini aldi
+[    2.209] C2 tuketti: 487 <- A (0/6)
+[    2.209] C2, A kilidini birakti
+[    2.219] P2, A kilidini aldi
+[    2.219] P2 uretti: 578 -> A (1/6)
+[    2.219] P2, A kilidini birakti
+[    2.219] C1, A kilidini aldi
+[    2.219] C1 tuketti: 578 <- A (0/6)
+[    2.219] C1, A kilidini birakti
+[    2.219] P1, A kilidini aldi
+[    2.219] P1 uretti: 878 -> A (1/6)
+[    2.219] P1, A kilidini birakti
+[    2.219] C2, A kilidini aldi
+[    2.219] C2 tuketti: 878 <- A (0/6)
+[    2.219] C2, A kilidini birakti
+[    2.229] P2, A kilidini aldi
+[    2.229] P2 uretti: 442 -> A (1/6)
+[    2.229] P2, A kilidini birakti
+[    2.229] C1, A kilidini aldi
+[    2.229] C1 tuketti: 442 <- A (0/6)
+[    2.229] C1, A kilidini birakti
+[    2.229] P1, A kilidini aldi
+[    2.229] P1 uretti: 894 -> A (1/6)
+[    2.229] P1, A kilidini birakti
+[    2.229] C2, A kilidini aldi
+[    2.229] C2 tuketti: 894 <- A (0/6)
+[    2.229] C2, A kilidini birakti
+[    2.239] P2, A kilidini aldi
+[    2.239] P2 uretti: 451 -> A (1/6)
+[    2.239] P2, A kilidini birakti
+[    2.239] C1, A kilidini aldi
+[    2.239] C1 tuketti: 451 <- A (0/6)
+[    2.239] C1, A kilidini birakti
+[    2.239] P1, A kilidini aldi
+[    2.239] P1 uretti: 739 -> A (1/6)
+[    2.239] P1, A kilidini birakti
+[    2.239] C2, A kilidini aldi
+[    2.239] C2 tuketti: 739 <- A (0/6)
+[    2.239] C2, A kilidini birakti
+[    2.249] P2, A kilidini aldi
+[    2.249] P2 uretti: 535 -> A (1/6)
+[    2.249] P2, A kilidini birakti
+[    2.249] C1, A kilidini aldi
+[    2.249] C1 tuketti: 535 <- A (0/6)
+[    2.249] C1, A kilidini birakti
+[    2.249] P1, A kilidini aldi
+[    2.249] P1 uretti: 21 -> A (1/6)
+[    2.249] P1, A kilidini birakti
+[    2.249] C2, A kilidini aldi
+[    2.249] C2 tuketti: 21 <- A (0/6)
+[    2.249] C2, A kilidini birakti
+[    2.259] P2, A kilidini aldi
+[    2.259] P2 uretti: 133 -> A (1/6)
+[    2.259] P2, A kilidini birakti
+[    2.259] C1, A kilidini aldi
+[    2.259] C1 tuketti: 133 <- A (0/6)
+[    2.259] C1, A kilidini birakti
+[    2.259] P1, A kilidini aldi
+[    2.259] P1 uretti: 250 -> A (1/6)
+[    2.259] P1, A kilidini birakti
+[    2.259] C2, A kilidini aldi
+[    2.259] C2 tuketti: 250 <- A (0/6)
+[    2.259] C2, A kilidini birakti
+[    2.269] P2, A kilidini aldi
+[    2.269] P2 uretti: 423 -> A (1/6)
+[    2.269] P2, A kilidini birakti
+[    2.269] C1, A kilidini aldi
+[    2.269] C1 tuketti: 423 <- A (0/6)
+[    2.269] C1, A kilidini birakti
+[    2.269] P1, A kilidini aldi
+[    2.269] P1 uretti: 180 -> A (1/6)
+[    2.269] P1, A kilidini birakti
+[    2.269] C2, A kilidini aldi
+[    2.269] C2 tuketti: 180 <- A (0/6)
+[    2.269] C2, A kilidini birakti
+[    2.279] P2, A kilidini aldi
+[    2.279] P2 uretti: 93 -> A (1/6)
+[    2.279] P2, A kilidini birakti
+[    2.279] C1, A kilidini aldi
+[    2.279] C1 tuketti: 93 <- A (0/6)
+[    2.279] C1, A kilidini birakti
+[    2.279] P1, A kilidini aldi
+[    2.279] P1 uretti: 206 -> A (1/6)
+[    2.279] P1, A kilidini birakti
+[    2.280] C2, A kilidini aldi
+[    2.280] C2 tuketti: 206 <- A (0/6)
+[    2.280] C2, A kilidini birakti
+[    2.289] P2, A kilidini aldi
+[    2.289] P2 uretti: 993 -> A (1/6)
+[    2.289] P2, A kilidini birakti
+[    2.289] C1, A kilidini aldi
+[    2.289] C1 tuketti: 993 <- A (0/6)
+[    2.289] C1, A kilidini birakti
+[    2.290] P1, A kilidini aldi
+[    2.290] P1 uretti: 1 -> A (1/6)
+[    2.290] P1, A kilidini birakti
+[    2.290] C2, A kilidini aldi
+[    2.290] C2 tuketti: 1 <- A (0/6)
+[    2.290] C2, A kilidini birakti
+[    2.299] P2, A kilidini aldi
+[    2.299] P2 uretti: 892 -> A (1/6)
+[    2.299] P2, A kilidini birakti
+[    2.300] C1, A kilidini aldi
+[    2.300] C1 tuketti: 892 <- A (0/6)
+[    2.300] C1, A kilidini birakti
+[    2.300] P1, A kilidini aldi
+[    2.300] P1 uretti: 423 -> A (1/6)
+[    2.300] P1, A kilidini birakti
+[    2.300] C2, A kilidini aldi
+[    2.300] C2 tuketti: 423 <- A (0/6)
+[    2.300] C2, A kilidini birakti
+[    2.310] P2, A kilidini aldi
+[    2.310] P2 uretti: 375 -> A (1/6)
+[    2.310] P2, A kilidini birakti
+[    2.310] C1, A kilidini aldi
+[    2.310] C1 tuketti: 375 <- A (0/6)
+[    2.310] C1, A kilidini birakti
+[    2.310] P1, A kilidini aldi
+[    2.310] P1 uretti: 657 -> A (1/6)
+[    2.310] P1, A kilidini birakti
+[    2.310] C2, A kilidini aldi
+[    2.310] C2 tuketti: 657 <- A (0/6)
+[    2.310] C2, A kilidini birakti
+[    2.320] P2, A kilidini aldi
+[    2.320] P2 uretti: 620 -> A (1/6)
+[    2.320] P2, A kilidini birakti
+[    2.320] C1, A kilidini aldi
+[    2.320] C1 tuketti: 620 <- A (0/6)
+[    2.320] C1, A kilidini birakti
+[    2.320] P1, A kilidini aldi
+[    2.320] P1 uretti: 870 -> A (1/6)
+[    2.320] P1, A kilidini birakti
+[    2.320] C2, A kilidini aldi
+[    2.320] C2 tuketti: 870 <- A (0/6)
+[    2.320] C2, A kilidini birakti
+[    2.330] P2, A kilidini aldi
+[    2.330] P2 uretti: 651 -> A (1/6)
+[    2.330] P2, A kilidini birakti
+[    2.330] C1, A kilidini aldi
+[    2.330] C1 tuketti: 651 <- A (0/6)
+[    2.330] C1, A kilidini birakti
+[    2.330] P1, A kilidini aldi
+[    2.330] P1 uretti: 987 -> A (1/6)
+[    2.330] P1, A kilidini birakti
+[    2.330] C2, A kilidini aldi
+[    2.330] C2 tuketti: 987 <- A (0/6)
+[    2.330] C2, A kilidini birakti
+[    2.340] P2, A kilidini aldi
+[    2.340] P2 uretti: 160 -> A (1/6)
+[    2.340] P2, A kilidini birakti
+[    2.340] C1, A kilidini aldi
+[    2.340] C1 tuketti: 160 <- A (0/6)
+[    2.340] C1, A kilidini birakti
+[    2.340] P1, A kilidini aldi
+[    2.340] P1 uretti: 303 -> A (1/6)
+[    2.340] P1, A kilidini birakti
+[    2.340] C2, A kilidini aldi
+[    2.340] C2 tuketti: 303 <- A (0/6)
+[    2.340] C2, A kilidini birakti
+[    2.350] P2, A kilidini aldi
+[    2.350] P2 uretti: 947 -> A (1/6)
+[    2.350] P2, A kilidini birakti
+[    2.350] C1, A kilidini aldi
+[    2.350] C1 tuketti: 947 <- A (0/6)
+[    2.350] C1, A kilidini birakti
+[    2.350] P1, A kilidini aldi
+[    2.350] P1 uretti: 872 -> A (1/6)
+[    2.350] P1, A kilidini birakti
+[    2.350] C2, A kilidini aldi
+[    2.350] C2 tuketti: 872 <- A (0/6)
+[    2.350] C2, A kilidini birakti
+[    2.360] P2, A kilidini aldi
+[    2.360] P2 uretti: 817 -> A (1/6)
+[    2.360] P2, A kilidini birakti
+[    2.360] C1, A kilidini aldi
+[    2.360] C1 tuketti: 817 <- A (0/6)
+[    2.360] C1, A kilidini birakti
+[    2.360] P1, A kilidini aldi
+[    2.360] P1 uretti: 192 -> A (1/6)
+[    2.360] P1, A kilidini birakti
+[    2.361] C2, A kilidini aldi
+[    2.361] C2 tuketti: 192 <- A (0/6)
+[    2.361] C2, A kilidini birakti
+[    2.370] P2, A kilidini aldi
+[    2.370] P2 uretti: 388 -> A (1/6)
+[    2.370] P2, A kilidini birakti
+[    2.370] C1, A kilidini aldi
+[    2.370] C1 tuketti: 388 <- A (0/6)
+[    2.370] C1, A kilidini birakti
+[    2.370] P1, A kilidini aldi
+[    2.370] P1 uretti: 473 -> A (1/6)
+[    2.370] P1, A kilidini birakti
+[    2.371] C2, A kilidini aldi
+[    2.371] C2 tuketti: 473 <- A (0/6)
+[    2.371] C2, A kilidini birakti
+[    2.380] P2, A kilidini aldi
+[    2.380] P2 uretti: 612 -> A (1/6)
+[    2.380] P2, A kilidini birakti
+[    2.381] C1, A kilidini aldi
+[    2.381] C1 tuketti: 612 <- A (0/6)
+[    2.381] C1, A kilidini birakti
+[    2.381] P1, A kilidini aldi
+[    2.381] P1 uretti: 812 -> A (1/6)
+[    2.381] P1, A kilidini birakti
+[    2.381] C2, A kilidini aldi
+[    2.381] C2 tuketti: 812 <- A (0/6)
+[    2.381] C2, A kilidini birakti
+[    2.391] P2, A kilidini aldi
+[    2.391] P2 uretti: 483 -> A (1/6)
+[    2.391] P2, A kilidini birakti
+[    2.391] C1, A kilidini aldi
+[    2.391] C1 tuketti: 483 <- A (0/6)
+[    2.391] C1, A kilidini birakti
+[    2.391] P1, A kilidini aldi
+[    2.391] P1 uretti: 845 -> A (1/6)
+[    2.391] P1, A kilidini birakti
+[    2.391] C2, A kilidini aldi
+[    2.391] C2 tuketti: 845 <- A (0/6)
+[    2.391] C2, A kilidini birakti
+[    2.401] P2, A kilidini aldi
+[    2.401] P2 uretti: 512 -> A (1/6)
+[    2.401] P2, A kilidini birakti
+[    2.401] C1, A kilidini aldi
+[    2.401] C1 tuketti: 512 <- A (0/6)
+[    2.401] C1, A kilidini birakti
+[    2.401] P1, A kilidini aldi
+[    2.401] P1 uretti: 711 -> A (1/6)
+[    2.401] P1, A kilidini birakti
+[    2.401] C2, A kilidini aldi
+[    2.401] C2 tuketti: 711 <- A (0/6)
+[    2.401] C2, A kilidini birakti
+[    2.411] P2, A kilidini aldi
+[    2.411] P2 uretti: 192 -> A (1/6)
+[    2.411] P2, A kilidini birakti
+[    2.411] C1, A kilidini aldi
+[    2.411] C1 tuketti: 192 <- A (0/6)
+[    2.411] C1, A kilidini birakti
+[    2.411] P1, A kilidini aldi
+[    2.411] P1 uretti: 535 -> A (1/6)
+[    2.411] P1, A kilidini birakti
+[    2.411] C2, A kilidini aldi
+[    2.411] C2 tuketti: 535 <- A (0/6)
+[    2.411] C2, A kilidini birakti
+[    2.421] P2, A kilidini aldi
+[    2.421] P2 uretti: 820 -> A (1/6)
+[    2.421] P2, A kilidini birakti
+[    2.421] C1, A kilidini aldi
+[    2.421] C1 tuketti: 820 <- A (0/6)
+[    2.421] C1, A kilidini birakti
+[    2.421] P1, A kilidini aldi
+[    2.421] P1 uretti: 593 -> A (1/6)
+[    2.421] P1, A kilidini birakti
+[    2.421] C2, A kilidini aldi
+[    2.421] C2 tuketti: 593 <- A (0/6)
+[    2.421] C2, A kilidini birakti
+[    2.431] P2, A kilidini aldi
+[    2.431] P2 uretti: 937 -> A (1/6)
+[    2.431] P2, A kilidini birakti
+[    2.431] C1, A kilidini aldi
+[    2.431] P1, A kilidini bekliyor
+[    2.431] C1 tuketti: 937 <- A (0/6)
+[    2.431] C1, A kilidini birakti
+[    2.431] P1, A kilidini aldi (0.0 ms bekledi)
+[    2.431] P1 uretti: 305 -> A (1/6)
+[    2.431] P1, A kilidini birakti
+[    2.431] C2, A kilidini aldi
+[    2.431] C2 tuketti: 305 <- A (0/6)
+[    2.431] C2, A kilidini birakti
+[    2.441] P2, A kilidini aldi
+[    2.441] P2 uretti: 91 -> A (1/6)
+[    2.441] P2, A kilidini birakti
+[    2.441] C1, A kilidini aldi
+[    2.441] C1 tuketti: 91 <- A (0/6)
+[    2.441] C1, A kilidini birakti
+[    2.441] P1, A kilidini bekliyor
+[    2.441] P1, A kilidini aldi (0.0 ms bekledi)
+[    2.441] P1 uretti: 725 -> A (1/6)
+[    2.441] P1, A kilidini birakti
+[    2.441] C2, A kilidini aldi
+[    2.441] C2 tuketti: 725 <- A (0/6)
+[    2.441] C2, A kilidini birakti
+[    2.451] P2, A kilidini aldi
+[    2.451] P2 uretti: 487 -> A (1/6)
+[    2.451] P2, A kilidini birakti
+[    2.451] C1, A kilidini aldi
+[    2.451] C1 tuketti: 487 <- A (0/6)
+[    2.451] C1, A kilidini birakti
+[    2.451] P1, A kilidini aldi
+[    2.451] P1 uretti: 933 -> A (1/6)
+[    2.451] P1, A kilidini birakti
+[    2.451] C2, A kilidini aldi
+[    2.451] C2 tuketti: 933 <- A (0/6)
+[    2.451] C2, A kilidini birakti
+[    2.461] P2, A kilidini aldi
+[    2.461] P2 uretti: 153 -> A (1/6)
+[    2.461] P2, A kilidini birakti
+[    2.461] C1, A kilidini aldi
+[    2.461] C1 tuketti: 153 <- A (0/6)
+[    2.461] C1, A kilidini birakti
+[    2.462] P1, A kilidini aldi
+[    2.462] P1 uretti: 337 -> A (1/6)
+[    2.462] P1, A kilidini birakti
+[    2.462] C2, A kilidini aldi
+[    2.462] C2 tuketti: 337 <- A (0/6)
+[    2.462] C2, A kilidini birakti
+[    2.471] P2, A kilidini aldi
+[    2.471] P2 uretti: 841 -> A (1/6)
+[    2.471] P2, A kilidini birakti
+[    2.472] C1, A kilidini aldi
+[    2.472] C1 tuketti: 841 <- A (0/6)
+[    2.472] C1, A kilidini birakti
+[    2.472] P1, A kilidini aldi
+[    2.472] P1 uretti: 854 -> A (1/6)
+[    2.472] P1, A kilidini birakti
+[    2.472] C2, A kilidini aldi
+[    2.472] C2 tuketti: 854 <- A (0/6)
+[    2.472] C2, A kilidini birakti
+[    2.482] P2, A kilidini aldi
+[    2.482] P2 uretti: 848 -> A (1/6)
+[    2.482] P2, A kilidini birakti
+[    2.482] C1, A kilidini aldi
+[    2.482] C1 tuketti: 848 <- A (0/6)
+[    2.482] C1, A kilidini birakti
+[    2.482] P1, A kilidini aldi
+[    2.482] P1 uretti: 728 -> A (1/6)
+[    2.482] P1, A kilidini birakti
+[    2.482] C2, A kilidini aldi
+[    2.482] C2 tuketti: 728 <- A (0/6)
+[    2.482] C2, A kilidini birakti
+[    2.492] P2, A kilidini aldi
+[    2.492] P2 uretti: 228 -> A (1/6)

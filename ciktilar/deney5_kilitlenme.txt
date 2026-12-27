@@ -1,0 +1,2101 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : KILITLENMELI (kilitler ters sirada aliniyor)
+Tampon A       : boyut 5
+Tampon B       : boyut 5
+P1    uretici           -> A       her 100 ms
+P2    uretici           -> A       her 100 ms
+C1    tuketici+uretici  A -> B     her 10 ms
+C2    tuketici+uretici  A -> B     her 10 ms
+C3    tuketici+uretici  B -> A     her 10 ms
+C4    tuketici+uretici  B -> A     her 10 ms
+C5    tuketici+uretici  B -> A     her 10 ms
+C6    tuketici+uretici  B -> A     her 10 ms
+C7    tuketici+uretici  B -> A     her 10 ms
+C8    tuketici+uretici  B -> A     her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney5_kilitlenme.log
+[    0.201] *** KILITLENME #1 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    0.301] *** KILITLENME #2 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    0.401] *** KILITLENME #3 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    0.501] *** KILITLENME #4 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    0.602] *** KILITLENME #5 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    0.702] *** KILITLENME #6 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    0.802] *** KILITLENME #7 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    0.902] *** KILITLENME #8 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    1.002] *** KILITLENME #9 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    1.103] *** KILITLENME #10 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    1.203] *** KILITLENME #11 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    1.303] *** KILITLENME #12 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    1.403] *** KILITLENME #13 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    1.503] *** KILITLENME #14 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    1.604] *** KILITLENME #15 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    1.704] *** KILITLENME #16 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    1.804] *** KILITLENME #17 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    1.904] *** KILITLENME #18 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    2.004] *** KILITLENME #19 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    2.105] *** KILITLENME #20 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    2.205] *** KILITLENME #21 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    2.305] *** KILITLENME #22 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    2.405] *** KILITLENME #23 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    2.506] *** KILITLENME #24 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    2.606] *** KILITLENME #25 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    2.706] *** KILITLENME #26 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    2.806] *** KILITLENME #27 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    2.906] *** KILITLENME #28 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    3.007] *** KILITLENME #29 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    3.107] *** KILITLENME #30 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    3.207] *** KILITLENME #31 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    3.307] *** KILITLENME #32 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    3.407] *** KILITLENME #33 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    3.508] *** KILITLENME #34 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    3.608] *** KILITLENME #35 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    3.708] *** KILITLENME #36 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    3.808] *** KILITLENME #37 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    3.908] *** KILITLENME #38 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    4.009] *** KILITLENME #39 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    4.109] *** KILITLENME #40 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    4.209] *** KILITLENME #41 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    4.309] *** KILITLENME #42 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    4.409] *** KILITLENME #43 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    4.510] *** KILITLENME #44 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    4.610] *** KILITLENME #45 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    4.710] *** KILITLENME #46 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    4.810] *** KILITLENME #47 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    4.910] *** KILITLENME #48 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    5.011] *** KILITLENME #49 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    5.051] Durum:  A: ?/5  B: ?/5  (kilitlenme: 49)
+[    5.151] *** KILITLENME #50 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    5.251] *** KILITLENME #51 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    5.352] *** KILITLENME #52 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    5.452] *** KILITLENME #53 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    5.552] *** KILITLENME #54 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    5.652] *** KILITLENME #55 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    5.752] *** KILITLENME #56 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    5.853] *** KILITLENME #57 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    5.953] *** KILITLENME #58 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    6.053] *** KILITLENME #59 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    6.153] *** KILITLENME #60 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    6.253] *** KILITLENME #61 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    6.354] *** KILITLENME #62 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    6.454] *** KILITLENME #63 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    6.554] *** KILITLENME #64 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    6.654] *** KILITLENME #65 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    6.754] *** KILITLENME #66 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    6.854] *** KILITLENME #67 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    6.955] *** KILITLENME #68 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    7.055] *** KILITLENME #69 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    7.155] *** KILITLENME #70 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    7.255] *** KILITLENME #71 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    7.355] *** KILITLENME #72 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    7.456] *** KILITLENME #73 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    7.556] *** KILITLENME #74 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    7.656] *** KILITLENME #75 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    7.756] *** KILITLENME #76 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    7.856] *** KILITLENME #77 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    7.957] *** KILITLENME #78 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    8.057] *** KILITLENME #79 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    8.157] *** KILITLENME #80 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    8.257] *** KILITLENME #81 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[    8.358] *** KILITLENME #82 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    8.458] *** KILITLENME #83 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    8.558] *** KILITLENME #84 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    8.658] *** KILITLENME #85 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    8.758] *** KILITLENME #86 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    8.859] *** KILITLENME #87 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[    8.959] *** KILITLENME #88 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    9.059] *** KILITLENME #89 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[    9.159] *** KILITLENME #90 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[    9.260] *** KILITLENME #91 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    9.360] *** KILITLENME #92 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    9.460] *** KILITLENME #93 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[    9.560] *** KILITLENME #94 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    9.660] *** KILITLENME #95 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[    9.761] *** KILITLENME #96 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[    9.861] *** KILITLENME #97 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[    9.961] *** KILITLENME #98 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   10.061] *** KILITLENME #99 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   10.102] Durum:  A: ?/5  B: ?/5  (kilitlenme: 99)
+[   10.202] *** KILITLENME #100 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   10.302] *** KILITLENME #101 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   10.402] *** KILITLENME #102 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   10.502] *** KILITLENME #103 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   10.603] *** KILITLENME #104 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   10.703] *** KILITLENME #105 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   10.803] *** KILITLENME #106 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   10.903] *** KILITLENME #107 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   11.003] *** KILITLENME #108 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   11.103] *** KILITLENME #109 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   11.204] *** KILITLENME #110 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   11.304] *** KILITLENME #111 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   11.404] *** KILITLENME #112 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   11.504] *** KILITLENME #113 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   11.605] *** KILITLENME #114 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   11.705] *** KILITLENME #115 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   11.805] *** KILITLENME #116 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   11.905] *** KILITLENME #117 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   12.006] *** KILITLENME #118 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   12.106] *** KILITLENME #119 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   12.206] *** KILITLENME #120 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   12.306] *** KILITLENME #121 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   12.406] *** KILITLENME #122 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   12.507] *** KILITLENME #123 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   12.607] *** KILITLENME #124 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   12.707] *** KILITLENME #125 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   12.807] *** KILITLENME #126 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   12.908] *** KILITLENME #127 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   13.008] *** KILITLENME #128 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   13.108] *** KILITLENME #129 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   13.208] *** KILITLENME #130 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   13.309] *** KILITLENME #131 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   13.409] *** KILITLENME #132 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   13.509] *** KILITLENME #133 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   13.609] *** KILITLENME #134 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   13.710] *** KILITLENME #135 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   13.810] *** KILITLENME #136 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   13.910] *** KILITLENME #137 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   14.010] *** KILITLENME #138 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   14.110] *** KILITLENME #139 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   14.211] *** KILITLENME #140 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   14.311] *** KILITLENME #141 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   14.411] *** KILITLENME #142 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   14.511] *** KILITLENME #143 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   14.611] *** KILITLENME #144 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   14.711] *** KILITLENME #145 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   14.812] *** KILITLENME #146 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   14.912] *** KILITLENME #147 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   15.012] *** KILITLENME #148 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   15.112] *** KILITLENME #149 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   15.153] Durum:  A: ?/5  B: ?/5  (kilitlenme: 149)
+[   15.253] *** KILITLENME #150 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   15.353] *** KILITLENME #151 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   15.453] *** KILITLENME #152 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   15.553] *** KILITLENME #153 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   15.653] *** KILITLENME #154 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   15.754] *** KILITLENME #155 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   15.854] *** KILITLENME #156 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   15.954] *** KILITLENME #157 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   16.054] *** KILITLENME #158 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   16.155] *** KILITLENME #159 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   16.255] *** KILITLENME #160 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   16.355] *** KILITLENME #161 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   16.455] *** KILITLENME #162 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   16.555] *** KILITLENME #163 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   16.656] *** KILITLENME #164 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   16.756] *** KILITLENME #165 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   16.856] *** KILITLENME #166 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   16.956] *** KILITLENME #167 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   17.056] *** KILITLENME #168 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   17.156] *** KILITLENME #169 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   17.257] *** KILITLENME #170 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   17.357] *** KILITLENME #171 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   17.457] *** KILITLENME #172 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   17.557] *** KILITLENME #173 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   17.657] *** KILITLENME #174 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   17.758] *** KILITLENME #175 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   17.858] *** KILITLENME #176 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   17.958] *** KILITLENME #177 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   18.058] *** KILITLENME #178 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   18.158] *** KILITLENME #179 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   18.259] *** KILITLENME #180 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   18.359] *** KILITLENME #181 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   18.459] *** KILITLENME #182 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   18.559] *** KILITLENME #183 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   18.660] *** KILITLENME #184 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   19.461] *** KILITLENME #185 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   19.561] *** KILITLENME #186 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   19.661] *** KILITLENME #187 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   19.762] *** KILITLENME #188 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   19.862] *** KILITLENME #189 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   19.962] *** KILITLENME #190 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   20.062] *** KILITLENME #191 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   20.163] *** KILITLENME #192 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   20.203] Durum:  A: ?/5  B: ?/5  (kilitlenme: 192)
+[   20.303] *** KILITLENME #193 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   20.403] *** KILITLENME #194 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   20.504] *** KILITLENME #195 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   20.604] *** KILITLENME #196 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   20.704] *** KILITLENME #197 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   20.804] *** KILITLENME #198 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   20.904] *** KILITLENME #199 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   21.005] *** KILITLENME #200 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   21.105] *** KILITLENME #201 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   21.205] *** KILITLENME #202 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   21.305] *** KILITLENME #203 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   21.405] *** KILITLENME #204 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   21.506] *** KILITLENME #205 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   21.606] *** KILITLENME #206 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   21.706] *** KILITLENME #207 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   21.806] *** KILITLENME #208 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   21.906] *** KILITLENME #209 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   22.007] *** KILITLENME #210 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   22.107] *** KILITLENME #211 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   22.207] *** KILITLENME #212 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   22.307] *** KILITLENME #213 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   22.408] *** KILITLENME #214 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   22.508] *** KILITLENME #215 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   22.608] *** KILITLENME #216 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   22.708] *** KILITLENME #217 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   22.808] *** KILITLENME #218 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   22.909] *** KILITLENME #219 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   23.009] *** KILITLENME #220 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   23.109] *** KILITLENME #221 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   23.209] *** KILITLENME #222 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   23.309] *** KILITLENME #223 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   23.410] *** KILITLENME #224 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   23.510] *** KILITLENME #225 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   23.610] *** KILITLENME #226 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   23.710] *** KILITLENME #227 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   23.810] *** KILITLENME #228 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   23.911] *** KILITLENME #229 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   24.011] *** KILITLENME #230 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   24.111] *** KILITLENME #231 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   24.211] *** KILITLENME #232 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   24.311] *** KILITLENME #233 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   24.412] *** KILITLENME #234 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   24.512] *** KILITLENME #235 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   24.612] *** KILITLENME #236 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   24.712] *** KILITLENME #237 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   24.812] *** KILITLENME #238 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   24.913] *** KILITLENME #239 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   25.013] *** KILITLENME #240 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   25.113] *** KILITLENME #241 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   25.213] *** KILITLENME #242 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   25.254] Durum:  A: ?/5  B: ?/5  (kilitlenme: 242)
+[   25.354] *** KILITLENME #243 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   25.454] *** KILITLENME #244 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   25.554] *** KILITLENME #245 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   25.654] *** KILITLENME #246 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   25.754] *** KILITLENME #247 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   25.855] *** KILITLENME #248 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   25.955] *** KILITLENME #249 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   26.055] *** KILITLENME #250 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   26.155] *** KILITLENME #251 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   26.255] *** KILITLENME #252 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   26.356] *** KILITLENME #253 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   26.456] *** KILITLENME #254 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   26.556] *** KILITLENME #255 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   26.656] *** KILITLENME #256 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   26.756] *** KILITLENME #257 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   26.857] *** KILITLENME #258 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   26.957] *** KILITLENME #259 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   27.057] *** KILITLENME #260 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   27.157] *** KILITLENME #261 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   27.257] *** KILITLENME #262 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   27.358] *** KILITLENME #263 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   27.458] *** KILITLENME #264 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   27.558] *** KILITLENME #265 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   27.658] *** KILITLENME #266 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   27.759] *** KILITLENME #267 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   27.859] *** KILITLENME #268 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   27.959] *** KILITLENME #269 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   28.059] *** KILITLENME #270 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   28.159] *** KILITLENME #271 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   28.260] *** KILITLENME #272 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   28.360] *** KILITLENME #273 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   28.460] *** KILITLENME #274 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   28.560] *** KILITLENME #275 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   28.660] *** KILITLENME #276 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   28.760] *** KILITLENME #277 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   28.861] *** KILITLENME #278 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   28.961] *** KILITLENME #279 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   29.061] *** KILITLENME #280 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   29.161] *** KILITLENME #281 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   29.262] *** KILITLENME #282 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   29.362] *** KILITLENME #283 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   29.462] *** KILITLENME #284 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   29.562] *** KILITLENME #285 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   29.662] *** KILITLENME #286 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   29.763] *** KILITLENME #287 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   29.863] *** KILITLENME #288 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   29.963] *** KILITLENME #289 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   30.063] *** KILITLENME #290 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   30.163] *** KILITLENME #291 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   30.264] *** KILITLENME #292 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   30.304] Durum:  A: ?/5  B: ?/5  (kilitlenme: 292)
+[   30.404] *** KILITLENME #293 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   30.504] *** KILITLENME #294 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   30.604] *** KILITLENME #295 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   30.705] *** KILITLENME #296 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   30.805] *** KILITLENME #297 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   30.905] *** KILITLENME #298 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   31.005] *** KILITLENME #299 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   31.105] *** KILITLENME #300 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   31.205] *** KILITLENME #301 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   31.306] *** KILITLENME #302 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   31.406] *** KILITLENME #303 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   31.506] *** KILITLENME #304 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   31.606] *** KILITLENME #305 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   31.706] *** KILITLENME #306 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   31.807] *** KILITLENME #307 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   31.907] *** KILITLENME #308 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   32.007] *** KILITLENME #309 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   32.107] *** KILITLENME #310 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   32.207] *** KILITLENME #311 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   32.308] *** KILITLENME #312 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   32.408] *** KILITLENME #313 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   32.508] *** KILITLENME #314 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   32.608] *** KILITLENME #315 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   32.709] *** KILITLENME #316 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   32.809] *** KILITLENME #317 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   32.909] *** KILITLENME #318 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   33.009] *** KILITLENME #319 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   33.109] *** KILITLENME #320 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   33.210] *** KILITLENME #321 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   33.310] *** KILITLENME #322 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   33.410] *** KILITLENME #323 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   33.510] *** KILITLENME #324 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   33.610] *** KILITLENME #325 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   33.711] *** KILITLENME #326 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   33.811] *** KILITLENME #327 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   33.911] *** KILITLENME #328 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   34.011] *** KILITLENME #329 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   34.111] *** KILITLENME #330 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   34.211] *** KILITLENME #331 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   34.312] *** KILITLENME #332 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   34.412] *** KILITLENME #333 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   34.512] *** KILITLENME #334 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   34.612] *** KILITLENME #335 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   34.713] *** KILITLENME #336 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   34.813] *** KILITLENME #337 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   34.913] *** KILITLENME #338 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   35.013] *** KILITLENME #339 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   35.113] *** KILITLENME #340 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   35.214] *** KILITLENME #341 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   35.314] *** KILITLENME #342 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   35.345] Durum:  A: 0/5  B: ?/5  (kilitlenme: 342)
+[   35.445] *** KILITLENME #343 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   35.545] *** KILITLENME #344 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   35.645] *** KILITLENME #345 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   35.746] *** KILITLENME #346 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   35.846] *** KILITLENME #347 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   35.946] *** KILITLENME #348 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   36.046] *** KILITLENME #349 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   36.146] *** KILITLENME #350 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   36.246] *** KILITLENME #351 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   36.347] *** KILITLENME #352 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   36.447] *** KILITLENME #353 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   36.547] *** KILITLENME #354 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   36.647] *** KILITLENME #355 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   36.747] *** KILITLENME #356 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   36.848] *** KILITLENME #357 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   36.948] *** KILITLENME #358 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   37.048] *** KILITLENME #359 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   37.148] *** KILITLENME #360 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   37.248] *** KILITLENME #361 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   37.349] *** KILITLENME #362 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   37.449] *** KILITLENME #363 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   37.549] *** KILITLENME #364 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   37.649] *** KILITLENME #365 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   37.749] *** KILITLENME #366 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   37.850] *** KILITLENME #367 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   37.950] *** KILITLENME #368 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   38.050] *** KILITLENME #369 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   38.150] *** KILITLENME #370 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   38.250] *** KILITLENME #371 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   38.351] *** KILITLENME #372 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   38.451] *** KILITLENME #373 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   38.551] *** KILITLENME #374 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   38.651] *** KILITLENME #375 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   38.751] *** KILITLENME #376 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   38.851] *** KILITLENME #377 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   38.952] *** KILITLENME #378 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   39.052] *** KILITLENME #379 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   39.152] *** KILITLENME #380 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   39.252] *** KILITLENME #381 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   39.352] *** KILITLENME #382 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   39.453] *** KILITLENME #383 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   39.553] *** KILITLENME #384 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   39.653] *** KILITLENME #385 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   39.753] *** KILITLENME #386 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   39.853] *** KILITLENME #387 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   39.953] *** KILITLENME #388 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   40.054] *** KILITLENME #389 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   40.154] *** KILITLENME #390 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   40.254] *** KILITLENME #391 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   40.354] *** KILITLENME #392 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   40.395] Durum:  A: ?/5  B: ?/5  (kilitlenme: 392)
+[   40.495] *** KILITLENME #393 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   40.595] *** KILITLENME #394 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   40.695] *** KILITLENME #395 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   40.795] *** KILITLENME #396 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   40.896] *** KILITLENME #397 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   40.996] *** KILITLENME #398 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   41.096] *** KILITLENME #399 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   41.196] *** KILITLENME #400 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   41.296] *** KILITLENME #401 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   41.397] *** KILITLENME #402 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   41.497] *** KILITLENME #403 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   41.597] *** KILITLENME #404 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   41.697] *** KILITLENME #405 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   41.797] *** KILITLENME #406 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   41.897] *** KILITLENME #407 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   41.998] *** KILITLENME #408 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   42.098] *** KILITLENME #409 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   42.198] *** KILITLENME #410 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   42.298] *** KILITLENME #411 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   42.398] *** KILITLENME #412 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   42.498] *** KILITLENME #413 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   42.599] *** KILITLENME #414 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   42.699] *** KILITLENME #415 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   42.799] *** KILITLENME #416 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   42.899] *** KILITLENME #417 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   42.999] *** KILITLENME #418 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   43.100] *** KILITLENME #419 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   43.200] *** KILITLENME #420 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   43.300] *** KILITLENME #421 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   43.400] *** KILITLENME #422 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   43.501] *** KILITLENME #423 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   43.601] *** KILITLENME #424 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   43.701] *** KILITLENME #425 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   43.801] *** KILITLENME #426 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   43.901] *** KILITLENME #427 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   44.001] *** KILITLENME #428 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   44.102] *** KILITLENME #429 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   44.202] *** KILITLENME #430 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   44.302] *** KILITLENME #431 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   44.402] *** KILITLENME #432 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   44.502] *** KILITLENME #433 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   44.602] *** KILITLENME #434 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   44.702] *** KILITLENME #435 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   44.803] *** KILITLENME #436 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   44.903] *** KILITLENME #437 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   45.003] *** KILITLENME #438 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   45.103] *** KILITLENME #439 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   45.203] *** KILITLENME #440 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   45.303] *** KILITLENME #441 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   45.404] *** KILITLENME #442 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   45.431] Durum:  A: 0/5  B: 1/5  (kilitlenme: 442)
+[   45.531] *** KILITLENME #443 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   46.533] *** KILITLENME #444 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   46.633] *** KILITLENME #445 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   46.733] *** KILITLENME #446 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   46.833] *** KILITLENME #447 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   47.033] *** KILITLENME #448 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   47.134] *** KILITLENME #449 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   47.234] *** KILITLENME #450 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   47.334] *** KILITLENME #451 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   47.434] *** KILITLENME #452 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   48.436] UYARI: C5 2.1 sn'dir bloke (B tamponunda veri bekliyor)
+[   48.636] UYARI: C6 2.1 sn'dir bloke (B tamponunda veri bekliyor)
+[   49.237] UYARI: C7 2.1 sn'dir bloke (B tamponunda veri bekliyor)
+[   49.437] UYARI: C3 2.1 sn'dir bloke (B tamponunda veri bekliyor)
+[   49.437] UYARI: C8 2.1 sn'dir bloke (B tamponunda veri bekliyor)
+[   49.537] UYARI: C2 2.1 sn'dir bloke (A tamponunda veri bekliyor)
+[   50.439] Durum:  A: 0/5  B: 0/5  (kilitlenme: 452)
+[   54.545] *** KILITLENME #453 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   54.645] *** KILITLENME #454 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   54.745] *** KILITLENME #455 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   54.846] *** KILITLENME #456 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   54.946] *** KILITLENME #457 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   55.046] *** KILITLENME #458 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   55.146] *** KILITLENME #459 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   55.246] *** KILITLENME #460 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   55.347] *** KILITLENME #461 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   55.447] *** KILITLENME #462 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   55.487] Durum:  A: ?/5  B: ?/5  (kilitlenme: 462)
+[   55.587] *** KILITLENME #463 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   55.687] *** KILITLENME #464 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   55.788] *** KILITLENME #465 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   55.888] *** KILITLENME #466 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   55.988] *** KILITLENME #467 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   56.088] *** KILITLENME #468 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   56.188] *** KILITLENME #469 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   56.289] *** KILITLENME #470 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   56.389] *** KILITLENME #471 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   56.489] *** KILITLENME #472 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   56.589] *** KILITLENME #473 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   56.689] *** KILITLENME #474 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   56.790] *** KILITLENME #475 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   56.890] *** KILITLENME #476 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   56.990] *** KILITLENME #477 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   57.090] *** KILITLENME #478 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   57.190] *** KILITLENME #479 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   57.290] *** KILITLENME #480 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   57.391] *** KILITLENME #481 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   57.491] *** KILITLENME #482 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   57.591] *** KILITLENME #483 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   57.691] *** KILITLENME #484 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   57.791] *** KILITLENME #485 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   57.891] *** KILITLENME #486 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   57.992] *** KILITLENME #487 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C7)
+    C7: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C7 (kilitlerini birakip tekrar deneyecek)
+[   58.092] *** KILITLENME #488 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   58.192] *** KILITLENME #489 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   58.292] *** KILITLENME #490 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   58.392] *** KILITLENME #491 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   58.492] *** KILITLENME #492 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   58.593] *** KILITLENME #493 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   58.693] *** KILITLENME #494 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   58.793] *** KILITLENME #495 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   58.893] *** KILITLENME #496 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   58.993] *** KILITLENME #497 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C1 (kilitlerini birakip tekrar deneyecek)
+[   59.094] *** KILITLENME #498 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   59.194] *** KILITLENME #499 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   59.294] *** KILITLENME #500 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C3 (kilitlerini birakip tekrar deneyecek)
+[   59.394] *** KILITLENME #501 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C4 (kilitlerini birakip tekrar deneyecek)
+[   59.494] *** KILITLENME #502 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C3)
+    C3: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   59.594] *** KILITLENME #503 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   59.695] *** KILITLENME #504 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C5)
+    C5: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C5 (kilitlerini birakip tekrar deneyecek)
+[   59.795] *** KILITLENME #505 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C8)
+    C8: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C8 (kilitlerini birakip tekrar deneyecek)
+[   59.895] *** KILITLENME #506 tespit edildi (2 is parcacigi) ***
+    C1: A kilidini tutuyor, B kilidini bekliyor (-> C6)
+    C6: B kilidini tutuyor, A kilidini bekliyor (-> C1)
+    Kurban: C6 (kilitlerini birakip tekrar deneyecek)
+[   59.995] *** KILITLENME #507 tespit edildi (2 is parcacigi) ***
+    C2: A kilidini tutuyor, B kilidini bekliyor (-> C4)
+    C4: B kilidini tutuyor, A kilidini bekliyor (-> C2)
+    Kurban: C2 (kilitlerini birakip tekrar deneyecek)
+[   60.008] Sure doldu, is parcaciklari durduruluyor...
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.10 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      232       0          36.67      61.0     185.21           0
+  P2    uretici      227       0          37.17      61.9     174.52           0
+  C1    donusturucu  162       162        56.96      94.8     149.12           64
+  C2    donusturucu  92        92         57.75      96.1     177.16           64
+  C3    donusturucu  29        29         58.49      97.3     210.41           63
+  C4    donusturucu  105       105        57.59      95.8     172.42           64
+  C5    donusturucu  28        28         58.47      97.3     236.72           62
+  C6    donusturucu  29        29         58.47      97.3     236.71           61
+  C7    donusturucu  32        32         58.40      97.2     244.33           63
+  C8    donusturucu  28        28         58.35      97.1     231.55           65
+  C9    tuketici     0         232        57.66      96.0     216.79           0
+  C10   tuketici     0         222        57.77      96.1     221.33           0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     5      710       708        2      117.20                 0
+  B     5      254       251        3      637.37                 0
+
+Kaynak cekismesi (kilitler):
+  Kilit  Toplam istek  Beklemeli istek  Oran
+  A      1928          834              %43.3
+  B      1017          620              %61.0
+
+Performans ozeti:
+  Verim (throughput)          : 16.0 tuketim/sn  (16.0 uretim/sn)
+  Ort. bloke suresi / is parc.: 54.48 sn  (calisma suresinin %90.7'i)
+  CPU kullanimi               : 0.34 sn CPU, %0.6 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 507  (dakikada 506.2)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

@@ -1,0 +1,70 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 5
+P1    uretici           -> A       her 50 ms
+P2    uretici           -> A       her 50 ms
+P3    uretici           -> A       her 50 ms
+P4    uretici           -> A       her 50 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+C3    tuketici          A ->       her 10 ms
+C4    tuketici          A ->       her 10 ms
+C5    tuketici          A ->       her 10 ms
+C6    tuketici          A ->       her 10 ms
+C7    tuketici          A ->       her 10 ms
+C8    tuketici          A ->       her 10 ms
+C9    tuketici          A ->       her 10 ms
+C10   tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney4.log
+[    2.003] UYARI: C6 2.0 sn'dir bloke (A tamponunda veri bekliyor)
+[    5.007] Durum:  A: 0/5  (kilitlenme: 0)
+[   10.013] Durum:  A: 0/5  (kilitlenme: 0)
+[   15.018] Durum:  A: 0/5  (kilitlenme: 0)
+[   20.023] Durum:  A: 0/5  (kilitlenme: 0)
+[   25.029] Durum:  A: 0/5  (kilitlenme: 0)
+[   30.035] Durum:  A: 0/5  (kilitlenme: 0)
+[   35.041] Durum:  A: 0/5  (kilitlenme: 0)
+[   40.046] Durum:  A: 0/5  (kilitlenme: 0)
+[   45.052] Durum:  A: 0/5  (kilitlenme: 0)
+[   50.058] Durum:  A: 0/5  (kilitlenme: 0)
+[   55.065] Durum:  A: 0/5  (kilitlenme: 0)
+[   60.007] Sure doldu, is parcaciklari durduruluyor...
+[   60.070] Durum:  A: 0/5  (kilitlenme: 0)
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.10 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      1197      0          0.02       0.0      0.05             0
+  P2    uretici      1197      0          0.02       0.0      0.06             0
+  P3    uretici      1197      0          0.02       0.0      0.05             0
+  P4    uretici      1197      0          0.02       0.0      0.05             0
+  C1    tuketici     0         513        54.87      91.3     89.80            0
+  C2    tuketici     0         515        54.85      91.3     89.62            0
+  C3    tuketici     0         510        54.90      91.3     89.70            0
+  C4    tuketici     0         510        54.90      91.3     88.40            0
+  C5    tuketici     0         475        55.30      92.0     97.18            0
+  C6    tuketici     0         348        56.54      94.1     139.25           0
+  C7    tuketici     0         476        55.29      92.0     97.33            0
+  C8    tuketici     0         483        55.22      91.9     96.54            0
+  C9    tuketici     0         478        55.27      92.0     96.97            0
+  C10   tuketici     0         480        55.25      91.9     98.31            0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     5      4788      4788       0      0.06                   0
+
+Kaynak cekismesi (kilitler):
+  Kilit  Toplam istek  Beklemeli istek  Oran
+  A      9576          2168             %22.6
+
+Performans ozeti:
+  Verim (throughput)          : 79.7 tuketim/sn  (79.7 uretim/sn)
+  Ort. bloke suresi / is parc.: 39.46 sn  (calisma suresinin %65.7'i)
+  CPU kullanimi               : 0.40 sn CPU, %0.7 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================

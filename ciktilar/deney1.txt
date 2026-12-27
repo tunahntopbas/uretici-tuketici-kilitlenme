@@ -1,0 +1,49 @@
+---------------- YAPILANDIRMA ----------------
+Calisma suresi : 60 sn
+Kilit modu     : guvenli (ayni anda tek kilit)
+Tampon A       : boyut 6
+P1    uretici           -> A       her 10 ms
+P2    uretici           -> A       her 10 ms
+C1    tuketici          A ->       her 10 ms
+C2    tuketici          A ->       her 10 ms
+----------------------------------------------
+Basladi. Olay loglari: ciktilar/deney1.log
+[    5.006] Durum:  A: 0/6  (kilitlenme: 0)
+[   10.011] Durum:  A: 0/6  (kilitlenme: 0)
+[   15.017] Durum:  A: 0/6  (kilitlenme: 0)
+[   20.023] Durum:  A: 0/6  (kilitlenme: 0)
+[   25.028] Durum:  A: 0/6  (kilitlenme: 0)
+[   30.033] Durum:  A: 0/6  (kilitlenme: 0)
+[   35.039] Durum:  A: 0/6  (kilitlenme: 0)
+[   40.044] Durum:  A: 0/6  (kilitlenme: 0)
+[   45.049] Durum:  A: 0/6  (kilitlenme: 0)
+[   50.055] Durum:  A: 0/6  (kilitlenme: 0)
+[   55.061] Durum:  A: 0/6  (kilitlenme: 0)
+[   60.007] Sure doldu, is parcaciklari durduruluyor...
+[   60.066] Durum:  A: 2/6  (kilitlenme: 0)
+
+==================== SONUCLAR ====================
+Gercek calisma suresi: 60.07 sn
+
+Is parcaciklari:
+  Ad    Tur          Uretilen  Tuketilen  Bloke(sn)  Bloke%   Ort.bekleme(ms)  GeriAlma
+  P1    uretici      5927      0          0.01       0.0      0.04             0
+  P2    uretici      5927      0          0.01       0.0      0.03             0
+  C1    tuketici     0         5926       0.06       0.1      0.06             0
+  C2    tuketici     0         5926       0.06       0.1      0.06             0
+
+Tamponlar:
+  Ad    Boyut  Eklenen   Cikarilan  Kalan  Ort.ogede bekleme(ms)  Hata
+  A     6      11854     11852      2      0.18                   0
+
+Kaynak cekismesi (kilitler):
+  Kilit  Toplam istek  Beklemeli istek  Oran
+  A      23706         1094             %4.6
+
+Performans ozeti:
+  Verim (throughput)          : 197.3 tuketim/sn  (197.3 uretim/sn)
+  Ort. bloke suresi / is parc.: 0.04 sn  (calisma suresinin %0.1'i)
+  CPU kullanimi               : 0.44 sn CPU, %0.7 (1 cekirdek = %100)
+  Kilitlenme sayisi           : 0  (dakikada 0.0)
+  Senkronizasyon kontrolu     : BASARILI (tum tamponlarda eklenen - cikarilan = kalan, tasma yok)
+==================================================
